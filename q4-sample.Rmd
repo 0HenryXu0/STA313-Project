@@ -1,0 +1,409 @@
+---
+title: "How much more do families need to cover basic living costs?"
+subtitle: "Estimated monthly budgets in 2025"
+output:
+  html_document:
+    theme: null
+    mathjax: null
+    self_contained: true
+params:
+  data_file: "Dataset-Q4/q4_shortfall_2025.csv"
+  map_file: "Dataset-Q4/q4-map-geography.csv"
+---
+
+```{r setup, include=FALSE}
+library(ggplot2)
+
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE,
+                     fig.width = 5.7, fig.height = 4.9, dpi = 180)
+
+q4 <- read.csv(params$data_file, na.strings = c("", "NA"))
+scenario <- subset(q4, year == 2025 & program == "OW" &
+                     household_type == "Couple - 2 children")
+toronto <- subset(scenario, cma == "Toronto")
+stopifnot(nrow(toronto) == 1L, !is.na(toronto$estimated_shortfall))
+
+cad <- scales::label_dollar(accuracy = 1)
+axis_cad <- scales::label_number(prefix = "$", scale_cut = scales::cut_short_scale())
+map_baseline <- 3000
+ink <- "#203537"
+muted <- "#4B6265"
+
+focus_colour <- "#C92A2A"
+expense_colour <- "#868E96"
+reference_colour <- "#ADB5BD"
+grid_colour <- "#E9ECEF"
+shortfall_colour <- "#C92A2A"
+
+program_colours <- c(OW = "#1F3A4D", ODSP = "#2E7D8C")
+benefit_colour <- program_colours[[as.character(toronto$program[1])]]
+
+chart_theme <- theme_minimal(base_size = 13) +
+  theme(
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(colour = grid_colour, linewidth = 0.4),
+    axis.text = element_text(colour = muted),
+    axis.title = element_text(colour = ink),
+    plot.background = element_rect(fill = "white", colour = NA),
+    plot.margin = margin(8, 9, 4, 4)
+  )
+```
+
+<style>
+html { background: white; }
+body {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 2.6rem clamp(1rem, 4vw, 3.3rem) 2rem;
+  color: #203537;
+  font-family: system-ui, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+h1.title {
+  margin: 0;
+  font-size: 3.25rem;
+  letter-spacing: -.045em;
+  line-height: 1.08;
+}
+h3.subtitle {
+  margin: .45rem 0 0;
+  color: #4b6265;
+  font-size: 1.13rem;
+  font-weight: 400;
+}
+.q4-scenario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem clamp(1.35rem, 7vw, 5.5rem);
+  border-bottom: 1px solid #dfe7e5;
+  margin: 1.45rem 0 1.45rem;
+  padding: 0 0 1.1rem;
+}
+.q4-scenario dt { color: #4b6265; font-size: .85rem; }
+.q4-scenario dd { margin: .16rem 0 0; font-size: 1.03rem; font-weight: 700; }
+.q4-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr);
+  column-gap: 2rem;
+}
+.q4-grid.q4-map-active { grid-template-columns: minmax(0, .79fr) minmax(0, 1.21fr); }
+.q4-panel { min-width: 0; }
+.q4-panel h2 { margin: 0 0 .25rem; font-size: 1.42rem; }
+.q4-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+}
+.q4-panel-heading h2 { margin-bottom: 0; }
+.q4-view-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 2.3rem;
+  padding: .22rem .55rem .22rem .7rem;
+  border: 1px solid #c9d8d5;
+  border-radius: 1.4rem;
+  color: #203537;
+  background: #fff;
+  font: 600 .85rem system-ui, sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.q4-view-switch:focus-visible { outline: 2px solid #25766c; outline-offset: 3px; }
+.q4-switch-track {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  width: 1.85rem;
+  height: 1.05rem;
+  padding: .15rem;
+  border-radius: 1rem;
+  background: #798e8b;
+}
+.q4-switch-track::before {
+  content: "";
+  width: .75rem;
+  height: .75rem;
+  border-radius: 50%;
+  background: #fff;
+}
+.q4-view-switch[aria-checked="true"] .q4-switch-track {
+  justify-content: flex-end;
+  background: #25766c;
+}
+.q4-map-view, .q4-map-active .q4-ranking-view { display: none; }
+.q4-map-active .q4-map-view { display: block; }
+.q4-map-canvas { overflow-x: auto; }
+.q4-map-scroll { display: none; }
+.q4-panel img { display: block; width: 100%; height: auto; }
+.q4-panel p { margin: .3rem 0; }
+.q4-panel .q4-subhead { color: #4b6265; font-size: .93rem; }
+.q4-panel .q4-note, .q4-sources { color: #4b6265; font-size: .85rem; }
+.q4-sources { border-top: 1px solid #dfe7e5; margin-top: 1.3rem; padding-top: .8rem; }
+.q4-sources a { color: #256359; text-underline-offset: .15em; }
+@media (max-width: 850px) {
+  .q4-grid, .q4-grid.q4-map-active {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 1.5rem;
+  }
+  .q4-panel img { max-width: 620px; }
+  .q4-view-switch { min-height: 2.75rem; }
+}
+@media (max-width: 610px) {
+  .q4-map-canvas img { min-width: 560px; }
+  .q4-map-scroll { display: block; }
+}
+@media (max-width: 460px) {
+  h1.title { font-size: 2.4rem; }
+}
+</style>
+
+<dl class="q4-scenario">
+  <div><dt>City in focus</dt><dd>Toronto</dd></div>
+  <div><dt>Program</dt><dd>Ontario Works</dd></div>
+  <div><dt>Household</dt><dd>Couple with two children</dd></div>
+</dl>
+
+:::::: {#q4-layout .q4-grid}
+::::: {.q4-panel}
+## Monthly budget
+
+<p class="q4-subhead"> Monthly benefit, rent, and other essentials</p>
+
+```{r waterfall, fig.alt="Waterfall of the Toronto monthly budget, with the core benefit above zero, costs subtracted in sequence, and the final shortfall below zero."}
+benefit <- toronto$monthly_benefit
+rent <- toronto$median_rent
+other_basics <- toronto$non_shelter_monthly
+after_rent <- benefit - rent
+shortfall <- toronto$estimated_shortfall
+
+# Each floating bar connects the balance before and after a budget item.
+steps <- data.frame(
+  x = 1:4,
+  start = c(0, benefit, after_rent, 0),
+  end = c(benefit, after_rent, -shortfall, -shortfall),
+  colour = c(benefit_colour, "#8D7B88", "#C9A26B", shortfall_colour),
+  label = c(paste0("+", cad(benefit)), paste0("\u2212", cad(rent)),
+            paste0("\u2212", cad(other_basics)), cad(shortfall))
+)
+steps$bottom <- pmin(steps$start, steps$end)
+steps$top <- pmax(steps$start, steps$end)
+half_bar <- 0.30
+
+ggplot(steps) +
+  geom_hline(yintercept = 0, colour = reference_colour, linewidth = 0.5, linetype = "dashed") +
+  geom_segment(
+    data = steps[1:3, ],
+    aes(x = x + half_bar, xend = x + 1 - half_bar, y = end, yend = end),
+    colour = reference_colour, linewidth = 0.55
+  ) +
+  geom_rect(aes(xmin = x - half_bar, xmax = x + half_bar,
+                ymin = bottom, ymax = top, fill = colour)) +
+  geom_text(data = steps[1:3, ], aes(x = x, y = top, label = label),
+            vjust = -0.75, size = 4, colour = ink, fontface = "bold") +
+  geom_text(data = steps[4, ], aes(x = x, y = bottom, label = label),
+            vjust = -0.8, size = 4.2, colour = "white", fontface = "bold") +
+  scale_fill_identity() +
+  scale_x_continuous(
+    breaks = steps$x,
+    labels = c("Benefit", "Median rent", "Living essentials", "Shortfall"),
+    expand = expansion(add = 0.48)
+  ) +
+  scale_y_continuous(labels = cad, breaks = scales::breaks_width(1000),
+                     expand = expansion(mult = c(0.04, 0.15))) +
+  labs(x = NULL, y = "Monthly balance (CAD)") +
+  chart_theme +
+  theme(panel.grid.major.x = element_blank(),
+        axis.text.x = element_text(colour = ink, margin = margin(t = 7)))
+```
+
+<p class="q4-note">The budget uses a three-bedroom-or-larger apartment. Living essentials are estimated from the 2025 Market Basket Measure.</p>
+:::::
+
+::::: {.q4-panel}
+
+```{=html}
+<div class="q4-panel-heading">
+  <h2>Shortfall by city</h2>
+  <button id="q4-view-switch" class="q4-view-switch" type="button"
+          role="switch" aria-checked="false" aria-controls="q4-spike-view q4-ranking-view">
+    Map view <span class="q4-switch-track" aria-hidden="true"></span>
+  </button>
+</div>
+```
+
+:::: {#q4-ranking-view .q4-ranking-view}
+<p class="q4-subhead">Under the same household and program across 15 Ontario metro areas</p>
+
+```{r city-ranking, fig.alt="Ranked city bars showing estimated monthly shortfalls. Toronto is highlighted, and Windsor is labeled rent unavailable."}
+scenario <- scenario[order(-scenario$estimated_shortfall, scenario$cma), ]
+scenario$position <- rev(seq_len(nrow(scenario)))
+scenario$city_label <- sub("-Waterloo$", "\nWaterloo", scenario$cma)
+scenario$city_label <- sub("St. Catharines-Niagara", "St. Catharines\u2013Niagara",
+                           scenario$city_label, fixed = TRUE)
+
+available <- subset(scenario, !is.na(estimated_shortfall))
+missing <- subset(scenario, is.na(estimated_shortfall))
+in_focus <- available$cma == "Toronto"
+available$colour <- ifelse(in_focus, shortfall_colour, expense_colour)
+available$face <- ifelse(in_focus, "bold", "plain")
+available$label <- paste0(
+  cad(available$estimated_shortfall),
+  ifelse(grepl("Use with Caution", available$reliability, fixed = TRUE), "\u2020", "")
+)
+
+ggplot() +
+  geom_vline(xintercept = 0, colour = reference_colour, linewidth = 0.5, linetype = "dashed") +
+  geom_col(data = available, aes(x = estimated_shortfall, y = position, fill = colour),
+           width = 0.65, orientation = "y") +
+  geom_text(data = available,
+            aes(x = estimated_shortfall, y = position, label = label, fontface = face),
+            hjust = -0.17, size = 3.6, colour = ink) +
+  geom_text(data = missing, aes(x = 0, y = position),
+            label = "Rent unavailable", hjust = -0.04, size = 3.6, colour = muted) +
+  scale_fill_identity() +
+  scale_y_continuous(breaks = scenario$position, labels = scenario$city_label,
+                     expand = expansion(add = 0.55)) +
+  scale_x_continuous(labels = axis_cad, breaks = scales::breaks_width(1000),
+                     expand = expansion(mult = c(0, 0.18))) +
+  labs(x = "Monthly shortfall (CAD)", y = NULL) +
+  chart_theme +
+  theme(panel.grid.major.y = element_blank(), axis.text.y = element_text(size = 10.7))
+```
+
+::::
+
+:::: {#q4-spike-view .q4-map-view}
+<p class="q4-subhead">	Bars show how far each monthly shortfall is above $3,000. Dollar labels show the full shortfall.</p>
+
+::: {.q4-map-canvas role="region" tabindex="0" aria-label="Ontario shortfall spike map"}
+```{r spike-map, fig.width=7.3, fig.height=7.1, fig.alt=paste0("Ontario map of estimated monthly shortfalls. Vertical bars start at a ", cad(map_baseline), " shortfall. The reference scale labels the full shortfall. Toronto is highlighted in red, Thunder Bay is shown in an inset, and Windsor has an open circle for unavailable rent.")}
+# Positions and simplified outlines use Statistics Canada Lambert kilometres.
+# Thunder Bay is translated into the inset at the same map scale.
+geography <- read.csv(params$map_file)
+main_land <- subset(geography, layer == "land" & window == "main")
+inset_land <- subset(geography, layer == "land" & window == "inset")
+map_cities <- merge(
+  scenario[c("cma", "estimated_shortfall", "reliability")],
+  subset(geography, layer == "city", select = c(cma, x, y)),
+  by = "cma", all.x = TRUE
+)
+stopifnot(nrow(map_cities) == nrow(scenario), !anyNA(map_cities[c("x", "y")]))
+
+# At each city, the base represents $2,000 and the bar extends by the difference.
+height_per_dollar <- 0.042
+bar_half_width <- 3.2
+baseline_half_width <- 4.7
+height_from_baseline <- function(amount) (amount - map_baseline) * height_per_dollar
+map_cities$tip_y <- with(map_cities, y + height_from_baseline(estimated_shortfall))
+map_cities$colour <- ifelse(
+  map_cities$cma == "Toronto", focus_colour, expense_colour
+)
+map_cities$face <- ifelse(map_cities$cma == "Toronto", "bold", "plain")
+
+size_examples <- data.frame(
+  estimated_shortfall = map_baseline + c(0, 500, 1000),
+  x = c(289, 368, 447), y = 47,
+  colour = expense_colour
+)
+size_examples$tip_y <- with(size_examples, y + height_from_baseline(estimated_shortfall))
+map_bars <- rbind(
+  subset(map_cities, !is.na(tip_y), select = names(size_examples)), size_examples
+)
+
+# Reposition the labels around closely spaced metro areas.
+label_positions <- data.frame(
+  cma = c("Windsor", "London", "Brantford", "Hamilton", "St. Catharines-Niagara",
+          "Kitchener-Cambridge-Waterloo", "Guelph", "Toronto", "Oshawa", "Barrie",
+          "Peterborough", "Kingston", "Ottawa", "Greater Sudbury"),
+  label_x = c(94, 155, 241, 294, 368, 219, 233, 320, 383, 260, 411, 520, 574, 174),
+  label_y = c(49, 216, 198, 209, 198, 287, 330, 416, 310, 431, 437, 491, 584, 628),
+  hjust = c(0, 1, 1, 0, 0, 1, 1, 0.5, 0, 1, 0, 1, 0, 0)
+)
+map_labels <- merge(label_positions, map_cities, by = "cma", sort = FALSE)
+map_labels$label <- map_labels$cma
+map_labels$label[map_labels$cma == "Kitchener-Cambridge-Waterloo"] <-
+  "Kitchener\u2013Cambridge\u2013\nWaterloo"
+map_labels$label[map_labels$cma == "St. Catharines-Niagara"] <-
+  "St. Catharines\u2013\nNiagara"
+in_focus <- map_labels$cma == "Toronto"
+map_labels$label[in_focus] <- paste("Toronto", cad(map_labels$estimated_shortfall[in_focus]),
+                                  sep = "\n")
+map_labels$label <- paste0(
+  map_labels$label,
+  ifelse(grepl("Use with Caution", map_labels$reliability, fixed = TRUE), "\u2020", "")
+)
+map_labels$anchor_y <- with(map_labels, ifelse(
+  label_y > y, pmax(y, tip_y, na.rm = TRUE), pmin(y, tip_y, na.rm = TRUE)
+))
+thunder_bay <- subset(map_cities, cma == "Thunder Bay")
+
+ggplot() +
+  geom_polygon(data = main_land,
+               aes(x, y, group = polygon_id, subgroup = ring_id), rule = "evenodd",
+               fill = "#F1F3F5", colour = "#ADB5BD", linewidth = .27) +
+  annotate("rect", xmin = 479, xmax = 668, ymin = 10, ymax = 195, fill = "#F5F8F7") +
+  geom_polygon(data = inset_land,
+               aes(x, y, group = polygon_id, subgroup = ring_id), rule = "evenodd",
+               fill = "#F1F3F5", colour = "#ADB5BD", linewidth = .27) +
+  annotate("rect", xmin = 479, xmax = 668, ymin = 10, ymax = 195, fill = NA,
+           colour = "#A7B9B4", linewidth = .35) +
+  geom_segment(data = map_labels, aes(x = x, y = anchor_y, xend = label_x, yend = label_y),
+               colour = "#7D938F", linewidth = .30) +
+  geom_rect(data = map_bars,
+            aes(xmin = x - bar_half_width, xmax = x + bar_half_width,
+                ymin = pmin(y, tip_y), ymax = pmax(y, tip_y), fill = colour)) +
+  geom_segment(data = map_bars,
+               aes(x = x - baseline_half_width, xend = x + baseline_half_width,
+                   y = y, yend = y),
+               colour = reference_colour, linewidth = 0.45) +
+  geom_point(data = subset(map_cities, is.na(estimated_shortfall)), aes(x, y),
+             shape = 21, colour = muted, fill = "white", stroke = .8, size = 2.6) +
+  geom_text(data = map_labels,
+            aes(label_x, label_y, label = label, hjust = hjust, fontface = face),
+            colour = ink, size = 3.18, lineheight = .93) +
+  annotate("text", x = 491, y = 178, label = "Thunder Bay inset", hjust = 0,
+           colour = ink, fontface = "bold", size = 3.05) +
+  geom_text(data = thunder_bay, aes(x = x + 15, y = (y + tip_y) / 2,
+                                   label = cad(estimated_shortfall)),
+            hjust = 0, colour = ink, size = 3.07) +
+  annotate("text", x = 368, y = 154, label = "Monthly shortfall",
+           colour = ink, fontface = "bold", size = 3.15) +
+  geom_text(data = size_examples, aes(x, y = y - 17, label = cad(estimated_shortfall)),
+            colour = muted, size = 3.03) +
+  annotate("text", x = 289, y = 14, label = "baseline", colour = muted, size = 2.65) +
+  scale_fill_identity() +
+  coord_fixed(xlim = c(-5, 684), ylim = c(-12, 693), expand = FALSE) +
+  theme_void() +
+  theme(panel.background = element_rect(fill = "#EEF4F3", colour = NA),
+        plot.background = element_rect(fill = "white", colour = NA),
+        plot.margin = margin(3, 3, 3, 3))
+```
+:::
+::::
+
+<p class="q4-note">	† Use this rent estimate with caution (CMHC). Windsor’s rent estimate for apartments with three or more bedrooms is unavailable.</p>
+:::::
+::::::
+
+<script>
+  (() => {
+    const switchButton = document.getElementById("q4-view-switch");
+    const layout = document.getElementById("q4-layout");
+    switchButton.addEventListener("click", () => {
+      const showingMap = layout.classList.toggle("q4-map-active");
+      switchButton.setAttribute("aria-checked", String(showingMap));
+    });
+  })();
+</script>
+
+<footer class="q4-sources">
+  Estimates use <a href="https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/TableCategory?geographyType=Province&amp;geographyId=35&amp;categoryLevel1=Primary+Rental+Market&amp;categoryLevel2=Median+Rent+%28%24%29">October 2025 CMHC median apartment rent</a>,
+  <a href="https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf">July 2025 maximum core benefits</a>,
+  and <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110006601">Statistics Canada’s Market Basket Measure</a>.
+  Map adapted from <a href="https://www150.statcan.gc.ca/n1/pub/92-160-g/92-160-g2021002-eng.htm">Statistics Canada’s 2021 Census Boundary Files</a>.
+</footer>
