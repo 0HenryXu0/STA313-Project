@@ -1,0 +1,155 @@
+---
+title: "STA313-Q2 Draft"
+output: pdf_document
+date: "2026-11-25"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r setup, include=FALSE}
+# Run once if needed:
+# install.packages("readxl")
+
+workbook <- "q2_original_benefit_vs_rent_2006_2025.xlsx"
+if (!file.exists(workbook)) workbook <- file.choose()
+
+q2 <- readxl::read_excel(workbook, na = c("", "NA"))
+q2 <- subset(
+  q2,
+  household_type == "Single" & bedroom_type == "1 Bedroom" &
+    program %in% c("OW", "ODSP") & year %in% 2006:2025
+)
+q2$rent_share <- 100 * q2$median_rent / q2$monthly_benefit
+q2 <- q2[order(q2$year), ]
+
+draw_q2 <- function(city, figure_heading, show_tooltip = FALSE) {
+  ink <- "#172B36"
+  blue <- "#08667D"
+  muted <- "#526674"
+
+  layout(matrix(1:4, ncol = 1), heights = c(2.15, 3, 3.55, 1.05))
+  par(family = "sans", fg = ink, col.axis = muted)
+
+  # Header follows the reference: question, subtitle, figure label, city menu.
+  par(mar = rep(0, 4), xaxs = "i", yaxs = "i")
+  plot.new()
+  text(
+    .14, .89,
+    "Since 2006, how has median rent changed compared with\nwhat a single person on OW or ODSP receives?",
+    adj = c(0, 1), font = 2, cex = 1.48, col = ink
+  )
+  text(
+    .14, .48,
+    "October median one-bedroom rent as a percentage of the maximum monthly core benefit",
+    adj = 0, cex = .94, col = muted
+  )
+  text(.081, .24, figure_heading, adj = 0, font = 2, cex = 1.45, col = ink)
+  text(
+    .081, .10, paste0("City  [ ", city, "  \u25bc ]"),
+    adj = 0, cex = 1.35, col = blue
+  )
+
+  program_names <- c(
+    OW = "Ontario Works (OW)",
+    ODSP = "Ontario Disability Support Program (ODSP)"
+  )
+  ticks <- c(0, 30, 100, 150, 200, 250)
+
+  for (program_code in names(program_names)) {
+    series <- q2[q2$program == program_code, ]
+    selected <- series[series$cma == city, ]
+    latest <- selected[selected$year == 2025 & is.finite(selected$rent_share), ]
+    is_odsp <- program_code == "ODSP"
+
+    par(mar = c(if (is_odsp) 3.0 else .7, 3.8, 1.65, 2.05))
+    plot(
+      NA_real_, NA_real_, type = "n",
+      xlim = c(2006, 2027.5), ylim = c(0, 260),
+      axes = FALSE, xlab = "", ylab = ""
+    )
+
+    if (is_odsp) {
+      rect(2006, 0, 2014.5, 260, col = "#EDF0F0", border = NA)
+      text(
+        2006.4, 233, "2006–2014\nRates pending\nverification",
+        adj = c(0, 1), cex = .9, col = muted
+      )
+    }
+
+    abline(h = 30, lty = "dotted", col = "#91A5B1", lwd = 1.1)
+    abline(h = 100, lty = "dashed", col = muted, lwd = 1.15)
+
+    for (other_city in setdiff(unique(series$cma), city)) {
+      comparison <- series[series$cma == other_city, ]
+      lines(comparison$year, comparison$rent_share, col = "#C4CDD2", lwd = 1.25)
+    }
+
+    lines(selected$year, selected$rent_share, col = blue, lwd = 2.8)
+    points(latest$year, latest$rent_share, pch = 19, col = blue, cex = 1.05)
+    text(
+      latest$year + .28, latest$rent_share,
+      sprintf("%.0f%%", latest$rent_share),
+      adj = c(0, .5), col = blue, font = 2, cex = .95
+    )
+
+    axis(
+      2, at = ticks, labels = paste0(ticks, "%"),
+      las = 1, tick = FALSE, cex.axis = .88
+    )
+    title(main = program_names[[program_code]], adj = 0, line = .45, cex.main = 1.05)
+
+    if (is_odsp) {
+      axis(1, at = c(2006, 2010, 2015, 2020, 2025), tick = FALSE, cex.axis = .88)
+      mtext("Year", side = 1, line = 1.75, cex = 1.05, col = muted)
+    }
+
+    if (show_tooltip && !is_odsp && nrow(latest) == 1) {
+      tooltip <- sprintf(
+        "%s · %d (OW)\nMedian monthly rent: $%s\nMaximum monthly benefit: $%s\nRent / benefit: %.0f%%",
+        city, latest$year,
+        format(latest$median_rent, big.mark = ",", trim = TRUE),
+        format(latest$monthly_benefit, big.mark = ",", trim = TRUE),
+        latest$rent_share
+      )
+      segments(2019.5, 192, latest$year, latest$rent_share, col = blue)
+      rect(2009.2, 190, 2019.5, 253, col = "white", border = "#A9BCC5")
+      text(2009.6, 247, tooltip, adj = c(0, 1), cex = .81, col = ink)
+    }
+  }
+
+  par(mar = rep(0, 4))
+  plot.new()
+  text(
+    .075, .83,
+    "Blue = selected area   •   Grey = 14 other Ontario metro areas   •   100% = rent equals the full benefit",
+    adj = 0, cex = .88, col = muted
+  )
+  text(
+    .075, .48,
+    "30% is a reference benchmark. Maximum core benefit = basic needs + maximum shelter allowance.",
+    adj = 0, cex = .84, col = muted
+  )
+  text(
+    .075, .16,
+    "Sources: CMHC rental data, ISAC rate sheets and City of Toronto historical OW rates.",
+    adj = 0, cex = .84, col = muted
+  )
+}
+
+save_q2 <- function(filename, city, figure_heading, show_tooltip = FALSE) {
+  png(filename, width = 8.6, height = 11.85, units = "in", res = 300, bg = "white")
+  on.exit(dev.off(), add = TRUE)
+  draw_q2(city, figure_heading, show_tooltip)
+}
+
+save_q2("STA313_Q2_Figure_2a.png", "Toronto", "Figure 2a. Default view")
+
+save_q2(
+  "STA313_Q2_Figure_2b.png",
+  "Thunder Bay",
+  "Figure 2b. After selecting Thunder Bay",
+  show_tooltip = TRUE
+)
+```
