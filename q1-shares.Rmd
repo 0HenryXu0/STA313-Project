@@ -1,0 +1,326 @@
+---
+title: "q1-shares"
+output: html_document
+date: "2026-12-01"
+---
+
+```{r}
+library(tidyverse)
+library(scales)
+
+
+df <- read_csv("provincial_family_long.csv") %>%
+  mutate(
+    date = as.Date(date),
+    program = factor(
+      program,
+      levels = c("OW", "ODSP"),
+      labels = c("Ontario Works", "ODSP")
+    ),
+    family_type = recode(
+      family_type,
+      "Single" = "Single adults",
+      "Single parent" = "Single parents",
+      "Couple" = "Couples"
+    )
+  )
+
+
+
+family_colours <- c(
+  "Single adults" = "#D84300",
+  "Single parents" = "#858E98",
+  "Couples" = "#AAB3BD"
+)
+
+
+# absolute and relative caseload changes
+
+changes <- df %>%
+  filter(
+    date %in% as.Date(c("2003-09-01", "2025-09-01"))
+  ) %>%
+  group_by(program, family_type) %>%
+  summarise(
+    start_share = share_pct[date == as.Date("2003-09-01")],
+    end_share = share_pct[date == as.Date("2025-09-01")],
+    change_pp = end_share - start_share,
+    change_pct = (end_share - start_share) / start_share * 100,
+    .groups = "drop"
+  )
+
+
+# labels
+
+end_labels <- df %>%
+  group_by(program, family_type) %>%
+  slice_max(date, n = 1, with_ties = FALSE) %>%
+  ungroup() %>%
+  left_join(changes, by = c("program", "family_type")) %>%
+  mutate(
+    label = sprintf(
+      "%s\n%+.1f %% (%+.1f%%)",
+      family_type,
+      change_pp,
+      change_pct
+    ),
+
+    label_y = case_when(
+      program == "ODSP" &
+        family_type == "Couples" ~ 18,
+
+      program == "ODSP" &
+        family_type == "Single parents" ~ 8,
+
+      TRUE ~ share_pct
+    ),
+
+    label_face = if_else(
+      family_type == "Single adults",
+      "bold",
+      "plain"
+    )
+  )
+
+
+# historical periods
+
+periods <- tibble(
+  program = factor(
+    c("Ontario Works", "Ontario Works"),
+    levels = c("Ontario Works", "ODSP")
+  ),
+
+  xmin = as.Date(c("2008-10-01", "2020-03-01")),
+  xmax = as.Date(c("2010-01-01", "2021-12-01")),
+
+  label = c("Recession", "Pandemic\nbenefits"),
+
+  shade = c("#E5E7EB", "#D5ECFA"),
+
+  text_colour = c("#555D66", "#0072CE")
+)
+
+
+p_shares <- ggplot(
+  df,
+  aes(
+    x = date,
+    y = share_pct,
+    colour = family_type
+  )
+) +
+
+  # Shaded periods
+  geom_rect(
+    data = periods,
+    aes(
+      xmin = xmin,
+      xmax = xmax,
+      ymin = -Inf,
+      ymax = Inf,
+      fill = shade
+    ),
+    inherit.aes = FALSE,
+    alpha = 0.6
+  ) +
+
+  scale_fill_identity() +
+
+  geom_line(
+    data = df %>%
+      filter(family_type != "Single adults"),
+    linewidth = 0.9
+  ) +
+
+  geom_line(
+    data = df %>%
+      filter(family_type == "Single adults"),
+    linewidth = 1.4
+  ) +
+
+  geom_text(
+    data = periods,
+    aes(
+      x = xmin + (xmax - xmin) / 2,
+      y = 100,
+      label = label
+    ),
+    colour = periods$text_colour,
+    inherit.aes = FALSE,
+    size = 3.5,
+    vjust = 1,
+    lineheight = 0.95
+  ) +
+
+  geom_text(
+    data = end_labels,
+    aes(
+      y = label_y,
+      label = label,
+      fontface = label_face
+    ),
+    nudge_x = 120,
+    hjust = 0,
+    size = 3.8,
+    lineheight = 0.95
+  ) +
+
+  facet_wrap(
+    ~ program,
+    nrow = 1,
+    scales = "fixed",
+    axes = "all_y",
+    axis.labels = "all_y"
+  ) +
+
+  scale_colour_manual(
+    values = family_colours
+  ) +
+
+  scale_y_continuous(
+    breaks = seq(0, 100, 20),
+    labels = label_percent(scale = 1),
+    limits = c(0, 100),
+    expand = expansion(mult = c(0, 0.08))
+  ) +
+
+  scale_x_date(
+    breaks = as.Date(
+      paste0(seq(2005, 2025, 5), "-01-01")
+    ),
+    date_labels = "%Y",
+    expand = expansion(mult = c(0, 0.35))
+  ) +
+
+  labs(
+    title = "Single adults make up a growing share of assistance cases",
+
+subtitle = paste0(
+  "Share of cases by family type, quarterly, 2003–2026.\n",
+  "Labels show absolute and relative changes in shares ",
+  "from Sept 2003 to Sept 2025."
+),
+
+    x = NULL,
+    y = "Share of total cases",
+
+    caption = paste0(
+      "Source: Ontario Data Catalogue, ",
+      "Social Assistance case characteristics (course data)."
+    )
+  ) +
+
+  theme_minimal(base_size = 14) +
+
+  theme(
+    legend.position = "none",
+
+    plot.background = element_rect(
+      fill = "white",
+      colour = NA
+    ),
+
+    panel.background = element_rect(
+      fill = "white",
+      colour = NA
+    ),
+
+    strip.background = element_rect(
+      fill = "white",
+      colour = NA
+    ),
+
+    plot.title = element_text(
+      face = "bold",
+      size = 20,
+      colour = "black"
+    ),
+
+    plot.subtitle = element_text(
+      colour = "grey35",
+      size = 12,
+      margin = margin(b = 25)
+    ),
+
+    strip.text = element_text(
+      face = "bold",
+      size = 17,
+      hjust = 0,
+      colour = "black",
+      margin = margin(b = 10)
+    ),
+
+    panel.grid.major.x = element_blank(),
+    panel.grid.minor = element_blank(),
+
+    panel.grid.major.y = element_line(
+      colour = "#E5E5E5",
+      linewidth = 0.5
+    ),
+
+    axis.line.x = element_line(
+      colour = "black",
+      linewidth = 0.5
+    ),
+
+    axis.line.y = element_line(
+      colour = "black",
+      linewidth = 0.5
+    ),
+
+    axis.ticks.x = element_line(
+      colour = "black"
+    ),
+
+    axis.ticks.y = element_line(
+      colour = "black"
+    ),
+
+    axis.ticks.length = grid::unit(4, "pt"),
+
+    axis.text.x = element_text(
+      colour = "black",
+      size = 12
+    ),
+
+    axis.text.y = element_text(
+      colour = "black",
+      size = 12
+    ),
+
+    axis.title.y = element_text(
+      size = 13,
+      colour = "black",
+      margin = margin(r = 10)
+    ),
+
+    panel.spacing = grid::unit(2, "lines"),
+
+    plot.caption = element_text(
+      hjust = 0,
+      colour = "grey50",
+      size = 11
+    ),
+
+    plot.title.position = "plot",
+    plot.caption.position = "plot",
+
+    plot.margin = margin(15, 25, 15, 15)
+  )
+
+
+
+p_shares
+
+
+ggsave(
+  filename = "Q1_family_shares.png",
+  plot = p_shares,
+  width = 15,
+  height = 6,
+  units = "in",
+  dpi = 300,
+  bg = "white"
+)
+```
