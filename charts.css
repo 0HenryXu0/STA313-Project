@@ -1,0 +1,356 @@
+:root {
+  --background: #ffffff;
+  --panel: #f8fafc;
+  --ink: #172b3a;
+  --muted: #4f626e;
+  --line: #dbe4ea;
+  --comparison: #8695a2;
+  --comparison-light: #c5d0d9;
+  --accent: #15677b;
+  --ow: #a54a28;
+  --odsp: #216c80;
+  --threshold: #9a512f;
+  --single-adults: #a54a28;
+  --single-parents: #5e6d7d;
+  --couples: #387082;
+  --recession: #edf0f4;
+  --pandemic: #dceef5;
+  --shortfall: #b52e38;
+  --rent: #7f6a85;
+  --essentials: #aa7e40;
+  --map-water: #eaf2f6;
+  --map-land: #f5f7f8;
+  --map-border: #a8bac5;
+  --tooltip-background: #213641;
+  --tooltip-text: #f7fafc;
+  --tooltip-muted: #c9d7df;
+  --shadow: rgb(23 43 58 / 16%);
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--background);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.project {
+  max-width: 76rem;
+  margin: auto;
+  padding: 1rem clamp(1rem, 4vw, 3rem) 3rem;
+}
+
+.project > .visualization {
+  border-top: 1px solid var(--line);
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+}
+
+.visualization h2, .visualization h3 {
+  margin: 0 0 .4rem;
+}
+
+.visualization button, .visualization select {
+  font: inherit;
+}
+
+.visualization svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.visualization [hidden] {
+  display: none;
+}
+
+.visualization .chart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+  gap: 1.5rem;
+}
+
+.visualization .chart-scroll {
+  overflow-x: auto;
+}
+
+.visualization .chart-scroll > svg {
+  min-width: 30rem;
+}
+
+.q2 .chart-scroll > svg {
+  max-width: 62rem;
+}
+
+.visualization .chart-error,
+.q4 .q4-map-error {
+  color: var(--shortfall);
+}
+
+.q3 * {
+    box-sizing: border-box;
+}
+
+.q3 {
+    background: var(--panel);
+    color: var(--ink);
+}
+
+.q3 .app {
+    width: 100%;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 15px clamp(14px, 2.2vw, 32px) 13px;
+    overflow: hidden;
+}
+
+.q3 .topbar {
+    flex: 0 0 auto;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding-bottom: 11px;
+    border-bottom: 1px solid var(--line);
+}
+
+.q3 .title-wrap {
+    min-width: 0;
+}
+
+.q3 h2 {
+    margin: 0;
+    font: 500 clamp(21px, 2.2vw, 29px)/1.05 Georgia, serif;
+    letter-spacing: -.035em;
+}
+
+.q3 .controls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.q3 .view-buttons {
+    display: flex;
+    gap: 5px;
+    padding: 3px;
+    background: var(--line);
+    border-radius: 8px;
+}
+
+.q3 .view-btn,
+.q3 select {
+    min-height: 32px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--ink);
+    padding: 6px 11px;
+    font: inherit;
+    font-size: 10px;
+    font-weight: 750;
+}
+
+.q3 .view-btn {
+    cursor: pointer;
+}
+
+.q3 .view-btn[aria-pressed="true"] {
+    color: var(--background);
+    background: var(--ink);
+}
+
+.q3 select {
+    min-width: 220px;
+    border-color: var(--comparison-light);
+    background: var(--panel);
+    cursor: pointer;
+}
+
+.q3 .view-btn:focus-visible,
+.q3 select:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.q3 .legend {
+    flex: 0 0 auto;
+    min-height: 32px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 4px 2px 5px;
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.q3 .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.q3 .swatch {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.q3 .swatch.ow {
+    background: var(--ow);
+}
+
+.q3 .swatch.odsp {
+    background: var(--odsp);
+}
+
+.q3 .threshold-key {
+    width: 19px;
+    height: 0;
+    border-top: 1.5px dashed var(--threshold);
+    display: inline-block;
+}
+
+.q3 .stage {
+    position: relative;
+}
+
+.q3 .view-panel {
+    position: relative;
+    min-width: 0;
+    min-height: 0;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.q3 [hidden] {
+    display: none;
+}
+
+.q3 #dotPlot,
+.q3 #map {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.q3 .chart-scroll {
+    overflow-x: auto;
+}
+
+.q3 #dotPlot {
+    min-width: 44rem;
+}
+
+.q3 .map-base {
+    fill: var(--map-land);
+    stroke: var(--map-border);
+    stroke-width: 1.1;
+}
+
+.q3 .map-leader {
+    stroke: var(--comparison);
+    stroke-width: .85;
+    opacity: .8;
+}
+
+.q3 .map-marker {
+    cursor: crosshair;
+}
+
+.q3 .map-marker .ow-dot {
+    fill: var(--ow);
+    stroke: var(--panel);
+    stroke-width: 1.4;
+}
+
+.q3 .map-marker .odsp-dot {
+    fill: var(--odsp);
+    stroke: var(--panel);
+    stroke-width: 1.4;
+}
+
+.q3 .map-marker:hover circle,
+.q3 .map-marker:focus circle {
+    stroke: var(--ink);
+    stroke-width: 2;
+}
+
+.q3 .tooltip {
+    position: fixed;
+    z-index: 30;
+    max-width: 265px;
+    padding: 9px 11px;
+    border-radius: 7px;
+    background: var(--tooltip-background);
+    color: var(--tooltip-text);
+    font-size: 10px;
+    line-height: 1.5;
+    pointer-events: none;
+    opacity: 0;
+    box-shadow: 0 6px 20px var(--shadow);
+}
+
+.q3 .tooltip.visible {
+    opacity: 1;
+}
+
+.q3 .tooltip-program {
+    margin-top: 0.3rem;
+}
+
+.q3 .tooltip-reliability {
+    margin-top: 0.4rem;
+    color: var(--tooltip-muted);
+}
+
+.q3 .tooltip strong {
+    color: var(--tooltip-text);
+    font-size: 11px;
+}
+
+.q3 .error-state {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    max-width: min(520px, 85%);
+    color: var(--shortfall);
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+@media(max-width:700px) {
+    .q3 .app {
+        padding: 10px 9px;
+    }
+
+    .q3 .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .q3 .controls {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .q3 select {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .q3 .legend {
+        gap: 11px;
+        font-size: 8px;
+    }
+}
