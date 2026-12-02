@@ -2,21 +2,11 @@
 
 ## Start working
 
-1. Open up a port
-
-The data sets needs to be served from a running server, so just opening `index.html` won't work. There are many ways to do this:
-
-First open a terminal, if you are on VS Code you can do it by pressing ``Ctrl + ` ``.
-
-- If you have Python, run `python3 -m http.server` in terminal
-- If you have Mac or Linux, run `nc -l -p 8080` in termincal
-
-Visit https://localhost:8000. Keep terminal open when working, the server needs to be alive to serve assets. You can close it by pressing `Ctrl + C` in terminal when you are done working.
+Run `python3 -m http.server 8000` from the project folder and visit <http://localhost:8000/>. Keep the server running while you explore the story so the page can read the datasets.
 
 ## Project structure
 
-- Project entry point is index.html.
-- Source codes are in `web/`, and each question has its own JavaScript file.
-- We are not using anything R related for the final product.
-- Styles are currently written in a single file in `styles.css`
-
+- `index.html` is the entry point for all four chapters.
+- `web/scroll-story.js` draws the charts and moves the shared city marks as you scroll.
+- `styles.css` defines the layout and chart styles.
+- `datasets/cleaned/` contains the CSV inputs used by the story.
