@@ -1,0 +1,81 @@
+year,program,household_type,annual_welfare_income
+2006,ODSP,Single,12159.599999999999
+2007,ODSP,Single,12381.88
+2008,ODSP,Single,12646.74
+2009,ODSP,Single,12904.56
+2010,ODSP,Single,13350.39
+2011,ODSP,Single,13772.55
+2012,ODSP,Single,13773
+2013,ODSP,Single,13934.01
+2014,ODSP,Single,14094
+2015,ODSP,Single,14239
+2016,ODSP,Single,14433.11
+2017,ODSP,Single,14682.33
+2018,ODSP,Single,14954.38
+2019,ODSP,Single,15118.41
+2020,ODSP,Single,15728
+2021,ODSP,Single,15449.3
+2022,ODSP,Single,15871.45
+2023,ODSP,Single,17038.81
+2024,ODSP,Single,17825.710000000003
+2025,ODSP,Single,18229.82
+2006,OW,Couple - 2 children,20155.02
+2007,OW,Couple - 2 children,21057.78
+2008,OW,Couple - 2 children,21215.2
+2009,OW,Couple - 2 children,22694.69
+2010,OW,Couple - 2 children,24116.48
+2011,OW,Couple - 2 children,24631.309999999998
+2012,OW,Couple - 2 children,24944
+2013,OW,Couple - 2 children,25437
+2014,OW,Couple - 2 children,25987
+2015,OW,Couple - 2 children,27774
+2016,OW,Couple - 2 children,29159.5
+2017,OW,Couple - 2 children,30545
+2018,OW,Couple - 2 children,30997.5
+2019,OW,Couple - 2 children,31484.5
+2020,OW,Couple - 2 children,33906
+2021,OW,Couple - 2 children,32656.5
+2022,OW,Couple - 2 children,33368.43
+2023,OW,Couple - 2 children,34482.549999999996
+2024,OW,Couple - 2 children,35160.82
+2025,OW,Couple - 2 children,35353.34
+2006,OW,Single,7055.5
+2007,OW,Single,7203.5
+2008,OW,Single,7351.96
+2009,OW,Single,7501.26
+2010,OW,Single,7854.0599999999995
+2011,OW,Single,8103.5
+2012,OW,Single,8068
+2013,OW,Single,8224
+2014,OW,Single,8507
+2015,OW,Single,8839
+2016,OW,Single,9178
+2017,OW,Single,9460.5
+2018,OW,Single,9646
+2019,OW,Single,9772.5
+2020,OW,Single,10382
+2021,OW,Single,10104.5
+2022,OW,Single,10252.51
+2023,OW,Single,10472.79
+2024,OW,Single,10455.06
+2025,OW,Single,10241.5
+2006,OW,Single parent - 1 child,15533.779999999999
+2007,OW,Single parent - 1 child,16439.46
+2008,OW,Single parent - 1 child,16683.08
+2009,OW,Single parent - 1 child,17371.66
+2010,OW,Single parent - 1 child,18378.3
+2011,OW,Single parent - 1 child,18651.5
+2012,OW,Single parent - 1 child,18598
+2013,OW,Single parent - 1 child,18854
+2014,OW,Single parent - 1 child,19040
+2015,OW,Single parent - 1 child,19940
+2016,OW,Single parent - 1 child,20529.98
+2017,OW,Single parent - 1 child,21136
+2018,OW,Single parent - 1 child,21462.5
+2019,OW,Single parent - 1 child,21787.5
+2020,OW,Single parent - 1 child,23469
+2021,OW,Single parent - 1 child,23777
+2022,OW,Single parent - 1 child,23101.75
+2023,OW,Single parent - 1 child,23815.27
+2024,OW,Single parent - 1 child,24130.04
+2025,OW,Single parent - 1 child,24162.5

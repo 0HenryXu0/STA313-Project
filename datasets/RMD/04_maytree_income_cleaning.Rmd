@@ -1,0 +1,46 @@
+---
+```{r setup, include=FALSE}
+library(tidyverse)
+library(readxl)
+
+maytree_annual <- read_excel(
+  "Maytree - Walfare in Canada.xlsx",
+  sheet = "3. Incomes over time - Curr $",
+  skip = 2,
+  na = "-"
+) |>
+  filter(str_detect(as.character(Year), "^[0-9]{4}$")) |>
+  mutate(Year = as.integer(Year)) |>
+  filter(between(Year, 2006, 2025)) |>
+  pivot_longer(
+    cols = -Year,
+    names_to = "household_source",
+    values_to = "annual_welfare_income"
+  ) |>
+  mutate(
+    year = Year,
+    program = if_else(
+      household_source == "Unattached single with a disability",
+      "ODSP",
+      "OW"
+    ),
+    household_type = case_when(
+      household_source == "Unattached single considered employable" ~ "Single",
+      household_source == "Unattached single with a disability" ~ "Single",
+      household_source == "Single parent, one child" ~ "Single parent - 1 child",
+      household_source == "Couple, two children" ~ "Couple - 2 children"
+    )
+  ) |>
+  select(
+    year, program, household_type,
+    annual_welfare_income
+  ) |>
+  arrange(program, household_type, year)
+
+dir.create("cleaned_data", showWarnings = FALSE)
+
+write_csv(
+  maytree_annual,
+  "cleaned_data/maytree_annual_welfare_income.csv"
+)
+```

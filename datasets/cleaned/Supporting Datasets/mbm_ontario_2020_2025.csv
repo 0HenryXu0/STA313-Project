@@ -1,0 +1,337 @@
+year,mbm_region,component,annual_amount,mbm_base,dollar_concept,reference_household_size
+2020,"Hamilton/Burlington, Ontario",Clothing,2991,2023 base,Current dollars,4
+2020,"Hamilton/Burlington, Ontario",Communication services,1866,2023 base,Current dollars,4
+2020,"Hamilton/Burlington, Ontario",Food,11912,2023 base,Current dollars,4
+2020,"Hamilton/Burlington, Ontario",Other expenses,7675,2023 base,Current dollars,4
+2020,"Hamilton/Burlington, Ontario",Shelter,19982,2023 base,Current dollars,4
+2020,"Hamilton/Burlington, Ontario",Total threshold,50165,2023 base,Current dollars,4
+2020,"Hamilton/Burlington, Ontario",Transportation,5738,2023 base,Current dollars,4
+2021,"Hamilton/Burlington, Ontario",Clothing,2991,2023 base,Current dollars,4
+2021,"Hamilton/Burlington, Ontario",Communication services,1745,2023 base,Current dollars,4
+2021,"Hamilton/Burlington, Ontario",Food,12167,2023 base,Current dollars,4
+2021,"Hamilton/Burlington, Ontario",Other expenses,7942,2023 base,Current dollars,4
+2021,"Hamilton/Burlington, Ontario",Shelter,20675,2023 base,Current dollars,4
+2021,"Hamilton/Burlington, Ontario",Total threshold,51610,2023 base,Current dollars,4
+2021,"Hamilton/Burlington, Ontario",Transportation,6090,2023 base,Current dollars,4
+2022,"Hamilton/Burlington, Ontario",Clothing,3064,2023 base,Current dollars,4
+2022,"Hamilton/Burlington, Ontario",Communication services,1733,2023 base,Current dollars,4
+2022,"Hamilton/Burlington, Ontario",Food,13381,2023 base,Current dollars,4
+2022,"Hamilton/Burlington, Ontario",Other expenses,8480,2023 base,Current dollars,4
+2022,"Hamilton/Burlington, Ontario",Shelter,22076,2023 base,Current dollars,4
+2022,"Hamilton/Burlington, Ontario",Total threshold,55389,2023 base,Current dollars,4
+2022,"Hamilton/Burlington, Ontario",Transportation,6656,2023 base,Current dollars,4
+2023,"Hamilton/Burlington, Ontario",Clothing,3114,2023 base,Current dollars,4
+2023,"Hamilton/Burlington, Ontario",Communication services,1642,2023 base,Current dollars,4
+2023,"Hamilton/Burlington, Ontario",Food,14401,2023 base,Current dollars,4
+2023,"Hamilton/Burlington, Ontario",Other expenses,8801,2023 base,Current dollars,4
+2023,"Hamilton/Burlington, Ontario",Shelter,22913,2023 base,Current dollars,4
+2023,"Hamilton/Burlington, Ontario",Total threshold,57534,2023 base,Current dollars,4
+2023,"Hamilton/Burlington, Ontario",Transportation,6662,2023 base,Current dollars,4
+2024,"Hamilton/Burlington, Ontario",Clothing,3051,2023 base,Current dollars,4
+2024,"Hamilton/Burlington, Ontario",Communication services,1431,2023 base,Current dollars,4
+2024,"Hamilton/Burlington, Ontario",Food,14679,2023 base,Current dollars,4
+2024,"Hamilton/Burlington, Ontario",Other expenses,9012,2023 base,Current dollars,4
+2024,"Hamilton/Burlington, Ontario",Shelter,23462,2023 base,Current dollars,4
+2024,"Hamilton/Burlington, Ontario",Total threshold,58396,2023 base,Current dollars,4
+2024,"Hamilton/Burlington, Ontario",Transportation,6761,2023 base,Current dollars,4
+2025,"Hamilton/Burlington, Ontario",Clothing,3064,2023 base,Current dollars,4
+2025,"Hamilton/Burlington, Ontario",Communication services,1464,2023 base,Current dollars,4
+2025,"Hamilton/Burlington, Ontario",Food,15151,2023 base,Current dollars,4
+2025,"Hamilton/Burlington, Ontario",Other expenses,9184,2023 base,Current dollars,4
+2025,"Hamilton/Burlington, Ontario",Shelter,23909,2023 base,Current dollars,4
+2025,"Hamilton/Burlington, Ontario",Total threshold,59504,2023 base,Current dollars,4
+2025,"Hamilton/Burlington, Ontario",Transportation,6732,2023 base,Current dollars,4
+2020,"Ontario, population 100,000 to 499,999",Clothing,2991,2023 base,Current dollars,4
+2020,"Ontario, population 100,000 to 499,999",Communication services,1866,2023 base,Current dollars,4
+2020,"Ontario, population 100,000 to 499,999",Food,11913,2023 base,Current dollars,4
+2020,"Ontario, population 100,000 to 499,999",Other expenses,7676,2023 base,Current dollars,4
+2020,"Ontario, population 100,000 to 499,999",Shelter,16685,2023 base,Current dollars,4
+2020,"Ontario, population 100,000 to 499,999",Total threshold,46128,2023 base,Current dollars,4
+2020,"Ontario, population 100,000 to 499,999",Transportation,4997,2023 base,Current dollars,4
+2021,"Ontario, population 100,000 to 499,999",Clothing,2991,2023 base,Current dollars,4
+2021,"Ontario, population 100,000 to 499,999",Communication services,1745,2023 base,Current dollars,4
+2021,"Ontario, population 100,000 to 499,999",Food,12168,2023 base,Current dollars,4
+2021,"Ontario, population 100,000 to 499,999",Other expenses,7942,2023 base,Current dollars,4
+2021,"Ontario, population 100,000 to 499,999",Shelter,17263,2023 base,Current dollars,4
+2021,"Ontario, population 100,000 to 499,999",Total threshold,47426,2023 base,Current dollars,4
+2021,"Ontario, population 100,000 to 499,999",Transportation,5315,2023 base,Current dollars,4
+2022,"Ontario, population 100,000 to 499,999",Clothing,3064,2023 base,Current dollars,4
+2022,"Ontario, population 100,000 to 499,999",Communication services,1733,2023 base,Current dollars,4
+2022,"Ontario, population 100,000 to 499,999",Food,13382,2023 base,Current dollars,4
+2022,"Ontario, population 100,000 to 499,999",Other expenses,8480,2023 base,Current dollars,4
+2022,"Ontario, population 100,000 to 499,999",Shelter,18433,2023 base,Current dollars,4
+2022,"Ontario, population 100,000 to 499,999",Total threshold,50906,2023 base,Current dollars,4
+2022,"Ontario, population 100,000 to 499,999",Transportation,5814,2023 base,Current dollars,4
+2023,"Ontario, population 100,000 to 499,999",Clothing,3114,2023 base,Current dollars,4
+2023,"Ontario, population 100,000 to 499,999",Communication services,1642,2023 base,Current dollars,4
+2023,"Ontario, population 100,000 to 499,999",Food,14402,2023 base,Current dollars,4
+2023,"Ontario, population 100,000 to 499,999",Other expenses,8802,2023 base,Current dollars,4
+2023,"Ontario, population 100,000 to 499,999",Shelter,19132,2023 base,Current dollars,4
+2023,"Ontario, population 100,000 to 499,999",Total threshold,52922,2023 base,Current dollars,4
+2023,"Ontario, population 100,000 to 499,999",Transportation,5830,2023 base,Current dollars,4
+2024,"Ontario, population 100,000 to 499,999",Clothing,3051,2023 base,Current dollars,4
+2024,"Ontario, population 100,000 to 499,999",Communication services,1431,2023 base,Current dollars,4
+2024,"Ontario, population 100,000 to 499,999",Food,14681,2023 base,Current dollars,4
+2024,"Ontario, population 100,000 to 499,999",Other expenses,9013,2023 base,Current dollars,4
+2024,"Ontario, population 100,000 to 499,999",Shelter,19590,2023 base,Current dollars,4
+2024,"Ontario, population 100,000 to 499,999",Total threshold,53694,2023 base,Current dollars,4
+2024,"Ontario, population 100,000 to 499,999",Transportation,5929,2023 base,Current dollars,4
+2025,"Ontario, population 100,000 to 499,999",Clothing,3064,2023 base,Current dollars,4
+2025,"Ontario, population 100,000 to 499,999",Communication services,1464,2023 base,Current dollars,4
+2025,"Ontario, population 100,000 to 499,999",Food,15152,2023 base,Current dollars,4
+2025,"Ontario, population 100,000 to 499,999",Other expenses,9185,2023 base,Current dollars,4
+2025,"Ontario, population 100,000 to 499,999",Shelter,19964,2023 base,Current dollars,4
+2025,"Ontario, population 100,000 to 499,999",Total threshold,54744,2023 base,Current dollars,4
+2025,"Ontario, population 100,000 to 499,999",Transportation,5916,2023 base,Current dollars,4
+2020,"Ontario, population 30,000 to 99,999",Clothing,2991,2023 base,Current dollars,4
+2020,"Ontario, population 30,000 to 99,999",Communication services,1866,2023 base,Current dollars,4
+2020,"Ontario, population 30,000 to 99,999",Food,12259,2023 base,Current dollars,4
+2020,"Ontario, population 30,000 to 99,999",Other expenses,7859,2023 base,Current dollars,4
+2020,"Ontario, population 30,000 to 99,999",Shelter,13397,2023 base,Current dollars,4
+2020,"Ontario, population 30,000 to 99,999",Total threshold,42998,2023 base,Current dollars,4
+2020,"Ontario, population 30,000 to 99,999",Transportation,4625,2023 base,Current dollars,4
+2021,"Ontario, population 30,000 to 99,999",Clothing,2991,2023 base,Current dollars,4
+2021,"Ontario, population 30,000 to 99,999",Communication services,1745,2023 base,Current dollars,4
+2021,"Ontario, population 30,000 to 99,999",Food,12522,2023 base,Current dollars,4
+2021,"Ontario, population 30,000 to 99,999",Other expenses,8132,2023 base,Current dollars,4
+2021,"Ontario, population 30,000 to 99,999",Shelter,13862,2023 base,Current dollars,4
+2021,"Ontario, population 30,000 to 99,999",Total threshold,44176,2023 base,Current dollars,4
+2021,"Ontario, population 30,000 to 99,999",Transportation,4924,2023 base,Current dollars,4
+2022,"Ontario, population 30,000 to 99,999",Clothing,3064,2023 base,Current dollars,4
+2022,"Ontario, population 30,000 to 99,999",Communication services,1733,2023 base,Current dollars,4
+2022,"Ontario, population 30,000 to 99,999",Food,13771,2023 base,Current dollars,4
+2022,"Ontario, population 30,000 to 99,999",Other expenses,8683,2023 base,Current dollars,4
+2022,"Ontario, population 30,000 to 99,999",Shelter,14801,2023 base,Current dollars,4
+2022,"Ontario, population 30,000 to 99,999",Total threshold,47439,2023 base,Current dollars,4
+2022,"Ontario, population 30,000 to 99,999",Transportation,5388,2023 base,Current dollars,4
+2023,"Ontario, population 30,000 to 99,999",Clothing,3114,2023 base,Current dollars,4
+2023,"Ontario, population 30,000 to 99,999",Communication services,1642,2023 base,Current dollars,4
+2023,"Ontario, population 30,000 to 99,999",Food,14821,2023 base,Current dollars,4
+2023,"Ontario, population 30,000 to 99,999",Other expenses,9012,2023 base,Current dollars,4
+2023,"Ontario, population 30,000 to 99,999",Shelter,15362,2023 base,Current dollars,4
+2023,"Ontario, population 30,000 to 99,999",Total threshold,49356,2023 base,Current dollars,4
+2023,"Ontario, population 30,000 to 99,999",Transportation,5406,2023 base,Current dollars,4
+2024,"Ontario, population 30,000 to 99,999",Clothing,3051,2023 base,Current dollars,4
+2024,"Ontario, population 30,000 to 99,999",Communication services,1431,2023 base,Current dollars,4
+2024,"Ontario, population 30,000 to 99,999",Food,15107,2023 base,Current dollars,4
+2024,"Ontario, population 30,000 to 99,999",Other expenses,9228,2023 base,Current dollars,4
+2024,"Ontario, population 30,000 to 99,999",Shelter,15730,2023 base,Current dollars,4
+2024,"Ontario, population 30,000 to 99,999",Total threshold,50048,2023 base,Current dollars,4
+2024,"Ontario, population 30,000 to 99,999",Transportation,5501,2023 base,Current dollars,4
+2025,"Ontario, population 30,000 to 99,999",Clothing,3064,2023 base,Current dollars,4
+2025,"Ontario, population 30,000 to 99,999",Communication services,1464,2023 base,Current dollars,4
+2025,"Ontario, population 30,000 to 99,999",Food,15592,2023 base,Current dollars,4
+2025,"Ontario, population 30,000 to 99,999",Other expenses,9404,2023 base,Current dollars,4
+2025,"Ontario, population 30,000 to 99,999",Shelter,16030,2023 base,Current dollars,4
+2025,"Ontario, population 30,000 to 99,999",Total threshold,51047,2023 base,Current dollars,4
+2025,"Ontario, population 30,000 to 99,999",Transportation,5493,2023 base,Current dollars,4
+2020,"Ontario, population 500,000 and over",Clothing,2991,2023 base,Current dollars,4
+2020,"Ontario, population 500,000 and over",Communication services,1866,2023 base,Current dollars,4
+2020,"Ontario, population 500,000 and over",Food,11940,2023 base,Current dollars,4
+2020,"Ontario, population 500,000 and over",Other expenses,7690,2023 base,Current dollars,4
+2020,"Ontario, population 500,000 and over",Shelter,17319,2023 base,Current dollars,4
+2020,"Ontario, population 500,000 and over",Total threshold,46706,2023 base,Current dollars,4
+2020,"Ontario, population 500,000 and over",Transportation,4900,2023 base,Current dollars,4
+2021,"Ontario, population 500,000 and over",Clothing,2991,2023 base,Current dollars,4
+2021,"Ontario, population 500,000 and over",Communication services,1745,2023 base,Current dollars,4
+2021,"Ontario, population 500,000 and over",Food,12196,2023 base,Current dollars,4
+2021,"Ontario, population 500,000 and over",Other expenses,7957,2023 base,Current dollars,4
+2021,"Ontario, population 500,000 and over",Shelter,17919,2023 base,Current dollars,4
+2021,"Ontario, population 500,000 and over",Total threshold,48020,2023 base,Current dollars,4
+2021,"Ontario, population 500,000 and over",Transportation,5211,2023 base,Current dollars,4
+2022,"Ontario, population 500,000 and over",Clothing,3064,2023 base,Current dollars,4
+2022,"Ontario, population 500,000 and over",Communication services,1733,2023 base,Current dollars,4
+2022,"Ontario, population 500,000 and over",Food,13413,2023 base,Current dollars,4
+2022,"Ontario, population 500,000 and over",Other expenses,8496,2023 base,Current dollars,4
+2022,"Ontario, population 500,000 and over",Shelter,19133,2023 base,Current dollars,4
+2022,"Ontario, population 500,000 and over",Total threshold,51538,2023 base,Current dollars,4
+2022,"Ontario, population 500,000 and over",Transportation,5700,2023 base,Current dollars,4
+2023,"Ontario, population 500,000 and over",Clothing,3114,2023 base,Current dollars,4
+2023,"Ontario, population 500,000 and over",Communication services,1642,2023 base,Current dollars,4
+2023,"Ontario, population 500,000 and over",Food,14435,2023 base,Current dollars,4
+2023,"Ontario, population 500,000 and over",Other expenses,8818,2023 base,Current dollars,4
+2023,"Ontario, population 500,000 and over",Shelter,19859,2023 base,Current dollars,4
+2023,"Ontario, population 500,000 and over",Total threshold,53582,2023 base,Current dollars,4
+2023,"Ontario, population 500,000 and over",Transportation,5714,2023 base,Current dollars,4
+2024,"Ontario, population 500,000 and over",Clothing,3051,2023 base,Current dollars,4
+2024,"Ontario, population 500,000 and over",Communication services,1431,2023 base,Current dollars,4
+2024,"Ontario, population 500,000 and over",Food,14714,2023 base,Current dollars,4
+2024,"Ontario, population 500,000 and over",Other expenses,9030,2023 base,Current dollars,4
+2024,"Ontario, population 500,000 and over",Shelter,20335,2023 base,Current dollars,4
+2024,"Ontario, population 500,000 and over",Total threshold,54369,2023 base,Current dollars,4
+2024,"Ontario, population 500,000 and over",Transportation,5809,2023 base,Current dollars,4
+2025,"Ontario, population 500,000 and over",Clothing,3064,2023 base,Current dollars,4
+2025,"Ontario, population 500,000 and over",Communication services,1464,2023 base,Current dollars,4
+2025,"Ontario, population 500,000 and over",Food,15187,2023 base,Current dollars,4
+2025,"Ontario, population 500,000 and over",Other expenses,9202,2023 base,Current dollars,4
+2025,"Ontario, population 500,000 and over",Shelter,20722,2023 base,Current dollars,4
+2025,"Ontario, population 500,000 and over",Total threshold,55434,2023 base,Current dollars,4
+2025,"Ontario, population 500,000 and over",Transportation,5795,2023 base,Current dollars,4
+2020,"Ontario, population under 30,000",Clothing,2991,2023 base,Current dollars,4
+2020,"Ontario, population under 30,000",Communication services,1866,2023 base,Current dollars,4
+2020,"Ontario, population under 30,000",Food,12450,2023 base,Current dollars,4
+2020,"Ontario, population under 30,000",Other expenses,7960,2023 base,Current dollars,4
+2020,"Ontario, population under 30,000",Shelter,13027,2023 base,Current dollars,4
+2020,"Ontario, population under 30,000",Total threshold,44306,2023 base,Current dollars,4
+2020,"Ontario, population under 30,000",Transportation,6012,2023 base,Current dollars,4
+2021,"Ontario, population under 30,000",Clothing,2991,2023 base,Current dollars,4
+2021,"Ontario, population under 30,000",Communication services,1745,2023 base,Current dollars,4
+2021,"Ontario, population under 30,000",Food,12716,2023 base,Current dollars,4
+2021,"Ontario, population under 30,000",Other expenses,8236,2023 base,Current dollars,4
+2021,"Ontario, population under 30,000",Shelter,13479,2023 base,Current dollars,4
+2021,"Ontario, population under 30,000",Total threshold,45628,2023 base,Current dollars,4
+2021,"Ontario, population under 30,000",Transportation,6460,2023 base,Current dollars,4
+2022,"Ontario, population under 30,000",Clothing,3064,2023 base,Current dollars,4
+2022,"Ontario, population under 30,000",Communication services,1733,2023 base,Current dollars,4
+2022,"Ontario, population under 30,000",Food,13985,2023 base,Current dollars,4
+2022,"Ontario, population under 30,000",Other expenses,8794,2023 base,Current dollars,4
+2022,"Ontario, population under 30,000",Shelter,14392,2023 base,Current dollars,4
+2022,"Ontario, population under 30,000",Total threshold,49057,2023 base,Current dollars,4
+2022,"Ontario, population under 30,000",Transportation,7090,2023 base,Current dollars,4
+2023,"Ontario, population under 30,000",Clothing,3114,2023 base,Current dollars,4
+2023,"Ontario, population under 30,000",Communication services,1642,2023 base,Current dollars,4
+2023,"Ontario, population under 30,000",Food,15051,2023 base,Current dollars,4
+2023,"Ontario, population under 30,000",Other expenses,9128,2023 base,Current dollars,4
+2023,"Ontario, population under 30,000",Shelter,14938,2023 base,Current dollars,4
+2023,"Ontario, population under 30,000",Total threshold,51036,2023 base,Current dollars,4
+2023,"Ontario, population under 30,000",Transportation,7163,2023 base,Current dollars,4
+2024,"Ontario, population under 30,000",Clothing,3051,2023 base,Current dollars,4
+2024,"Ontario, population under 30,000",Communication services,1431,2023 base,Current dollars,4
+2024,"Ontario, population under 30,000",Food,15342,2023 base,Current dollars,4
+2024,"Ontario, population under 30,000",Other expenses,9346,2023 base,Current dollars,4
+2024,"Ontario, population under 30,000",Shelter,15296,2023 base,Current dollars,4
+2024,"Ontario, population under 30,000",Total threshold,51816,2023 base,Current dollars,4
+2024,"Ontario, population under 30,000",Transportation,7350,2023 base,Current dollars,4
+2025,"Ontario, population under 30,000",Clothing,3064,2023 base,Current dollars,4
+2025,"Ontario, population under 30,000",Communication services,1464,2023 base,Current dollars,4
+2025,"Ontario, population under 30,000",Food,15835,2023 base,Current dollars,4
+2025,"Ontario, population under 30,000",Other expenses,9525,2023 base,Current dollars,4
+2025,"Ontario, population under 30,000",Shelter,15587,2023 base,Current dollars,4
+2025,"Ontario, population under 30,000",Total threshold,52873,2023 base,Current dollars,4
+2025,"Ontario, population under 30,000",Transportation,7398,2023 base,Current dollars,4
+2020,"Ontario, rural",Clothing,2991,2023 base,Current dollars,4
+2020,"Ontario, rural",Communication services,1929,2023 base,Current dollars,4
+2020,"Ontario, rural",Food,12591,2023 base,Current dollars,4
+2020,"Ontario, rural",Other expenses,8035,2023 base,Current dollars,4
+2020,"Ontario, rural",Shelter,12960,2023 base,Current dollars,4
+2020,"Ontario, rural",Total threshold,44519,2023 base,Current dollars,4
+2020,"Ontario, rural",Transportation,6012,2023 base,Current dollars,4
+2021,"Ontario, rural",Clothing,2991,2023 base,Current dollars,4
+2021,"Ontario, rural",Communication services,1804,2023 base,Current dollars,4
+2021,"Ontario, rural",Food,12861,2023 base,Current dollars,4
+2021,"Ontario, rural",Other expenses,8314,2023 base,Current dollars,4
+2021,"Ontario, rural",Shelter,13410,2023 base,Current dollars,4
+2021,"Ontario, rural",Total threshold,45840,2023 base,Current dollars,4
+2021,"Ontario, rural",Transportation,6460,2023 base,Current dollars,4
+2022,"Ontario, rural",Clothing,3064,2023 base,Current dollars,4
+2022,"Ontario, rural",Communication services,1791,2023 base,Current dollars,4
+2022,"Ontario, rural",Food,14144,2023 base,Current dollars,4
+2022,"Ontario, rural",Other expenses,8877,2023 base,Current dollars,4
+2022,"Ontario, rural",Shelter,14318,2023 base,Current dollars,4
+2022,"Ontario, rural",Total threshold,49284,2023 base,Current dollars,4
+2022,"Ontario, rural",Transportation,7090,2023 base,Current dollars,4
+2023,"Ontario, rural",Clothing,3114,2023 base,Current dollars,4
+2023,"Ontario, rural",Communication services,1698,2023 base,Current dollars,4
+2023,"Ontario, rural",Food,15222,2023 base,Current dollars,4
+2023,"Ontario, rural",Other expenses,9214,2023 base,Current dollars,4
+2023,"Ontario, rural",Shelter,14861,2023 base,Current dollars,4
+2023,"Ontario, rural",Total threshold,51272,2023 base,Current dollars,4
+2023,"Ontario, rural",Transportation,7163,2023 base,Current dollars,4
+2024,"Ontario, rural",Clothing,3051,2023 base,Current dollars,4
+2024,"Ontario, rural",Communication services,1479,2023 base,Current dollars,4
+2024,"Ontario, rural",Food,15516,2023 base,Current dollars,4
+2024,"Ontario, rural",Other expenses,9435,2023 base,Current dollars,4
+2024,"Ontario, rural",Shelter,15217,2023 base,Current dollars,4
+2024,"Ontario, rural",Total threshold,52048,2023 base,Current dollars,4
+2024,"Ontario, rural",Transportation,7350,2023 base,Current dollars,4
+2025,"Ontario, rural",Clothing,3064,2023 base,Current dollars,4
+2025,"Ontario, rural",Communication services,1513,2023 base,Current dollars,4
+2025,"Ontario, rural",Food,16015,2023 base,Current dollars,4
+2025,"Ontario, rural",Other expenses,9615,2023 base,Current dollars,4
+2025,"Ontario, rural",Shelter,15507,2023 base,Current dollars,4
+2025,"Ontario, rural",Total threshold,53112,2023 base,Current dollars,4
+2025,"Ontario, rural",Transportation,7398,2023 base,Current dollars,4
+2020,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Clothing,2991,2023 base,Current dollars,4
+2020,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Communication services,1866,2023 base,Current dollars,4
+2020,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Food,12257,2023 base,Current dollars,4
+2020,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Other expenses,7858,2023 base,Current dollars,4
+2020,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Shelter,19484,2023 base,Current dollars,4
+2020,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Total threshold,49645,2023 base,Current dollars,4
+2020,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Transportation,5189,2023 base,Current dollars,4
+2021,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Clothing,2991,2023 base,Current dollars,4
+2021,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Communication services,1745,2023 base,Current dollars,4
+2021,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Food,12519,2023 base,Current dollars,4
+2021,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Other expenses,8131,2023 base,Current dollars,4
+2021,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Shelter,20160,2023 base,Current dollars,4
+2021,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Total threshold,51026,2023 base,Current dollars,4
+2021,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Transportation,5480,2023 base,Current dollars,4
+2022,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Clothing,3064,2023 base,Current dollars,4
+2022,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Communication services,1733,2023 base,Current dollars,4
+2022,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Food,13768,2023 base,Current dollars,4
+2022,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Other expenses,8681,2023 base,Current dollars,4
+2022,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Shelter,21525,2023 base,Current dollars,4
+2022,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Total threshold,54752,2023 base,Current dollars,4
+2022,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Transportation,5980,2023 base,Current dollars,4
+2023,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Clothing,3114,2023 base,Current dollars,4
+2023,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Communication services,1642,2023 base,Current dollars,4
+2023,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Food,14818,2023 base,Current dollars,4
+2023,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Other expenses,9011,2023 base,Current dollars,4
+2023,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Shelter,22342,2023 base,Current dollars,4
+2023,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Total threshold,56889,2023 base,Current dollars,4
+2023,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Transportation,5962,2023 base,Current dollars,4
+2024,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Clothing,3051,2023 base,Current dollars,4
+2024,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Communication services,1431,2023 base,Current dollars,4
+2024,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Food,15104,2023 base,Current dollars,4
+2024,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Other expenses,9227,2023 base,Current dollars,4
+2024,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Shelter,22877,2023 base,Current dollars,4
+2024,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Total threshold,57712,2023 base,Current dollars,4
+2024,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Transportation,6022,2023 base,Current dollars,4
+2025,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Clothing,3064,2023 base,Current dollars,4
+2025,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Communication services,1464,2023 base,Current dollars,4
+2025,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Food,15590,2023 base,Current dollars,4
+2025,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Other expenses,9403,2023 base,Current dollars,4
+2025,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Shelter,23313,2023 base,Current dollars,4
+2025,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Total threshold,58803,2023 base,Current dollars,4
+2025,"Ottawa-Gatineau, Ontario part, Ontario/Quebec",Transportation,5969,2023 base,Current dollars,4
+2020,"Toronto, Ontario",Clothing,2991,2023 base,Current dollars,4
+2020,"Toronto, Ontario",Communication services,1866,2023 base,Current dollars,4
+2020,"Toronto, Ontario",Food,11784,2023 base,Current dollars,4
+2020,"Toronto, Ontario",Other expenses,7608,2023 base,Current dollars,4
+2020,"Toronto, Ontario",Shelter,22391,2023 base,Current dollars,4
+2020,"Toronto, Ontario",Total threshold,53138,2023 base,Current dollars,4
+2020,"Toronto, Ontario",Transportation,6498,2023 base,Current dollars,4
+2021,"Toronto, Ontario",Clothing,2991,2023 base,Current dollars,4
+2021,"Toronto, Ontario",Communication services,1745,2023 base,Current dollars,4
+2021,"Toronto, Ontario",Food,12037,2023 base,Current dollars,4
+2021,"Toronto, Ontario",Other expenses,7872,2023 base,Current dollars,4
+2021,"Toronto, Ontario",Shelter,23167,2023 base,Current dollars,4
+2021,"Toronto, Ontario",Total threshold,54673,2023 base,Current dollars,4
+2021,"Toronto, Ontario",Transportation,6861,2023 base,Current dollars,4
+2022,"Toronto, Ontario",Clothing,3064,2023 base,Current dollars,4
+2022,"Toronto, Ontario",Communication services,1733,2023 base,Current dollars,4
+2022,"Toronto, Ontario",Food,13237,2023 base,Current dollars,4
+2022,"Toronto, Ontario",Other expenses,8405,2023 base,Current dollars,4
+2022,"Toronto, Ontario",Shelter,24737,2023 base,Current dollars,4
+2022,"Toronto, Ontario",Total threshold,58662,2023 base,Current dollars,4
+2022,"Toronto, Ontario",Transportation,7486,2023 base,Current dollars,4
+2023,"Toronto, Ontario",Clothing,3114,2023 base,Current dollars,4
+2023,"Toronto, Ontario",Communication services,1642,2023 base,Current dollars,4
+2023,"Toronto, Ontario",Food,14247,2023 base,Current dollars,4
+2023,"Toronto, Ontario",Other expenses,8724,2023 base,Current dollars,4
+2023,"Toronto, Ontario",Shelter,25675,2023 base,Current dollars,4
+2023,"Toronto, Ontario",Total threshold,60864,2023 base,Current dollars,4
+2023,"Toronto, Ontario",Transportation,7463,2023 base,Current dollars,4
+2024,"Toronto, Ontario",Clothing,3051,2023 base,Current dollars,4
+2024,"Toronto, Ontario",Communication services,1431,2023 base,Current dollars,4
+2024,"Toronto, Ontario",Food,14522,2023 base,Current dollars,4
+2024,"Toronto, Ontario",Other expenses,8932,2023 base,Current dollars,4
+2024,"Toronto, Ontario",Shelter,26290,2023 base,Current dollars,4
+2024,"Toronto, Ontario",Total threshold,61763,2023 base,Current dollars,4
+2024,"Toronto, Ontario",Transportation,7537,2023 base,Current dollars,4
+2025,"Toronto, Ontario",Clothing,3064,2023 base,Current dollars,4
+2025,"Toronto, Ontario",Communication services,1464,2023 base,Current dollars,4
+2025,"Toronto, Ontario",Food,14988,2023 base,Current dollars,4
+2025,"Toronto, Ontario",Other expenses,9103,2023 base,Current dollars,4
+2025,"Toronto, Ontario",Shelter,26791,2023 base,Current dollars,4
+2025,"Toronto, Ontario",Total threshold,62880,2023 base,Current dollars,4
+2025,"Toronto, Ontario",Transportation,7469,2023 base,Current dollars,4

@@ -1,0 +1,601 @@
+year,cma,program,household_type,bedroom_type,median_rent,monthly_benefit,rent_burden_pct,monthly_rent_gap,basic_needs,max_shelter,rate_source,source_status,reference_date,reliability
+2006,Barrie,ODSP,Single,1 Bedroom,800,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Barrie,OW,Single,1 Bedroom,800,536,149.2537313432836,264,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Barrie,ODSP,Single,1 Bedroom,810,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Barrie,OW,Single,1 Bedroom,810,548,147.8102189781022,262,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Barrie,ODSP,Single,1 Bedroom,825,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Barrie,OW,Single,1 Bedroom,825,560,147.32142857142858,265,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Barrie,ODSP,Single,1 Bedroom,825,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Barrie,OW,Single,1 Bedroom,825,572,144.23076923076923,253,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Barrie,ODSP,Single,1 Bedroom,850,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Barrie,OW,Single,1 Bedroom,850,585,145.2991452991453,265,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Barrie,ODSP,Single,1 Bedroom,875,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Barrie,OW,Single,1 Bedroom,875,592,147.80405405405406,283,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Barrie,ODSP,Single,1 Bedroom,880,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Barrie,OW,Single,1 Bedroom,880,599,146.91151919866445,281,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Barrie,ODSP,Single,1 Bedroom,895,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Barrie,OW,Single,1 Bedroom,895,626,142.97124600638978,269,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Barrie,ODSP,Single,1 Bedroom,957,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Barrie,OW,Single,1 Bedroom,957,656,145.8841463414634,301,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Barrie,ODSP,Single,1 Bedroom,983,1098,89.5264116575592,-115,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Barrie,OW,Single,1 Bedroom,983,656,149.84756097560975,327,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Barrie,ODSP,Single,1 Bedroom,1005,1128,89.09574468085107,-123,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Barrie,OW,Single,1 Bedroom,1005,706,142.3512747875354,299,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Barrie,ODSP,Single,1 Bedroom,1017,1151,88.35794960903561,-134,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Barrie,OW,Single,1 Bedroom,1017,721,141.05409153952843,296,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Barrie,ODSP,Single,1 Bedroom,1132,1169,96.83490162532078,-37,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Barrie,OW,Single,1 Bedroom,1132,733,154.43383356070942,399,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Barrie,ODSP,Single,1 Bedroom,1120,1169,95.80838323353294,-49,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Barrie,OW,Single,1 Bedroom,1120,733,152.7967257844475,387,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Barrie,ODSP,Single,1 Bedroom,1188,1169,101.62532078699743,19,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Barrie,OW,Single,1 Bedroom,1188,733,162.07366984993178,455,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Barrie,ODSP,Single,1 Bedroom,1248,1169,106.7579127459367,79,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,Barrie,OW,Single,1 Bedroom,1248,733,170.25920873124147,515,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,Barrie,ODSP,Single,1 Bedroom,1300,1228,105.86319218241043,72,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,Barrie,OW,Single,1 Bedroom,1300,733,177.35334242837652,567,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,Barrie,ODSP,Single,1 Bedroom,1400,1308,107.03363914373088,92,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2023,Barrie,OW,Single,1 Bedroom,1400,733,190.99590723055934,667,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2024,Barrie,ODSP,Single,1 Bedroom,1500,1368,109.64912280701755,132,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2024,Barrie,OW,Single,1 Bedroom,1500,733,204.63847203274216,767,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2025,Barrie,ODSP,Single,1 Bedroom,1594,1408,113.21022727272727,186,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Very good
+2025,Barrie,OW,Single,1 Bedroom,1594,733,217.46248294679398,861,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Very good
+2006,Brantford,ODSP,Single,1 Bedroom,665,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Brantford,OW,Single,1 Bedroom,665,536,124.06716417910448,129,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Brantford,ODSP,Single,1 Bedroom,675,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Brantford,OW,Single,1 Bedroom,675,548,123.17518248175182,127,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Brantford,ODSP,Single,1 Bedroom,691,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Brantford,OW,Single,1 Bedroom,691,560,123.39285714285714,131,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Brantford,ODSP,Single,1 Bedroom,697,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Brantford,OW,Single,1 Bedroom,697,572,121.85314685314685,125,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Brantford,ODSP,Single,1 Bedroom,710,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Brantford,OW,Single,1 Bedroom,710,585,121.36752136752136,125,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Brantford,ODSP,Single,1 Bedroom,730,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Brantford,OW,Single,1 Bedroom,730,592,123.3108108108108,138,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Brantford,ODSP,Single,1 Bedroom,735,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Brantford,OW,Single,1 Bedroom,735,599,122.70450751252086,136,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Brantford,ODSP,Single,1 Bedroom,758,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Brantford,OW,Single,1 Bedroom,758,626,121.08626198083067,132,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Brantford,ODSP,Single,1 Bedroom,778,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Brantford,OW,Single,1 Bedroom,778,656,118.59756097560975,122,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Brantford,ODSP,Single,1 Bedroom,795,1098,72.40437158469945,-303,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Brantford,OW,Single,1 Bedroom,795,656,121.1890243902439,139,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Brantford,ODSP,Single,1 Bedroom,824,1128,73.04964539007092,-304,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Brantford,OW,Single,1 Bedroom,824,706,116.71388101983003,118,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Brantford,ODSP,Single,1 Bedroom,852,1151,74.02258905299739,-299,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Brantford,OW,Single,1 Bedroom,852,721,118.16920943134535,131,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Brantford,ODSP,Single,1 Bedroom,874,1169,74.76475620188195,-295,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Brantford,OW,Single,1 Bedroom,874,733,119.23601637107777,141,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Brantford,ODSP,Single,1 Bedroom,930,1169,79.5551753635586,-239,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Brantford,OW,Single,1 Bedroom,930,733,126.87585266030014,197,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Brantford,ODSP,Single,1 Bedroom,1000,1169,85.5431993156544,-169,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Brantford,OW,Single,1 Bedroom,1000,733,136.4256480218281,267,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Brantford,ODSP,Single,1 Bedroom,1100,1169,94.09751924721985,-69,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,Brantford,OW,Single,1 Bedroom,1100,733,150.0682128240109,367,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,Brantford,ODSP,Single,1 Bedroom,1100,1228,89.57654723127035,-128,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,Brantford,OW,Single,1 Bedroom,1100,733,150.0682128240109,367,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,Brantford,ODSP,Single,1 Bedroom,1193,1308,91.20795107033639,-115,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Very good
+2023,Brantford,OW,Single,1 Bedroom,1193,733,162.75579809004094,460,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Very good
+2024,Brantford,ODSP,Single,1 Bedroom,1399,1368,102.26608187134502,31,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Very good
+2024,Brantford,OW,Single,1 Bedroom,1399,733,190.8594815825375,666,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Very good
+2025,Brantford,ODSP,Single,1 Bedroom,1408,1408,100,0,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2025,Brantford,OW,Single,1 Bedroom,1408,733,192.08731241473396,675,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2006,Greater Sudbury,ODSP,Single,1 Bedroom,550,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Greater Sudbury,OW,Single,1 Bedroom,550,536,102.61194029850746,14,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Greater Sudbury,ODSP,Single,1 Bedroom,600,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Greater Sudbury,OW,Single,1 Bedroom,600,548,109.48905109489051,52,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Greater Sudbury,ODSP,Single,1 Bedroom,650,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Greater Sudbury,OW,Single,1 Bedroom,650,560,116.07142857142857,90,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Greater Sudbury,ODSP,Single,1 Bedroom,675,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Greater Sudbury,OW,Single,1 Bedroom,675,572,118.00699300699301,103,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Greater Sudbury,ODSP,Single,1 Bedroom,675,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Greater Sudbury,OW,Single,1 Bedroom,675,585,115.38461538461539,90,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Greater Sudbury,ODSP,Single,1 Bedroom,700,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Greater Sudbury,OW,Single,1 Bedroom,700,592,118.24324324324324,108,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Greater Sudbury,ODSP,Single,1 Bedroom,725,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Greater Sudbury,OW,Single,1 Bedroom,725,599,121.03505843071787,126,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Greater Sudbury,ODSP,Single,1 Bedroom,750,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Greater Sudbury,OW,Single,1 Bedroom,750,626,119.80830670926518,124,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Greater Sudbury,ODSP,Single,1 Bedroom,750,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Greater Sudbury,OW,Single,1 Bedroom,750,656,114.32926829268293,94,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Greater Sudbury,ODSP,Single,1 Bedroom,750,1098,68.30601092896175,-348,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Greater Sudbury,OW,Single,1 Bedroom,750,656,114.32926829268293,94,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Greater Sudbury,ODSP,Single,1 Bedroom,750,1128,66.48936170212765,-378,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Greater Sudbury,OW,Single,1 Bedroom,750,706,106.23229461756374,44,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Greater Sudbury,ODSP,Single,1 Bedroom,850,1151,73.8488271068636,-301,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Greater Sudbury,OW,Single,1 Bedroom,850,721,117.89181692094313,129,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Greater Sudbury,ODSP,Single,1 Bedroom,813,1169,69.54662104362703,-356,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Greater Sudbury,OW,Single,1 Bedroom,813,733,110.91405184174624,80,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Greater Sudbury,ODSP,Single,1 Bedroom,851,1169,72.7972626176219,-318,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Greater Sudbury,OW,Single,1 Bedroom,851,733,116.09822646657571,118,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Greater Sudbury,ODSP,Single,1 Bedroom,888,1169,75.96236099230111,-281,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Greater Sudbury,OW,Single,1 Bedroom,888,733,121.14597544338335,155,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Greater Sudbury,ODSP,Single,1 Bedroom,985,1169,84.26005132591959,-184,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Very good
+2021,Greater Sudbury,OW,Single,1 Bedroom,985,733,134.37926330150069,252,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Very good
+2022,Greater Sudbury,ODSP,Single,1 Bedroom,850,1228,69.21824104234528,-378,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Very good
+2022,Greater Sudbury,OW,Single,1 Bedroom,850,733,115.96180081855388,117,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Very good
+2023,Greater Sudbury,ODSP,Single,1 Bedroom,950,1308,72.62996941896024,-358,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Very good
+2023,Greater Sudbury,OW,Single,1 Bedroom,950,733,129.6043656207367,217,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Very good
+2024,Greater Sudbury,ODSP,Single,1 Bedroom,1057,1368,77.26608187134502,-311,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Very good
+2024,Greater Sudbury,OW,Single,1 Bedroom,1057,733,144.2019099590723,324,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Very good
+2025,Greater Sudbury,ODSP,Single,1 Bedroom,1300,1408,92.32954545454545,-108,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2025,Greater Sudbury,OW,Single,1 Bedroom,1300,733,177.35334242837652,567,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2006,Guelph,ODSP,Single,1 Bedroom,750,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Guelph,OW,Single,1 Bedroom,750,536,139.92537313432837,214,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Guelph,ODSP,Single,1 Bedroom,750,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Guelph,OW,Single,1 Bedroom,750,548,136.86131386861314,202,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Guelph,ODSP,Single,1 Bedroom,775,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Guelph,OW,Single,1 Bedroom,775,560,138.39285714285714,215,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Guelph,ODSP,Single,1 Bedroom,775,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Guelph,OW,Single,1 Bedroom,775,572,135.48951048951048,203,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Guelph,ODSP,Single,1 Bedroom,790,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Guelph,OW,Single,1 Bedroom,790,585,135.04273504273505,205,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Guelph,ODSP,Single,1 Bedroom,795,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Guelph,OW,Single,1 Bedroom,795,592,134.29054054054055,203,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Guelph,ODSP,Single,1 Bedroom,820,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Guelph,OW,Single,1 Bedroom,820,599,136.89482470784642,221,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Guelph,ODSP,Single,1 Bedroom,834,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Guelph,OW,Single,1 Bedroom,834,626,133.22683706070288,208,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Guelph,ODSP,Single,1 Bedroom,856,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Guelph,OW,Single,1 Bedroom,856,656,130.4878048780488,200,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Guelph,ODSP,Single,1 Bedroom,880,1098,80.14571948998179,-218,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Guelph,OW,Single,1 Bedroom,880,656,134.14634146341464,224,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Guelph,ODSP,Single,1 Bedroom,940,1128,83.33333333333333,-188,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Guelph,OW,Single,1 Bedroom,940,706,133.1444759206799,234,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Guelph,ODSP,Single,1 Bedroom,959,1151,83.31885317115551,-192,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Guelph,OW,Single,1 Bedroom,959,721,133.0097087378641,238,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Guelph,ODSP,Single,1 Bedroom,1012,1169,86.56971770744225,-157,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Guelph,OW,Single,1 Bedroom,1012,733,138.06275579809005,279,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Guelph,ODSP,Single,1 Bedroom,1101,1169,94.1830624465355,-68,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Guelph,OW,Single,1 Bedroom,1101,733,150.20463847203274,368,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Guelph,ODSP,Single,1 Bedroom,1170,1169,100.08554319931565,1,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Guelph,OW,Single,1 Bedroom,1170,733,159.61800818553888,437,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Guelph,ODSP,Single,1 Bedroom,1255,1169,107.35671514114628,86,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,Guelph,OW,Single,1 Bedroom,1255,733,171.21418826739426,522,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,Guelph,ODSP,Single,1 Bedroom,1339,1228,109.03908794788273,111,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,Guelph,OW,Single,1 Bedroom,1339,733,182.67394270122784,606,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,Guelph,ODSP,Single,1 Bedroom,1508,1308,115.29051987767583,200,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2023,Guelph,OW,Single,1 Bedroom,1508,733,205.72987721691678,775,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2024,Guelph,ODSP,Single,1 Bedroom,1629,1368,119.07894736842105,261,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2024,Guelph,OW,Single,1 Bedroom,1629,733,222.23738062755797,896,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2025,Guelph,ODSP,Single,1 Bedroom,1691,1408,120.09943181818181,283,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2025,Guelph,OW,Single,1 Bedroom,1691,733,230.69577080491132,958,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2006,Hamilton,ODSP,Single,1 Bedroom,629,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Hamilton,OW,Single,1 Bedroom,629,536,117.35074626865672,93,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Hamilton,ODSP,Single,1 Bedroom,630,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Hamilton,OW,Single,1 Bedroom,630,548,114.96350364963503,82,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Hamilton,ODSP,Single,1 Bedroom,650,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Hamilton,OW,Single,1 Bedroom,650,560,116.07142857142857,90,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Hamilton,ODSP,Single,1 Bedroom,650,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Hamilton,OW,Single,1 Bedroom,650,572,113.63636363636364,78,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Hamilton,ODSP,Single,1 Bedroom,667,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Hamilton,OW,Single,1 Bedroom,667,585,114.01709401709402,82,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Hamilton,ODSP,Single,1 Bedroom,670,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Hamilton,OW,Single,1 Bedroom,670,592,113.17567567567568,78,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Hamilton,ODSP,Single,1 Bedroom,692,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Hamilton,OW,Single,1 Bedroom,692,599,115.52587646076795,93,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Hamilton,ODSP,Single,1 Bedroom,730,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Hamilton,OW,Single,1 Bedroom,730,626,116.61341853035144,104,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Hamilton,ODSP,Single,1 Bedroom,756,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Hamilton,OW,Single,1 Bedroom,756,656,115.2439024390244,100,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Hamilton,ODSP,Single,1 Bedroom,762,1098,69.39890710382514,-336,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Hamilton,OW,Single,1 Bedroom,762,656,116.15853658536585,106,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Hamilton,ODSP,Single,1 Bedroom,825,1128,73.13829787234043,-303,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Hamilton,OW,Single,1 Bedroom,825,706,116.85552407932012,119,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Hamilton,ODSP,Single,1 Bedroom,850,1151,73.8488271068636,-301,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Hamilton,OW,Single,1 Bedroom,850,721,117.89181692094313,129,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Hamilton,ODSP,Single,1 Bedroom,936,1169,80.06843455945253,-233,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Hamilton,OW,Single,1 Bedroom,936,733,127.6944065484311,203,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Hamilton,ODSP,Single,1 Bedroom,988,1169,84.51668092386656,-181,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Hamilton,OW,Single,1 Bedroom,988,733,134.78854024556617,255,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Hamilton,ODSP,Single,1 Bedroom,1035,1169,88.5372112917023,-134,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Hamilton,OW,Single,1 Bedroom,1035,733,141.20054570259208,302,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Hamilton,ODSP,Single,1 Bedroom,1105,1169,94.52523524379812,-64,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,Hamilton,OW,Single,1 Bedroom,1105,733,150.75034106412005,372,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,Hamilton,ODSP,Single,1 Bedroom,1140,1228,92.83387622149837,-88,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,Hamilton,OW,Single,1 Bedroom,1140,733,155.52523874488404,407,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,Hamilton,ODSP,Single,1 Bedroom,1350,1308,103.21100917431193,42,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2023,Hamilton,OW,Single,1 Bedroom,1350,733,184.17462482946794,617,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2024,Hamilton,ODSP,Single,1 Bedroom,1397,1368,102.11988304093568,29,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2024,Hamilton,OW,Single,1 Bedroom,1397,733,190.58663028649386,664,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2025,Hamilton,ODSP,Single,1 Bedroom,1380,1408,98.01136363636364,-28,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2025,Hamilton,OW,Single,1 Bedroom,1380,733,188.2673942701228,647,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2006,Kingston,ODSP,Single,1 Bedroom,685,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Kingston,OW,Single,1 Bedroom,685,536,127.79850746268657,149,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Kingston,ODSP,Single,1 Bedroom,685,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Kingston,OW,Single,1 Bedroom,685,548,125,137,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Kingston,ODSP,Single,1 Bedroom,709,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Kingston,OW,Single,1 Bedroom,709,560,126.60714285714286,149,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Kingston,ODSP,Single,1 Bedroom,729,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Kingston,OW,Single,1 Bedroom,729,572,127.44755244755245,157,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Kingston,ODSP,Single,1 Bedroom,745,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Kingston,OW,Single,1 Bedroom,745,585,127.35042735042735,160,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Kingston,ODSP,Single,1 Bedroom,760,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Kingston,OW,Single,1 Bedroom,760,592,128.3783783783784,168,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Kingston,ODSP,Single,1 Bedroom,795,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Kingston,OW,Single,1 Bedroom,795,599,132.7212020033389,196,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Kingston,ODSP,Single,1 Bedroom,819,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Kingston,OW,Single,1 Bedroom,819,626,130.83067092651757,193,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Kingston,ODSP,Single,1 Bedroom,839,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Kingston,OW,Single,1 Bedroom,839,656,127.89634146341463,183,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Kingston,ODSP,Single,1 Bedroom,850,1098,77.41347905282332,-248,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Kingston,OW,Single,1 Bedroom,850,656,129.5731707317073,194,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Kingston,ODSP,Single,1 Bedroom,875,1128,77.5709219858156,-253,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Kingston,OW,Single,1 Bedroom,875,706,123.93767705382436,169,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Kingston,ODSP,Single,1 Bedroom,893,1151,77.58470894874023,-258,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Kingston,OW,Single,1 Bedroom,893,721,123.85575589459084,172,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Kingston,ODSP,Single,1 Bedroom,925,1169,79.12745936698032,-244,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Kingston,OW,Single,1 Bedroom,925,733,126.19372442019099,192,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Kingston,ODSP,Single,1 Bedroom,1045,1169,89.39264328485885,-124,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Kingston,OW,Single,1 Bedroom,1045,733,142.56480218281038,312,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Kingston,ODSP,Single,1 Bedroom,1100,1169,94.09751924721985,-69,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Kingston,OW,Single,1 Bedroom,1100,733,150.0682128240109,367,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Kingston,ODSP,Single,1 Bedroom,1150,1169,98.37467921300257,-19,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,Kingston,OW,Single,1 Bedroom,1150,733,156.8894952251023,417,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,Kingston,ODSP,Single,1 Bedroom,1195,1228,97.31270358306189,-33,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,Kingston,OW,Single,1 Bedroom,1195,733,163.0286493860846,462,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,Kingston,ODSP,Single,1 Bedroom,1295,1308,99.00611620795107,-13,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2023,Kingston,OW,Single,1 Bedroom,1295,733,176.67121418826738,562,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2024,Kingston,ODSP,Single,1 Bedroom,1400,1368,102.3391812865497,32,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2024,Kingston,OW,Single,1 Bedroom,1400,733,190.99590723055934,667,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2025,Kingston,ODSP,Single,1 Bedroom,1500,1408,106.5340909090909,92,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2025,Kingston,OW,Single,1 Bedroom,1500,733,204.63847203274216,767,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2006,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,672,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,672,536,125.3731343283582,136,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,675,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,675,548,123.17518248175182,127,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,695,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,695,560,124.10714285714286,135,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,706,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,706,572,123.42657342657343,134,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,724,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,724,585,123.76068376068376,139,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,730,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,730,592,123.3108108108108,138,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,750,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,750,599,125.20868113522538,151,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,785,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,785,626,125.39936102236422,159,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,798,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,798,656,121.64634146341463,142,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,815,1098,74.22586520947176,-283,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,815,656,124.23780487804878,159,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,849,1128,75.26595744680851,-279,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,849,706,120.25495750708215,143,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,886,1151,76.97654213727193,-265,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,886,721,122.88488210818308,165,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,943,1169,80.6672369546621,-226,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,943,733,128.6493860845839,210,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,992,1169,84.85885372112917,-177,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,992,733,135.33424283765348,259,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,1030,1169,88.10949529512403,-139,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,1030,733,140.51841746248294,297,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,1100,1169,94.09751924721985,-69,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,1100,733,150.0682128240109,367,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,1213,1228,98.7785016286645,-15,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,1213,733,165.4843110504775,480,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,1343,1308,102.67584097859327,35,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2023,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,1343,733,183.21964529331515,610,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2024,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,1467,1368,107.23684210526316,99,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2024,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,1467,733,200.13642564802183,734,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2025,Kitchener-Cambridge-Waterloo,ODSP,Single,1 Bedroom,1599,1408,113.5653409090909,191,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2025,Kitchener-Cambridge-Waterloo,OW,Single,1 Bedroom,1599,733,218.14461118690315,866,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2006,London,ODSP,Single,1 Bedroom,625,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,London,OW,Single,1 Bedroom,625,536,116.6044776119403,89,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,London,ODSP,Single,1 Bedroom,649,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,London,OW,Single,1 Bedroom,649,548,118.43065693430657,101,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,London,ODSP,Single,1 Bedroom,665,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,London,OW,Single,1 Bedroom,665,560,118.75,105,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,London,ODSP,Single,1 Bedroom,679,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,London,OW,Single,1 Bedroom,679,572,118.7062937062937,107,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,London,ODSP,Single,1 Bedroom,686,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,London,OW,Single,1 Bedroom,686,585,117.26495726495726,101,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,London,ODSP,Single,1 Bedroom,689,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,London,OW,Single,1 Bedroom,689,592,116.38513513513513,97,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,London,ODSP,Single,1 Bedroom,722,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,London,OW,Single,1 Bedroom,722,599,120.53422370617696,123,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,London,ODSP,Single,1 Bedroom,726,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,London,OW,Single,1 Bedroom,726,626,115.97444089456869,100,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,London,ODSP,Single,1 Bedroom,739,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,London,OW,Single,1 Bedroom,739,656,112.65243902439025,83,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,London,ODSP,Single,1 Bedroom,751,1098,68.39708561020036,-347,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,London,OW,Single,1 Bedroom,751,656,114.48170731707317,95,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,London,ODSP,Single,1 Bedroom,769,1128,68.17375886524823,-359,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,London,OW,Single,1 Bedroom,769,706,108.92351274787535,63,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,London,ODSP,Single,1 Bedroom,800,1151,69.50477845351868,-351,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,London,OW,Single,1 Bedroom,800,721,110.95700416088765,79,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,London,ODSP,Single,1 Bedroom,833,1169,71.25748502994011,-336,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,London,OW,Single,1 Bedroom,833,733,113.6425648021828,100,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,London,ODSP,Single,1 Bedroom,880,1169,75.27801539777587,-289,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,London,OW,Single,1 Bedroom,880,733,120.05457025920873,147,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,London,ODSP,Single,1 Bedroom,942,1169,80.58169375534645,-227,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,London,OW,Single,1 Bedroom,942,733,128.51296043656208,209,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,London,ODSP,Single,1 Bedroom,1000,1169,85.5431993156544,-169,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,London,OW,Single,1 Bedroom,1000,733,136.4256480218281,267,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,London,ODSP,Single,1 Bedroom,1100,1228,89.57654723127035,-128,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,London,OW,Single,1 Bedroom,1100,733,150.0682128240109,367,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,London,ODSP,Single,1 Bedroom,1170,1308,89.44954128440367,-138,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2023,London,OW,Single,1 Bedroom,1170,733,159.61800818553888,437,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2024,London,ODSP,Single,1 Bedroom,1302,1368,95.17543859649123,-66,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2024,London,OW,Single,1 Bedroom,1302,733,177.6261937244202,569,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2025,London,ODSP,Single,1 Bedroom,1400,1408,99.43181818181819,-8,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2025,London,OW,Single,1 Bedroom,1400,733,190.99590723055934,667,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2006,Oshawa,ODSP,Single,1 Bedroom,760,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Oshawa,OW,Single,1 Bedroom,760,536,141.7910447761194,224,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Oshawa,ODSP,Single,1 Bedroom,766,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Oshawa,OW,Single,1 Bedroom,766,548,139.7810218978102,218,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Oshawa,ODSP,Single,1 Bedroom,795,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Oshawa,OW,Single,1 Bedroom,795,560,141.96428571428572,235,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Oshawa,ODSP,Single,1 Bedroom,785,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Oshawa,OW,Single,1 Bedroom,785,572,137.23776223776224,213,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Oshawa,ODSP,Single,1 Bedroom,800,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Oshawa,OW,Single,1 Bedroom,800,585,136.75213675213675,215,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Oshawa,ODSP,Single,1 Bedroom,825,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Oshawa,OW,Single,1 Bedroom,825,592,139.3581081081081,233,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Oshawa,ODSP,Single,1 Bedroom,840,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Oshawa,OW,Single,1 Bedroom,840,599,140.23372287145241,241,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Oshawa,ODSP,Single,1 Bedroom,880,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Oshawa,OW,Single,1 Bedroom,880,626,140.57507987220447,254,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Oshawa,ODSP,Single,1 Bedroom,895,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Oshawa,OW,Single,1 Bedroom,895,656,136.4329268292683,239,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Oshawa,ODSP,Single,1 Bedroom,900,1098,81.9672131147541,-198,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Oshawa,OW,Single,1 Bedroom,900,656,137.1951219512195,244,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Oshawa,ODSP,Single,1 Bedroom,950,1128,84.21985815602837,-178,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Oshawa,OW,Single,1 Bedroom,950,706,134.56090651558074,244,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Oshawa,ODSP,Single,1 Bedroom,1000,1151,86.88097306689835,-151,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Oshawa,OW,Single,1 Bedroom,1000,721,138.69625520110958,279,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Oshawa,ODSP,Single,1 Bedroom,1050,1169,89.82035928143712,-119,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Oshawa,OW,Single,1 Bedroom,1050,733,143.24693042291952,317,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Oshawa,ODSP,Single,1 Bedroom,1110,1169,94.9529512403764,-59,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Oshawa,OW,Single,1 Bedroom,1110,733,151.4324693042292,377,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Oshawa,ODSP,Single,1 Bedroom,1200,1169,102.65183917878528,31,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Oshawa,OW,Single,1 Bedroom,1200,733,163.71077762619373,467,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Oshawa,ODSP,Single,1 Bedroom,1250,1169,106.92899914456801,81,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,Oshawa,OW,Single,1 Bedroom,1250,733,170.53206002728513,517,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,Oshawa,ODSP,Single,1 Bedroom,1259,1228,102.52442996742671,31,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Very good
+2022,Oshawa,OW,Single,1 Bedroom,1259,733,171.75989085948157,526,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Very good
+2023,Oshawa,ODSP,Single,1 Bedroom,1360,1308,103.97553516819572,52,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2023,Oshawa,OW,Single,1 Bedroom,1360,733,185.53888130968622,627,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2024,Oshawa,ODSP,Single,1 Bedroom,1553,1368,113.5233918128655,185,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Very good
+2024,Oshawa,OW,Single,1 Bedroom,1553,733,211.86903137789903,820,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Very good
+2025,Oshawa,ODSP,Single,1 Bedroom,1600,1408,113.63636363636364,192,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Very good
+2025,Oshawa,OW,Single,1 Bedroom,1600,733,218.28103683492498,867,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Very good
+2006,Ottawa,ODSP,Single,1 Bedroom,750,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Ottawa,OW,Single,1 Bedroom,750,536,139.92537313432837,214,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Ottawa,ODSP,Single,1 Bedroom,769,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Ottawa,OW,Single,1 Bedroom,769,548,140.32846715328466,221,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Ottawa,ODSP,Single,1 Bedroom,800,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Ottawa,OW,Single,1 Bedroom,800,560,142.85714285714286,240,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Ottawa,ODSP,Single,1 Bedroom,825,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Ottawa,OW,Single,1 Bedroom,825,572,144.23076923076923,253,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Ottawa,ODSP,Single,1 Bedroom,850,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Ottawa,OW,Single,1 Bedroom,850,585,145.2991452991453,265,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Ottawa,ODSP,Single,1 Bedroom,869,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Ottawa,OW,Single,1 Bedroom,869,592,146.79054054054055,277,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Ottawa,ODSP,Single,1 Bedroom,895,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Ottawa,OW,Single,1 Bedroom,895,599,149.41569282136894,296,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Ottawa,ODSP,Single,1 Bedroom,900,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Ottawa,OW,Single,1 Bedroom,900,626,143.7699680511182,274,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Ottawa,ODSP,Single,1 Bedroom,900,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Ottawa,OW,Single,1 Bedroom,900,656,137.1951219512195,244,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Ottawa,ODSP,Single,1 Bedroom,950,1098,86.520947176684885,-148,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Ottawa,OW,Single,1 Bedroom,950,656,144.8170731707317,294,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Ottawa,ODSP,Single,1 Bedroom,959,1128,85.01773049645391,-169,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Ottawa,OW,Single,1 Bedroom,959,706,135.8356940509915,253,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Ottawa,ODSP,Single,1 Bedroom,978,1151,84.96959165942658,-173,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Ottawa,OW,Single,1 Bedroom,978,721,135.64493758668516,257,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Ottawa,ODSP,Single,1 Bedroom,1040,1169,88.96492728828058,-129,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Ottawa,OW,Single,1 Bedroom,1040,733,141.88267394270122,307,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Ottawa,ODSP,Single,1 Bedroom,1109,1169,94.86740804106074,-60,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Ottawa,OW,Single,1 Bedroom,1109,733,151.29604365620736,376,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Ottawa,ODSP,Single,1 Bedroom,1199,1169,102.56629597946963,30,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Ottawa,OW,Single,1 Bedroom,1199,733,163.5743519781719,466,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Ottawa,ODSP,Single,1 Bedroom,1235,1169,105.6458511548332,66,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,Ottawa,OW,Single,1 Bedroom,1235,733,168.48567530695772,502,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,Ottawa,ODSP,Single,1 Bedroom,1290,1228,105.04885993485343,62,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,Ottawa,OW,Single,1 Bedroom,1290,733,175.98908594815825,557,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,Ottawa,ODSP,Single,1 Bedroom,1374,1308,105.04587155963303,66,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2023,Ottawa,OW,Single,1 Bedroom,1374,733,187.4488403819918,641,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2024,Ottawa,ODSP,Single,1 Bedroom,1495,1368,109.28362573099415,127,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2024,Ottawa,OW,Single,1 Bedroom,1495,733,203.95634379263302,762,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2025,Ottawa,ODSP,Single,1 Bedroom,1580,1408,112.2159090909091,172,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2025,Ottawa,OW,Single,1 Bedroom,1580,733,215.5525238744884,847,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2006,Peterborough,ODSP,Single,1 Bedroom,720,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Peterborough,OW,Single,1 Bedroom,720,536,134.32835820895522,184,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Peterborough,ODSP,Single,1 Bedroom,722,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Peterborough,OW,Single,1 Bedroom,722,548,131.75182481751824,174,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Peterborough,ODSP,Single,1 Bedroom,718,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Peterborough,OW,Single,1 Bedroom,718,560,128.21428571428572,158,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Peterborough,ODSP,Single,1 Bedroom,767,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Peterborough,OW,Single,1 Bedroom,767,572,134.0909090909091,195,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Peterborough,ODSP,Single,1 Bedroom,766,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Peterborough,OW,Single,1 Bedroom,766,585,130.94017094017093,181,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Peterborough,ODSP,Single,1 Bedroom,790,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Peterborough,OW,Single,1 Bedroom,790,592,133.44594594594594,198,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Peterborough,ODSP,Single,1 Bedroom,775,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Peterborough,OW,Single,1 Bedroom,775,599,129.38230383973288,176,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Peterborough,ODSP,Single,1 Bedroom,786,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Peterborough,OW,Single,1 Bedroom,786,626,125.5591054313099,160,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Peterborough,ODSP,Single,1 Bedroom,825,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Peterborough,OW,Single,1 Bedroom,825,656,125.76219512195122,169,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Peterborough,ODSP,Single,1 Bedroom,825,1098,75.13661202185793,-273,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Peterborough,OW,Single,1 Bedroom,825,656,125.76219512195122,169,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Peterborough,ODSP,Single,1 Bedroom,850,1128,75.35460992907801,-278,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Peterborough,OW,Single,1 Bedroom,850,706,120.39660056657223,144,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Peterborough,ODSP,Single,1 Bedroom,875,1151,76.02085143353605,-276,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Peterborough,OW,Single,1 Bedroom,875,721,121.35922330097087,154,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Peterborough,ODSP,Single,1 Bedroom,910,1169,77.8443113772455,-259,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Peterborough,OW,Single,1 Bedroom,910,733,124.14733969986358,177,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Peterborough,ODSP,Single,1 Bedroom,938,1169,80.23952095808383,-231,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Peterborough,OW,Single,1 Bedroom,938,733,127.96725784447476,205,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Peterborough,ODSP,Single,1 Bedroom,975,1169,83.40461933276305,-194,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Peterborough,OW,Single,1 Bedroom,975,733,133.0150068212824,242,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Peterborough,ODSP,Single,1 Bedroom,1000,1169,85.5431993156544,-169,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,Peterborough,OW,Single,1 Bedroom,1000,733,136.4256480218281,267,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,Peterborough,ODSP,Single,1 Bedroom,1000,1228,81.43322475570032,-228,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,Peterborough,OW,Single,1 Bedroom,1000,733,136.4256480218281,267,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,Peterborough,ODSP,Single,1 Bedroom,1088,1308,83.18042813455658,-220,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2023,Peterborough,OW,Single,1 Bedroom,1088,733,148.43110504774899,355,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2024,Peterborough,ODSP,Single,1 Bedroom,1123,1368,82.0906432748538,-245,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2024,Peterborough,OW,Single,1 Bedroom,1123,733,153.20600272851297,390,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2025,Peterborough,ODSP,Single,1 Bedroom,1200,1408,85.22727272727273,-208,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2025,Peterborough,OW,Single,1 Bedroom,1200,733,163.71077762619373,467,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2006,St. Catharines-Niagara,ODSP,Single,1 Bedroom,650,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,St. Catharines-Niagara,OW,Single,1 Bedroom,650,536,121.26865671641791,114,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,St. Catharines-Niagara,ODSP,Single,1 Bedroom,665,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,St. Catharines-Niagara,OW,Single,1 Bedroom,665,548,121.35036496350365,117,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,St. Catharines-Niagara,ODSP,Single,1 Bedroom,678,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,St. Catharines-Niagara,OW,Single,1 Bedroom,678,560,121.07142857142857,118,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,St. Catharines-Niagara,ODSP,Single,1 Bedroom,695,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,St. Catharines-Niagara,OW,Single,1 Bedroom,695,572,121.5034965034965,123,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,St. Catharines-Niagara,ODSP,Single,1 Bedroom,698,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,St. Catharines-Niagara,OW,Single,1 Bedroom,698,585,119.31623931623932,113,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,St. Catharines-Niagara,ODSP,Single,1 Bedroom,714,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,St. Catharines-Niagara,OW,Single,1 Bedroom,714,592,120.60810810810811,122,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,St. Catharines-Niagara,ODSP,Single,1 Bedroom,740,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,St. Catharines-Niagara,OW,Single,1 Bedroom,740,599,123.53923205342237,141,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,St. Catharines-Niagara,ODSP,Single,1 Bedroom,750,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,St. Catharines-Niagara,OW,Single,1 Bedroom,750,626,119.80830670926518,124,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,St. Catharines-Niagara,ODSP,Single,1 Bedroom,765,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,St. Catharines-Niagara,OW,Single,1 Bedroom,765,656,116.61585365853658,109,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,St. Catharines-Niagara,ODSP,Single,1 Bedroom,781,1098,71.12932604735883,-317,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,St. Catharines-Niagara,OW,Single,1 Bedroom,781,656,119.0548780487805,125,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,St. Catharines-Niagara,ODSP,Single,1 Bedroom,810,1128,71.80851063829788,-318,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,St. Catharines-Niagara,OW,Single,1 Bedroom,810,706,114.73087818696884,104,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,St. Catharines-Niagara,ODSP,Single,1 Bedroom,825,1151,71.67680278019114,-326,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,St. Catharines-Niagara,OW,Single,1 Bedroom,825,721,114.42441054091539,104,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,St. Catharines-Niagara,ODSP,Single,1 Bedroom,870,1169,74.42258340461933,-299,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,St. Catharines-Niagara,OW,Single,1 Bedroom,870,733,118.69031377899044,137,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,St. Catharines-Niagara,ODSP,Single,1 Bedroom,910,1169,77.8443113772455,-259,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,St. Catharines-Niagara,OW,Single,1 Bedroom,910,733,124.14733969986358,177,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,St. Catharines-Niagara,ODSP,Single,1 Bedroom,936,1169,80.06843455945253,-233,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,St. Catharines-Niagara,OW,Single,1 Bedroom,936,733,127.6944065484311,203,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,St. Catharines-Niagara,ODSP,Single,1 Bedroom,979,1169,83.74679213002567,-190,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,St. Catharines-Niagara,OW,Single,1 Bedroom,979,733,133.56070941336972,246,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,St. Catharines-Niagara,ODSP,Single,1 Bedroom,1000,1228,81.43322475570032,-228,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,St. Catharines-Niagara,OW,Single,1 Bedroom,1000,733,136.4256480218281,267,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,St. Catharines-Niagara,ODSP,Single,1 Bedroom,1200,1308,91.74311926605505,-108,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Very good
+2023,St. Catharines-Niagara,OW,Single,1 Bedroom,1200,733,163.71077762619373,467,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Very good
+2024,St. Catharines-Niagara,ODSP,Single,1 Bedroom,1190,1368,86.98830409356725,-178,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Very good
+2024,St. Catharines-Niagara,OW,Single,1 Bedroom,1190,733,162.34652114597543,457,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Very good
+2025,St. Catharines-Niagara,ODSP,Single,1 Bedroom,1226,1408,87.07386363636364,-182,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2025,St. Catharines-Niagara,OW,Single,1 Bedroom,1226,733,167.25784447476124,493,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2006,Thunder Bay,ODSP,Single,1 Bedroom,565,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Thunder Bay,OW,Single,1 Bedroom,565,536,105.41044776119404,29,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Thunder Bay,ODSP,Single,1 Bedroom,590,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Thunder Bay,OW,Single,1 Bedroom,590,548,107.66423357664233,42,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Thunder Bay,ODSP,Single,1 Bedroom,600,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Thunder Bay,OW,Single,1 Bedroom,600,560,107.14285714285714,40,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Thunder Bay,ODSP,Single,1 Bedroom,608,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Thunder Bay,OW,Single,1 Bedroom,608,572,106.2937062937063,36,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Thunder Bay,ODSP,Single,1 Bedroom,627,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Thunder Bay,OW,Single,1 Bedroom,627,585,107.17948717948718,42,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Thunder Bay,ODSP,Single,1 Bedroom,640,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Thunder Bay,OW,Single,1 Bedroom,640,592,108.10810810810811,48,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Thunder Bay,ODSP,Single,1 Bedroom,675,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Thunder Bay,OW,Single,1 Bedroom,675,599,112.68781302170284,76,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Thunder Bay,ODSP,Single,1 Bedroom,710,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Thunder Bay,OW,Single,1 Bedroom,710,626,113.4185303514377,84,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Thunder Bay,ODSP,Single,1 Bedroom,749,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Thunder Bay,OW,Single,1 Bedroom,749,656,114.17682926829268,93,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Thunder Bay,ODSP,Single,1 Bedroom,761,1098,69.30783242258651,-337,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Thunder Bay,OW,Single,1 Bedroom,761,656,116.0060975609756,105,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Thunder Bay,ODSP,Single,1 Bedroom,780,1128,69.14893617021276,-348,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Thunder Bay,OW,Single,1 Bedroom,780,706,110.48158640226629,74,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Thunder Bay,ODSP,Single,1 Bedroom,795,1151,69.07037358818418,-356,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Thunder Bay,OW,Single,1 Bedroom,795,721,110.26352288488211,74,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Thunder Bay,ODSP,Single,1 Bedroom,842,1169,72.027373823781,-327,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Thunder Bay,OW,Single,1 Bedroom,842,733,114.87039563437926,109,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Thunder Bay,ODSP,Single,1 Bedroom,850,1169,72.71171941830625,-319,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Thunder Bay,OW,Single,1 Bedroom,850,733,115.96180081855388,117,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Thunder Bay,ODSP,Single,1 Bedroom,884,1169,75.6201881950385,-285,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Thunder Bay,OW,Single,1 Bedroom,884,733,120.60027285129604,151,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Thunder Bay,ODSP,Single,1 Bedroom,950,1169,81.26603934987169,-219,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,Thunder Bay,OW,Single,1 Bedroom,950,733,129.6043656207367,217,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,Thunder Bay,ODSP,Single,1 Bedroom,950,1228,77.36156351791531,-278,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,Thunder Bay,OW,Single,1 Bedroom,950,733,129.6043656207367,217,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,Thunder Bay,ODSP,Single,1 Bedroom,1050,1308,80.27522935779817,-258,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2023,Thunder Bay,OW,Single,1 Bedroom,1050,733,143.24693042291952,317,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2024,Thunder Bay,ODSP,Single,1 Bedroom,1200,1368,87.71929824561404,-168,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2024,Thunder Bay,OW,Single,1 Bedroom,1200,733,163.71077762619373,467,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2025,Thunder Bay,ODSP,Single,1 Bedroom,1158,1408,82.24431818181819,-250,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Very good
+2025,Thunder Bay,OW,Single,1 Bedroom,1158,733,157.98090040927696,425,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Very good
+2006,Toronto,ODSP,Single,1 Bedroom,860,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Toronto,OW,Single,1 Bedroom,860,536,160.44776119402985,324,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Toronto,ODSP,Single,1 Bedroom,870,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Toronto,OW,Single,1 Bedroom,870,548,158.75912408759123,322,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Toronto,ODSP,Single,1 Bedroom,882,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Toronto,OW,Single,1 Bedroom,882,560,157.5,322,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Toronto,ODSP,Single,1 Bedroom,887,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Toronto,OW,Single,1 Bedroom,887,572,155.06993006993008,315,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Toronto,ODSP,Single,1 Bedroom,900,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Toronto,OW,Single,1 Bedroom,900,585,153.84615384615384,315,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Toronto,ODSP,Single,1 Bedroom,925,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Toronto,OW,Single,1 Bedroom,925,592,156.25,333,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Toronto,ODSP,Single,1 Bedroom,950,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Toronto,OW,Single,1 Bedroom,950,599,158.59766277128548,351,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Toronto,ODSP,Single,1 Bedroom,980,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Toronto,OW,Single,1 Bedroom,980,626,156.54952076677316,354,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Toronto,ODSP,Single,1 Bedroom,1010,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Toronto,OW,Single,1 Bedroom,1010,656,153.96341463414635,354,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Toronto,ODSP,Single,1 Bedroom,1050,1098,95.62841530054645,-48,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Toronto,OW,Single,1 Bedroom,1050,656,160.0609756097561,394,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Toronto,ODSP,Single,1 Bedroom,1094,1128,96.98581560283688,-34,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Toronto,OW,Single,1 Bedroom,1094,706,154.95750708215297,388,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Toronto,ODSP,Single,1 Bedroom,1150,1151,99.9131190269331,-1,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Toronto,OW,Single,1 Bedroom,1150,721,159.50069348127602,429,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Toronto,ODSP,Single,1 Bedroom,1200,1169,102.65183917878528,31,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Toronto,OW,Single,1 Bedroom,1200,733,163.71077762619373,467,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Toronto,ODSP,Single,1 Bedroom,1300,1169,111.20615911035073,131,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Toronto,OW,Single,1 Bedroom,1300,733,177.35334242837652,567,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Toronto,ODSP,Single,1 Bedroom,1400,1169,119.76047904191617,231,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Toronto,OW,Single,1 Bedroom,1400,733,190.99590723055934,667,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Toronto,ODSP,Single,1 Bedroom,1445,1169,123.60992301112061,276,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,Toronto,OW,Single,1 Bedroom,1445,733,197.1350613915416,712,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,Toronto,ODSP,Single,1 Bedroom,1540,1228,125.4071661237785,312,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,Toronto,OW,Single,1 Bedroom,1540,733,210.09549795361528,807,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,Toronto,ODSP,Single,1 Bedroom,1650,1308,126.14678899082568,342,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2023,Toronto,OW,Single,1 Bedroom,1650,733,225.10231923601637,917,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2024,Toronto,ODSP,Single,1 Bedroom,1695,1368,123.90350877192982,327,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2024,Toronto,OW,Single,1 Bedroom,1695,733,231.24147339699863,962,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2025,Toronto,ODSP,Single,1 Bedroom,1780,1408,126.42045454545455,372,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2025,Toronto,OW,Single,1 Bedroom,1780,733,242.83765347885404,1047,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2006,Windsor,ODSP,Single,1 Bedroom,650,NA,NA,NA,NA,NA,NA,Pending source verification,2006-10-01,Excellent
+2006,Windsor,OW,Single,1 Bedroom,650,536,121.26865671641791,114,201,335,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2006-10-01,Excellent
+2007,Windsor,ODSP,Single,1 Bedroom,650,NA,NA,NA,NA,NA,NA,Pending source verification,2007-10-01,Excellent
+2007,Windsor,OW,Single,1 Bedroom,650,548,118.61313868613139,102,206,342,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2007-10-01,Excellent
+2008,Windsor,ODSP,Single,1 Bedroom,650,NA,NA,NA,NA,NA,NA,Pending source verification,2008-10-01,Excellent
+2008,Windsor,OW,Single,1 Bedroom,650,560,116.07142857142857,90,211,349,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2008-10-01,Excellent
+2009,Windsor,ODSP,Single,1 Bedroom,625,NA,NA,NA,NA,NA,NA,Pending source verification,2009-10-01,Excellent
+2009,Windsor,OW,Single,1 Bedroom,625,572,109.26573426573427,53,216,356,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2009-10-01,Excellent
+2010,Windsor,ODSP,Single,1 Bedroom,640,NA,NA,NA,NA,NA,NA,Pending source verification,2010-10-01,Excellent
+2010,Windsor,OW,Single,1 Bedroom,640,585,109.4017094017094,55,221,364,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2010-10-01,Excellent
+2011,Windsor,ODSP,Single,1 Bedroom,625,NA,NA,NA,NA,NA,NA,Pending source verification,2011-10-01,Excellent
+2011,Windsor,OW,Single,1 Bedroom,625,592,105.57432432432432,33,224,368,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2011-10-01,Excellent
+2012,Windsor,ODSP,Single,1 Bedroom,650,NA,NA,NA,NA,NA,NA,Pending source verification,2012-10-01,Excellent
+2012,Windsor,OW,Single,1 Bedroom,650,599,108.51419031719533,51,227,372,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2012-10-01,Excellent
+2013,Windsor,ODSP,Single,1 Bedroom,650,NA,NA,NA,NA,NA,NA,Pending source verification,2013-10-01,Excellent
+2013,Windsor,OW,Single,1 Bedroom,650,626,103.83386581469648,24,250,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2013-10-01,Excellent
+2014,Windsor,ODSP,Single,1 Bedroom,650,NA,NA,NA,NA,NA,NA,Pending source verification,2014-10-01,Excellent
+2014,Windsor,OW,Single,1 Bedroom,650,656,99.08536585365853,-6,280,376,"City of Toronto Historical OW Rates, Attachment 1",Derived from historical rate table and effective dates,2014-10-01,Excellent
+2015,Windsor,ODSP,Single,1 Bedroom,685,1098,62.38615664845173,-413,619,479,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2015,Windsor,OW,Single,1 Bedroom,685,656,104.42073170731707,29,280,376,https://incomesecurity.org/wp-content/uploads/2015/10/OW_and_ODSP_rates_and_OCB_as_of_Oct-2015.pdf,Directly extracted from ISAC PDF,2015-10-01,Excellent
+2016,Windsor,ODSP,Single,1 Bedroom,700,1128,62.05673758865248,-428,649,479,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2016,Windsor,OW,Single,1 Bedroom,700,706,99.15014164305948,-6,330,376,https://incomesecurity.org/wp-content/uploads/2016/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2016-ENGLISH.pdf,Directly extracted from ISAC PDF,2016-10-01,Excellent
+2017,Windsor,ODSP,Single,1 Bedroom,715,1151,62.11989574283232,-436,662,489,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2017,Windsor,OW,Single,1 Bedroom,715,721,99.16782246879335,-6,337,384,https://incomesecurity.org/wp-content/uploads/2017/10/OW-and-ODSP-rates-and-OCB-as-of-Sept-2017-ENGLISH.pdf,Directly extracted from ISAC PDF,2017-10-01,Excellent
+2018,Windsor,ODSP,Single,1 Bedroom,750,1169,64.1573994867408,-419,672,497,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2018,Windsor,OW,Single,1 Bedroom,750,733,102.31923601637108,17,343,390,https://incomesecurity.org/wp-content/uploads/2018/09/OW-and-ODSP-rates-and-OCB-as-of-Sept-2018-ENGLISH.pdf,Directly extracted from ISAC PDF,2018-10-01,Excellent
+2019,Windsor,ODSP,Single,1 Bedroom,825,1169,70.57313943541489,-344,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2019,Windsor,OW,Single,1 Bedroom,825,733,112.55115961800819,92,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Derived from unchanged 2018 and 2020 ISAC core rates,2019-10-01,Excellent
+2020,Windsor,ODSP,Single,1 Bedroom,884,1169,75.6201881950385,-285,672,497,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2020,Windsor,OW,Single,1 Bedroom,884,733,120.60027285129604,151,343,390,https://incomesecurity.org/wp-content/uploads/2020/10/Oct-2020-OW-and-ODSP-rates-and-OCB-EN_-1.pdf,Directly extracted from ISAC PDF,2020-10-01,Excellent
+2021,Windsor,ODSP,Single,1 Bedroom,950,1169,81.26603934987169,-219,672,497,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2021,Windsor,OW,Single,1 Bedroom,950,733,129.6043656207367,217,343,390,https://incomesecurity.org/wp-content/uploads/2021/09/Sept-2021-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2021-10-01,Excellent
+2022,Windsor,ODSP,Single,1 Bedroom,1007,1228,82.00325732899023,-221,706,522,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2022,Windsor,OW,Single,1 Bedroom,1007,733,137.3806275579809,274,343,390,https://incomesecurity.org/wp-content/uploads/2022/09/Sept-2022-OW-and-ODSP-rates-and-OCB-EN_.pdf,Directly extracted from ISAC PDF,2022-10-01,Excellent
+2023,Windsor,ODSP,Single,1 Bedroom,1000,1308,76.4525993883792,-308,752,556,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2023,Windsor,OW,Single,1 Bedroom,1000,733,136.4256480218281,267,343,390,https://incomesecurity.org/wp-content/uploads/2023/07/July-2023-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2023-10-01,Excellent
+2024,Windsor,ODSP,Single,1 Bedroom,1087,1368,79.45906432748538,-281,786,582,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2024,Windsor,OW,Single,1 Bedroom,1087,733,148.29467939972716,354,343,390,https://incomesecurity.org/wp-content/uploads/2024/07/July-2024-ODSP-and-OW-rates-and-OCB.pdf,Directly extracted from ISAC PDF,2024-10-01,Excellent
+2025,Windsor,ODSP,Single,1 Bedroom,1177,1408,83.59375,-231,809,599,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent
+2025,Windsor,OW,Single,1 Bedroom,1177,733,160.57298772169167,444,343,390,https://incomesecurity.org/wp-content/uploads/2025/07/July-2025-ODSP-and-OW-rates-and-OCB-Final.pdf,Directly extracted from ISAC PDF,2025-10-01,Excellent

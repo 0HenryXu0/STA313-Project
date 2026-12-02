@@ -1,0 +1,187 @@
+
+```{r setup}
+library(tidyverse)
+library(readxl)
+
+dir.create("cleaned_data", showWarnings = FALSE)
+
+file <- "sa_characteristics_by_cma_dataset_en.xlsx"
+
+excel_sheets(file)
+```
+
+```{r import-data}
+ow_cma_raw <- read_excel(
+  file,
+  sheet = "Ontario Works_CMA"
+) |>
+  mutate(program = "OW")
+
+odsp_cma_raw <- read_excel(
+  file,
+  sheet = "ODSP_CMA"
+) |>
+  mutate(program = "ODSP")
+
+dim(odsp_cma_raw)
+
+names(ow_cma_raw)
+names(odsp_cma_raw)
+```
+
+```{r clean-cma}
+cma_quarterly <- bind_rows(
+  ow_cma_raw,
+  odsp_cma_raw
+) |>
+  rename(
+    period = Month,
+    cma_code = `CMA Code`,
+    cma = CMA,
+    cases = Cases,
+    fts = FTS,
+    ftsp = FTSP,
+    ftc = FTC
+  ) |>
+  mutate(
+    period = as.integer(period),
+
+    year = period %/% 100,
+    month = period %% 100,
+
+    date = as.Date(
+      sprintf("%04d-%02d-01", year, month)
+    ),
+
+    cma = str_remove(
+      as.character(cma),
+      "^[0-9]+\\s*-\\s*"
+    ),
+
+    across(
+      c(cases, fts, ftsp, ftc),
+      as.numeric
+    )
+  ) |>
+  filter(
+    between(year, 2003, 2025)
+  ) |>
+  relocate(
+    date, year, month,
+    cma_code, cma, program,
+    cases, fts, ftsp, ftc
+  ) |>
+  arrange(
+    program, cma, date
+  )
+
+glimpse(cma_quarterly)
+```
+
+```{r validate-quarterly}
+stopifnot(
+  nrow(cma_quarterly) == 2760,
+  n_distinct(cma_quarterly$cma_code) == 15,
+  n_distinct(cma_quarterly$program) == 2,
+  all(cma_quarterly$month %in% c(3, 6, 9, 12)),
+
+  anyDuplicated(
+    cma_quarterly[
+      c("program", "cma_code", "date")
+    ]
+  ) == 0
+)
+
+cma_quarterly |>
+  group_by(program) |>
+  summarise(
+    observations = n(),
+    cmas = n_distinct(cma_code),
+    years = n_distinct(year),
+    missing_cases = sum(is.na(cases)),
+    .groups = "drop"
+  )
+
+cma_quarterly |>
+  distinct(cma_code, cma) |>
+  arrange(cma) |>
+  print(n = Inf)
+```
+
+```{r family-long}
+cma_family_long <- cma_quarterly |>
+  select(
+    date, year, month,
+    cma_code, cma, program,
+    cases, fts, ftsp, ftc
+  ) |>
+  pivot_longer(
+    cols = c(fts, ftsp, ftc),
+    names_to = "source_variable",
+    values_to = "family_cases"
+  ) |>
+  mutate(
+    family_type = recode(
+      source_variable,
+      fts = "single",
+      ftsp = "single_parent",
+      ftc = "couple"
+    ),
+
+    share = if_else(
+      cases > 0,
+      family_cases / cases,
+      NA_real_
+    ),
+
+    share_pct = 100 * share
+  ) |>
+  arrange(
+    program, cma, date, family_type
+  )
+
+glimpse(cma_family_long)
+```
+
+```{r september}
+cma_family_september <- cma_family_long |>
+  filter(month == 9) |>
+  arrange(year, cma, program, family_type)
+```
+
+```{r export}
+cma_quarterly <- cma_quarterly |>
+  mutate(cma_display = str_replace_all(cma, "--", "-"))
+
+cma_family_long <- cma_family_long |>
+  mutate(cma_display = str_replace_all(cma, "--", "-"))
+
+cma_family_september <- cma_family_september |>
+  mutate(cma_display = str_replace_all(cma, "--", "-"))
+
+write_csv(cma_quarterly, "cleaned_data/cma_quarterly.csv")
+write_csv(cma_family_long, "cleaned_data/cma_family_long.csv")
+write_csv(cma_family_september, "cleaned_data/cma_family_september.csv")
+
+file.exists("cleaned_data/cma_quarterly.csv")
+file.exists("cleaned_data/cma_family_long.csv")
+file.exists("cleaned_data/cma_family_september.csv")
+```
+
+## 9. Final Summary
+
+```{r summary}
+tibble(
+  dataset = c(
+    "cma_quarterly",
+    "cma_family_long",
+    "cma_family_september"
+  ),
+
+  observations = c(
+    nrow(cma_quarterly),
+    nrow(cma_family_long),
+    nrow(cma_family_september)
+  )
+)
+```

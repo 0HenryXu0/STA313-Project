@@ -1,0 +1,91 @@
+year,effective_date,program,household_type,basic_needs,max_shelter,max_ocb,monthly_benefit,total_with_ocb,bedroom_type,cma,median_rent,reliability,rent_burden_pct,monthly_rent_gap
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Barrie,2000,Very good,88.06693086745926,-271
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Barrie,1594,Very good,113.21022727272727,186
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Barrie,1738,Excellent,91.81193872160591,-155
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Barrie,2000,Very good,160,750
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Barrie,1594,Very good,217.46248294679398,861
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Barrie,1738,Excellent,173.45309381237524,736
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Brantford,1592,Excellent,70.10127697049758,-679
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Brantford,1408,Excellent,100,0
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Brantford,1550,Very good,81.88061278394083,-343
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Brantford,1592,Excellent,127.36,342
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Brantford,1408,Excellent,192.08731241473396,675
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Brantford,1550,Very good,154.69061876247505,548
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Greater Sudbury,1850,Very good,81.46191105239983,-421
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Greater Sudbury,1300,Excellent,92.32954545454545,-108
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Greater Sudbury,1625,Very good,85.84257791864765,-268
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Greater Sudbury,1850,Very good,148,600
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Greater Sudbury,1300,Excellent,177.35334242837652,567
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Greater Sudbury,1625,Very good,162.1756487025948,623
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Guelph,2035,Very good,89.6081021576398,-236
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Guelph,1691,Excellent,120.09943181818181,283
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Guelph,1740,Excellent,91.9175911251981,-153
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Guelph,2035,Very good,162.8,785
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Guelph,1691,Excellent,230.69577080491132,958
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Guelph,1740,Excellent,173.65269461077844,738
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Hamilton,1700,Excellent,74.85689123734038,-571
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Hamilton,1380,Excellent,98.01136363636364,-28
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Hamilton,1538,Excellent,81.24669836238775,-355
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Hamilton,1700,Excellent,136,450
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Hamilton,1380,Excellent,188.2673942701228,647
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Hamilton,1538,Excellent,153.49301397205588,536
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Kingston,2495,Good,109.86349625715543,224
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Kingston,1500,Excellent,106.5340909090909,92
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Kingston,1720,Excellent,90.86106708927628,-173
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Kingston,2495,Good,199.6,1245
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Kingston,1500,Excellent,204.63847203274216,767
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Kingston,1720,Excellent,171.6566866267465,718
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Kitchener-Cambridge-Waterloo,1900,Good,83.6635843240863,-371
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Kitchener-Cambridge-Waterloo,1599,Excellent,113.5653409090909,191
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Kitchener-Cambridge-Waterloo,1860,Excellent,98.25673534072901,-33
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Kitchener-Cambridge-Waterloo,1900,Good,152,650
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Kitchener-Cambridge-Waterloo,1599,Excellent,218.14461118690315,866
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Kitchener-Cambridge-Waterloo,1860,Excellent,185.62874251497007,858
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,London,1928,Very good,84.89652135623074,-343
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,London,1400,Excellent,99.43181818181819,-8
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,London,1640,Excellent,86.63497094558902,-253
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,London,1928,Very good,154.24,678
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,London,1400,Excellent,190.99590723055934,667
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,London,1640,Excellent,163.67265469061877,638
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Oshawa,1976,Very good,87.01012769704975,-295
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Oshawa,1600,Very good,113.63636363636364,192
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Oshawa,1820,Excellent,96.14368726888537,-73
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Oshawa,1976,Very good,158.08,726
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Oshawa,1600,Very good,218.28103683492498,867
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Oshawa,1820,Excellent,181.63672654690617,818
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Ottawa,2157,Excellent,94.98018494055482,-114
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Ottawa,1580,Excellent,112.2159090909091,172
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Ottawa,1840,Excellent,97.20021130480718,-53
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Ottawa,2157,Excellent,172.56,907
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Ottawa,1580,Excellent,215.5525238744884,847
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Ottawa,1840,Excellent,183.63273453093814,838
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Peterborough,1700,Very good,74.85689123734038,-571
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Peterborough,1200,Excellent,85.22727272727273,-208
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Peterborough,1478,Excellent,78.07712625462229,-415
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Peterborough,1700,Very good,136,450
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Peterborough,1200,Excellent,163.71077762619373,467
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Peterborough,1478,Excellent,147.50499001996008,476
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,St. Catharines-Niagara,1630,Fair (Use with Caution),71.7745486569793,-641
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,St. Catharines-Niagara,1226,Excellent,87.07386363636364,-182
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,St. Catharines-Niagara,1494,Excellent,78.92234548335975,-399
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,St. Catharines-Niagara,1630,Fair (Use with Caution),130.4,380
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,St. Catharines-Niagara,1226,Excellent,167.25784447476124,493
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,St. Catharines-Niagara,1494,Excellent,149.10179640718562,492
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Thunder Bay,1950,Very good,85.86525759577279,-321
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Thunder Bay,1158,Very good,82.24431818181819,-250
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Thunder Bay,1451,Excellent,76.65081880612784,-442
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Thunder Bay,1950,Very good,156,700
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Thunder Bay,1158,Very good,157.98090040927696,425
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Thunder Bay,1451,Excellent,144.81037924151696,449
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Toronto,2177,Excellent,95.86085424922942,-94
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Toronto,1780,Excellent,126.42045454545455,372
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Toronto,2000,Excellent,105.65240359218173,107
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Toronto,2177,Excellent,174.16,927
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Toronto,1780,Excellent,242.83765347885404,1047
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Toronto,2000,Excellent,199.6007984031936,998
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82,3 Bedroom +,Windsor,NA,NA,NA,NA
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408,1 Bedroom,Windsor,1177,Excellent,83.59375,-231
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91,2 Bedroom,Windsor,1400,Excellent,73.9566825145272,-493
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82,3 Bedroom +,Windsor,NA,NA,NA,NA
+2025,2025-07-01,OW,Single,343,390,0,733,733,1 Bedroom,Windsor,1177,Excellent,160.57298772169167,444
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91,2 Bedroom,Windsor,1400,Excellent,139.72055888223554,398

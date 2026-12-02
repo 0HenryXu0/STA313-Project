@@ -1,0 +1,285 @@
+
+```{r setup}
+library(tidyverse)
+library(pdftools)
+
+dir.create("cleaned_data", showWarnings = FALSE)
+```
+
+```{r cmhc}
+rent <- read_csv(
+  "cleaned_data/cmhc_median_rent_2006_2025.csv",
+  show_col_types = FALSE
+)
+
+rent_single <- rent |>
+  filter(
+    between(year, 2006, 2025),
+    bedroom_type == "1 Bedroom"
+  ) |>
+  select(
+    year,
+    cma,
+    median_rent,
+    reliability
+  ) |>
+  arrange(cma, year)
+
+stopifnot(
+  nrow(rent_single) == 300,
+  n_distinct(rent_single$cma) == 15,
+  n_distinct(rent_single$year) == 20,
+  anyDuplicated(rent_single[c("year", "cma")]) == 0
+)
+
+glimpse(rent_single)
+```
+
+```{r isac-benefits}
+benefit_recent <- read_csv(
+  "cleaned_data/benefit_rates_2015_2025.csv",
+  show_col_types = FALSE
+) |>
+  filter(
+    household_type == "Single",
+    between(year, 2015, 2025)
+  ) |>
+  transmute(
+    year = as.integer(year),
+    program,
+    basic_needs,
+    max_shelter,
+    monthly_benefit,
+    rate_source = source_url,
+    source_status
+  ) |>
+  arrange(year, program)
+
+stopifnot(
+  nrow(benefit_recent) == 22,
+  all(
+    benefit_recent$basic_needs +
+      benefit_recent$max_shelter ==
+      benefit_recent$monthly_benefit
+  ),
+  anyDuplicated(
+    benefit_recent[c("year", "program")]
+  ) == 0
+)
+
+benefit_recent |>
+  select(year, program, monthly_benefit) |>
+  print(n = Inf)
+```
+
+```{r historical-ow}
+pdf_file <- "City of Toronto - Historical OW Rates.pdf"
+
+stopifnot(file.exists(pdf_file))
+
+pdf_pages <- pdftools::pdf_text(pdf_file)
+
+pdf_lines <- str_split(pdf_pages[5], "\n")[[1]]
+
+matches <- str_match(
+  pdf_lines,
+  "^\\s*(20\\d{2})\\s+\\$([0-9,]+)\\s+\\$([0-9,]+)\\s+\\$([0-9,]+)\\s*$"
+)
+
+ow_pdf_table <- tibble(
+  source_year = as.integer(matches[, 2]),
+  basic_needs = parse_number(matches[, 3]),
+  max_shelter = parse_number(matches[, 4]),
+  reported_total = parse_number(matches[, 5])
+) |>
+  filter(!is.na(source_year))
+
+stopifnot(
+  nrow(ow_pdf_table) >= 14,
+  all(
+    ow_pdf_table$basic_needs +
+      ow_pdf_table$max_shelter ==
+      ow_pdf_table$reported_total
+  )
+)
+
+ow_early <- tibble(
+  year = 2006:2014
+) |>
+  mutate(
+    source_year = case_when(
+      year <= 2012 ~ year - 1L,
+      TRUE ~ year
+    )
+  ) |>
+  left_join(
+    ow_pdf_table,
+    by = "source_year",
+    relationship = "many-to-one"
+  ) |>
+  transmute(
+    year,
+    program = "OW",
+    basic_needs,
+    max_shelter,
+    monthly_benefit = basic_needs + max_shelter,
+    rate_source =
+      "City of Toronto Historical OW Rates, Attachment 1",
+    source_status =
+      "Derived from historical rate table and effective dates"
+  )
+
+stopifnot(
+  nrow(ow_early) == 9,
+  !anyNA(ow_early$monthly_benefit),
+  ow_early$monthly_benefit[ow_early$year == 2006] == 536,
+  ow_early$monthly_benefit[ow_early$year == 2013] == 626,
+  ow_early$monthly_benefit[ow_early$year == 2014] == 656
+)
+
+print(ow_early, n = Inf)
+```
+
+```{r combine-benefits}
+odsp_pending <- tibble(
+  year = 2006:2014,
+  program = "ODSP",
+  basic_needs = NA_real_,
+  max_shelter = NA_real_,
+  monthly_benefit = NA_real_,
+  rate_source = NA_character_,
+  source_status = "Pending source verification"
+)
+
+benefit_single <- bind_rows(
+  ow_early,
+  odsp_pending,
+  benefit_recent
+) |>
+  mutate(
+    reference_date = as.Date(
+      paste0(year, "-10-01")
+    )
+  ) |>
+  arrange(year, program)
+
+stopifnot(
+  nrow(benefit_single) == 40,
+  n_distinct(benefit_single$year) == 20,
+  anyDuplicated(
+    benefit_single[c("year", "program")]
+  ) == 0
+)
+
+benefit_single |>
+  select(
+    year,
+    program,
+    monthly_benefit,
+    source_status
+  ) |>
+  print(n = Inf)
+```
+
+```{r combine-q2}
+q2_original <- tidyr::expand_grid(
+  year = 2006:2025,
+  cma = sort(unique(rent_single$cma)),
+  program = c("OW", "ODSP")
+) |>
+  left_join(
+    benefit_single,
+    by = c("year", "program"),
+    relationship = "many-to-one"
+  ) |>
+  left_join(
+    rent_single,
+    by = c("year", "cma"),
+    relationship = "many-to-one"
+  ) |>
+  mutate(
+    household_type = "Single",
+    bedroom_type = "1 Bedroom",
+
+    rent_burden_pct = if_else(
+      !is.na(monthly_benefit) &
+        monthly_benefit > 0,
+      100 * median_rent / monthly_benefit,
+      NA_real_
+    ),
+
+    monthly_rent_gap =
+      median_rent - monthly_benefit
+  ) |>
+  relocate(
+    year,
+    cma,
+    program,
+    household_type,
+    bedroom_type,
+    median_rent,
+    monthly_benefit,
+    rent_burden_pct,
+    monthly_rent_gap
+  ) |>
+  arrange(cma, year, program)
+
+glimpse(q2_original)
+```
+
+```{r toronto-plot}
+q2_original |>
+  filter(
+    cma == "Toronto",
+    !is.na(rent_burden_pct)
+  ) |>
+  ggplot(
+    aes(
+      x = year,
+      y = rent_burden_pct,
+      colour = program
+    )
+  ) +
+  geom_hline(
+    yintercept = 100,
+    linetype = "dashed",
+    colour = "grey50"
+  ) +
+  geom_line(linewidth = 1) +
+  geom_point(size = 1.5) +
+  scale_x_continuous(
+    breaks = seq(2006, 2025, 2)
+  ) +
+  labs(
+    title = "Has the Benefit Kept Pace with Rent?",
+    subtitle = "Toronto: Single Adult, One-Bedroom Apartment",
+    x = "Year",
+    y = "Median Rent as % of Maximum Monthly Benefit",
+    colour = "Program",
+    caption = paste(
+      "Sources: CMHC, ISAC, City of Toronto.",
+      "Unverified historical rates are omitted."
+    )
+  ) +
+  theme_minimal()
+```
+
+## 9. Export Q2 Dataset
+
+The file retains the full 2006–2025 structure, including missing values and source-verification status.
+
+```{r export}
+write_csv(
+  q2_original,
+  "cleaned_data/q2_original_benefit_vs_rent_2006_2025.csv"
+)
+
+write_csv(
+  benefit_single,
+  "cleaned_data/q2_single_benefit_rates_audit.csv"
+)
+
+file.exists(
+  "cleaned_data/q2_original_benefit_vs_rent_2006_2025.csv"
+)
+```

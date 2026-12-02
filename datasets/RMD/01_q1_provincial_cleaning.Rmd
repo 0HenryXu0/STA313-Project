@@ -1,0 +1,210 @@
+```{r setup}
+library(tidyverse)
+```
+
+```{r import}
+ow_raw <- read_csv(
+  "ont-sa-characteristic-ow-ont.csv",
+  show_col_types = FALSE
+)
+
+odsp_raw <- read_csv(
+  "ont-sa-characteristic-odsp-ont.csv",
+  show_col_types = FALSE
+)
+
+historical_raw <- read_csv(
+  "ont-sa-historical.csv",
+  show_col_types = FALSE
+)
+
+glimpse(ow_raw)
+glimpse(odsp_raw)
+glimpse(historical_raw)
+```
+
+
+```{r cleaning}
+ow_clean <- ow_raw |>
+  mutate(
+    date = as.Date(paste(
+      year, sprintf("%02d", month), "01", sep = "-"
+    )),
+    program = "OW"
+  ) |>
+  relocate(program, date, year, month) |>
+  arrange(date)
+
+odsp_clean <- odsp_raw |>
+  mutate(
+    date = as.Date(paste(
+      year, sprintf("%02d", month), "01", sep = "-"
+    )),
+    program = "ODSP"
+  ) |>
+  relocate(program, date, year, month) |>
+  arrange(date)
+
+historical_clean <- historical_raw |>
+  mutate(
+    date = as.Date(paste(
+      year, sprintf("%02d", month), "01", sep = "-"
+    ))
+  ) |>
+  relocate(date, year, month) |>
+  arrange(date)
+```
+
+```{r provincial-data}
+provincial_quarterly <- bind_rows(
+  ow_clean |>
+    transmute(
+      program, date, year, month,
+      total_cases = cases,
+      single_cases = fts,
+      single_parent_cases = ftsp,
+      couple_cases = ftc,
+      age24, age2554, age55,
+      male, female
+    ),
+
+  odsp_clean |>
+    transmute(
+      program, date, year, month,
+      total_cases = cases,
+      single_cases = fts,
+      single_parent_cases = ftsp,
+      couple_cases = ftc,
+      age24, age2554, age55,
+      male, female
+    )
+) |>
+  arrange(program, date)
+```
+
+```{r family-type}
+provincial_family_long <- provincial_quarterly |>
+  pivot_longer(
+    cols = c(
+      single_cases,
+      single_parent_cases,
+      couple_cases
+    ),
+    names_to = "family_type",
+    values_to = "family_cases"
+  ) |>
+  mutate(
+    family_type = recode(
+      family_type,
+      single_cases = "Single",
+      single_parent_cases = "Single parent",
+      couple_cases = "Couple"
+    ),
+    family_type = factor(
+      family_type,
+      levels = c("Single", "Single parent", "Couple")
+    ),
+    share_pct = 100 * family_cases / total_cases
+  ) |>
+  arrange(program, date, family_type)
+
+provincial_family_september <- provincial_family_long |>
+  filter(month == 9, year <= 2025)
+
+provincial_family_september |>
+  filter(year == 2025, family_type == "Single") |>
+  select(program, year, family_type, share_pct)
+```
+
+```{r ow-duration}
+ow_duration_long <- ow_clean |>
+  select(
+    program, date, year, month,
+    total_cases = cases,
+    moa04, moa512, moa1318, moa19
+  ) |>
+  pivot_longer(
+    cols = c(moa04, moa512, moa1318, moa19),
+    names_to = "duration",
+    values_to = "duration_cases"
+  ) |>
+  mutate(
+    duration = recode(
+      duration,
+      moa04 = "0-4 months",
+      moa512 = "5-12 months",
+      moa1318 = "13-18 months",
+      moa19 = "19+ months"
+    ),
+    share_pct = 100 * duration_cases / total_cases
+  ) |>
+  arrange(date, duration)
+```
+
+```{r odsp-duration}
+odsp_duration_long <- odsp_clean |>
+  select(
+    program, date, year, month,
+    total_cases = cases,
+    moa035, moa3659, moa60
+  ) |>
+  pivot_longer(
+    cols = c(moa035, moa3659, moa60),
+    names_to = "duration",
+    values_to = "duration_cases"
+  ) |>
+  mutate(
+    duration = recode(
+      duration,
+      moa035 = "0-35 months",
+      moa3659 = "36-59 months",
+      moa60 = "60+ months"
+    ),
+    share_pct = 100 * duration_cases / total_cases
+  ) |>
+  arrange(date, duration)
+```
+
+```{r export}
+dir.create("cleaned_data", showWarnings = FALSE)
+
+write_csv(
+  ow_clean,
+  "cleaned_data/ow_ontario_clean.csv"
+)
+
+write_csv(
+  odsp_clean,
+  "cleaned_data/odsp_ontario_clean.csv"
+)
+
+write_csv(
+  provincial_quarterly,
+  "cleaned_data/provincial_quarterly.csv"
+)
+
+write_csv(
+  provincial_family_long,
+  "cleaned_data/provincial_family_long.csv"
+)
+
+write_csv(
+  provincial_family_september,
+  "cleaned_data/provincial_family_september.csv"
+)
+
+write_csv(
+  ow_duration_long,
+  "cleaned_data/ow_duration_long.csv"
+)
+
+write_csv(
+  odsp_duration_long,
+  "cleaned_data/odsp_duration_long.csv"
+)
+
+write_csv(
+  historical_clean,
+  "cleaned_data/historical_monthly.csv"
+)
+```

@@ -1,0 +1,200 @@
+
+```{r setup, include=FALSE}
+library(tidyverse)
+
+mbm_clean <- read_csv(
+  "cleaned_data/mbm_ontario_2020_2025.csv",
+  show_col_types = FALSE
+)
+
+mbm_non_shelter <- mbm_clean |>
+  filter(component %in% c("Total threshold", "Shelter")) |>
+  select(year, mbm_region, component, annual_amount) |>
+  pivot_wider(
+    names_from = component,
+    values_from = annual_amount
+  ) |>
+  mutate(
+    annual_non_shelter = `Total threshold` - Shelter
+  )
+
+
+mbm_non_shelter |>
+  filter(year == 2025, mbm_region == "Toronto, Ontario")
+```
+
+```{r}
+rent_benefit_2025 <- read_csv(
+  "cleaned_data/rent_benefit_2025.csv",
+  show_col_types = FALSE
+)
+
+mbm_cma_map <- tribble(
+  ~cma, ~mbm_region,
+  "Toronto", "Toronto, Ontario",
+  "Hamilton", "Hamilton/Burlington, Ontario",
+  "Ottawa", "Ottawa-Gatineau, Ontario part, Ontario/Quebec"
+)
+
+q4_test <- rent_benefit_2025 |>
+  inner_join(mbm_cma_map, by = "cma") |>
+  left_join(
+    mbm_non_shelter |> filter(year == 2025),
+    by = c("year", "mbm_region"),
+    relationship = "many-to-one"
+  ) |>
+  mutate(
+    household_size = case_when(
+      household_type == "Single" ~ 1,
+      household_type == "Single parent - 1 child" ~ 2,
+      household_type == "Couple - 2 children" ~ 4
+    ),
+
+    non_shelter_monthly =
+      annual_non_shelter * sqrt(household_size / 4) / 12,
+
+    estimated_monthly_cost =
+      median_rent + non_shelter_monthly,
+
+    estimated_shortfall =
+      estimated_monthly_cost - monthly_benefit
+  )
+
+stopifnot(nrow(q4_test) == 18)
+
+q4_test |>
+  filter(cma == "Toronto", household_type == "Single") |>
+  select(
+    cma, program, median_rent,
+    non_shelter_monthly, monthly_benefit,
+    estimated_shortfall
+  )
+
+write_csv(
+  q4_test,
+  "cleaned_data/q4_shortfall_2025_test.csv"
+)
+```
+
+```{r}
+rent_benefit_2025 <- read_csv(
+  "cleaned_data/rent_benefit_2025.csv",
+  show_col_types = FALSE
+)
+
+mbm_clean <- read_csv(
+  "cleaned_data/mbm_ontario_2020_2025.csv",
+  show_col_types = FALSE
+)
+
+mbm_non_shelter <- mbm_clean |>
+  filter(
+    year == 2025,
+    component %in% c("Total threshold", "Shelter")
+  ) |>
+  select(year, mbm_region, component, annual_amount) |>
+  pivot_wider(
+    names_from = component,
+    values_from = annual_amount
+  ) |>
+  mutate(
+    annual_non_shelter = `Total threshold` - Shelter
+  )
+
+mbm_cma_map <- tibble(
+  cma = c(
+    "Barrie", "Brantford", "Greater Sudbury",
+    "Guelph", "Hamilton", "Kingston",
+    "Kitchener-Cambridge-Waterloo", "London",
+    "Oshawa", "Ottawa", "Peterborough",
+    "St. Catharines-Niagara", "Thunder Bay",
+    "Toronto", "Windsor"
+  ),
+  mbm_region = c(
+    rep("Ontario, population 100,000 to 499,999", 4),
+    "Hamilton/Burlington, Ontario",
+    "Ontario, population 100,000 to 499,999",
+    rep("Ontario, population 500,000 and over", 2),
+    "Ontario, population 100,000 to 499,999",
+    "Ottawa-Gatineau, Ontario part, Ontario/Quebec",
+    rep("Ontario, population 100,000 to 499,999", 2),
+    "Ontario, population 100,000 to 499,999",
+    "Toronto, Ontario",
+    "Ontario, population 100,000 to 499,999"
+  )
+) |>
+  mutate(
+    mbm_mapping_type = if_else(
+      str_detect(mbm_region, "population"),
+      "CMA population-size category",
+      "Named MBM region"
+    )
+  )
+
+q4_all <- rent_benefit_2025 |>
+  left_join(
+    mbm_cma_map,
+    by = "cma",
+    relationship = "many-to-one"
+  ) |>
+  left_join(
+    mbm_non_shelter,
+    by = c("year", "mbm_region"),
+    relationship = "many-to-one"
+  ) |>
+  mutate(
+    household_size = case_when(
+      household_type == "Single" ~ 1,
+      household_type == "Single parent - 1 child" ~ 2,
+      household_type == "Couple - 2 children" ~ 4
+    ),
+
+    non_shelter_monthly =
+      annual_non_shelter * sqrt(household_size / 4) / 12,
+
+    estimated_monthly_cost =
+      median_rent + non_shelter_monthly,
+
+    estimated_shortfall =
+      estimated_monthly_cost - monthly_benefit
+  ) |>
+  arrange(cma, program, household_type)
+
+stopifnot(
+  nrow(q4_all) == 90,
+  n_distinct(q4_all$cma) == 15,
+  !anyNA(q4_all$mbm_region),
+  !anyNA(q4_all$annual_non_shelter),
+  anyDuplicated(
+    q4_all[c("year", "cma", "program", "household_type")]
+  ) == 0
+)
+
+q4_all |>
+  group_by(cma) |>
+  summarise(
+    observations = n(),
+    missing_rent = sum(is.na(median_rent)),
+    missing_shortfall = sum(is.na(estimated_shortfall)),
+    .groups = "drop"
+  ) |>
+  print(n = Inf)
+
+dir.create("cleaned_data", showWarnings = FALSE)
+
+write_csv(
+  q4_all,
+  "cleaned_data/q4_shortfall_2025.csv"
+)
+```
+
+```{r}
+q4_all |>
+  summarise(
+    total_rows = n(),
+    total_cmas = n_distinct(cma),
+    missing_mbm = sum(is.na(annual_non_shelter)),
+    missing_rent = sum(is.na(median_rent)),
+    missing_shortfall = sum(is.na(estimated_shortfall))
+  )
+```

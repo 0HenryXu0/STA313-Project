@@ -1,0 +1,217 @@
+
+```{r setup, include=FALSE}
+install.packages("cmhc")
+
+library(cmhc)
+library(tidyverse)
+```
+
+```{r}
+rent_list <- list()
+failed_years <- integer()
+
+for (y in 2006:2025) {
+
+  print(paste("Downloading:", y))
+
+  result <- try(
+    get_cmhc(
+      survey = "Rms",
+      series = "Median Rent",
+      dimension = "Bedroom Type",
+      breakdown = "Centres",
+      geo_uid = "35",
+      year = y,
+      month = 10,
+      filters = list(
+        dwelling_type_desc_en = "Apartment"
+      )
+    ),
+    silent = TRUE
+  )
+
+  if (inherits(result, "try-error")) {
+    failed_years <- c(failed_years, y)
+    next
+  }
+
+  rent_list[[as.character(y)]] <- result
+}
+
+rent_raw <- bind_rows(rent_list)
+
+print(failed_years)
+
+rent_raw |>
+  count(Year)
+```
+
+```{r}
+rent_clean <- rent_raw |>
+  filter(
+    !is.na(Centres),
+    `Bedroom Type` != "Total",
+    Year >= 2006,
+    Year <= 2025,
+    Month == 10
+  ) |>
+  transmute(
+    year = as.integer(Year),
+    city = Centres,
+    bedroom_type = as.character(`Bedroom Type`),
+    median_rent = Value,
+    reliability = as.character(Quality)
+  ) |>
+  arrange(city, year, bedroom_type)
+
+glimpse(rent_clean)
+```
+```{r}
+year_check <- rent_clean |>
+  group_by(year) |>
+  summarise(
+    centres = n_distinct(city),
+    observations = n(),
+    missing_rent = sum(is.na(median_rent)),
+    .groups = "drop"
+  )
+
+print(year_check, n = Inf)
+
+setdiff(2006:2025, rent_clean$year)
+
+rent_clean |>
+  count(year, city, bedroom_type) |>
+  filter(n > 1)
+
+rent_clean |>
+  distinct(city) |>
+  arrange(city) |>
+  print(n = Inf)
+```
+
+```{r}
+rent_cma <- rent_clean |>
+  mutate(
+    cma = case_when(
+      city == "Barrie" ~ "Barrie",
+      city == "Brantford" ~ "Brantford",
+      city == "Guelph" ~ "Guelph",
+      city == "Hamilton" ~ "Hamilton",
+      city == "Kingston" ~ "Kingston",
+
+      city %in% c(
+        "Kitchener",
+        "Kitchener - Cambridge - Waterloo",
+        "Kitchener-Cambridge-Waterloo"
+      ) ~ "Kitchener-Cambridge-Waterloo",
+
+      city == "London" ~ "London",
+      city == "Oshawa" ~ "Oshawa",
+      city == "Ottawa" ~ "Ottawa",
+      city == "Peterborough" ~ "Peterborough",
+
+      city %in% c(
+        "St. Catharines - Niagara",
+        "St. Catharines-Niagara"
+      ) ~ "St. Catharines-Niagara",
+
+      city %in% c(
+        "Greater Sudbury",
+        "Greater Sudbury / Grand Sudbury",
+        "Greater Sudbury/Grand Sudbury"
+      ) ~ "Greater Sudbury",
+
+      city == "Thunder Bay" ~ "Thunder Bay",
+      city == "Toronto" ~ "Toronto",
+      city == "Windsor" ~ "Windsor",
+
+      TRUE ~ NA_character_
+    )
+  ) |>
+  filter(!is.na(cma)) |>
+  select(
+    year,
+    cma,
+    source_centre = city,
+    bedroom_type,
+    median_rent,
+    reliability
+  ) |>
+  arrange(cma, year, bedroom_type)
+
+glimpse(rent_cma)
+```
+
+```{r}
+rent_cma |>
+  distinct(cma) |>
+  arrange(cma) |>
+  print(n = Inf)
+```
+
+```{r}
+rent_cma |>
+  count(year, cma, bedroom_type) |>
+  filter(n > 1)
+```
+
+```{r}
+coverage <- expand_grid(
+  year = 2006:2025,
+  cma = sort(unique(rent_cma$cma)),
+  bedroom_type = c(
+    "Studio",
+    "1 Bedroom",
+    "2 Bedroom",
+    "3 Bedroom +"
+  )
+) |>
+  left_join(
+    rent_cma,
+    by = c("year", "cma", "bedroom_type")
+  )
+
+coverage_check <- coverage |>
+  group_by(cma) |>
+  summarise(
+    years_available = n_distinct(
+      year[!is.na(source_centre)]
+    ),
+    missing_rows = sum(is.na(source_centre)),
+    missing_rent = sum(is.na(median_rent)),
+    .groups = "drop"
+  )
+
+print(coverage_check, n = Inf)
+```
+
+```{r}
+rent_cma |>
+  filter(
+    cma == "Toronto",
+    bedroom_type == "1 Bedroom",
+    year %in% c(2006, 2014, 2020, 2023, 2025)
+  ) |>
+  select(
+    year,
+    cma,
+    median_rent,
+    reliability
+  )
+```
+
+```{r}
+coverage_check |>
+  select(cma, missing_rows, missing_rent) |>
+  print(n = Inf, width = Inf)
+```
+
+```{r}
+dir.create("cleaned_data", showWarnings = FALSE)
+
+write_csv(
+  rent_cma,
+  "cleaned_data/cmhc_median_rent_2006_2025.csv"
+)
+```

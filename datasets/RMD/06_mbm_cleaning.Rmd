@@ -1,0 +1,89 @@
+
+```{r setup, include=FALSE}
+library(tidyverse)
+
+mbm_raw <- read_csv(
+  "1110006601-eng.csv",
+  skip = 8,
+  col_names = FALSE,
+  n_max = 70,
+  col_types = cols(.default = col_character()),
+  na = c("", "..")
+)
+
+dim(mbm_raw)
+```
+
+```{r}
+mbm_header <- tibble(
+  column = names(mbm_raw)[-1],
+  component = as.character(
+    unlist(mbm_raw[3, -1], use.names = FALSE)
+  ),
+  year = as.integer(
+    unlist(mbm_raw[4, -1], use.names = FALSE)
+  )
+) |>
+  fill(component, .direction = "down") |>
+  mutate(
+    component = str_remove(component, "\\s+6$")
+  )
+
+print(mbm_header, n = 30)
+```
+
+```{r}
+mbm_clean <- mbm_raw |>
+  slice(-(1:4)) |>
+  rename(mbm_region = X1) |>
+  pivot_longer(
+    cols = -mbm_region,
+    names_to = "column",
+    values_to = "value_raw"
+  ) |>
+  left_join(
+    mbm_header,
+    by = "column",
+    relationship = "many-to-one"
+  ) |>
+  mutate(
+    annual_amount = parse_number(value_raw)
+  ) |>
+  filter(
+    str_starts(mbm_region, "Ontario,") |
+      mbm_region %in% c(
+        "Ottawa-Gatineau, Ontario part, Ontario/Quebec",
+        "Hamilton/Burlington, Ontario",
+        "Toronto, Ontario"
+      )
+  ) |>
+  filter(
+    between(year, 2020, 2025),
+    component != "Inuusiqattiarniq (Nunavut only)"
+  ) |>
+  transmute(
+    year,
+    mbm_region,
+    component,
+    annual_amount,
+    mbm_base = "2023 base",
+    dollar_concept = "Current dollars",
+    reference_household_size = 4
+  ) |>
+  arrange(mbm_region, year, component)
+
+glimpse(mbm_clean)
+```
+
+```{r}
+dir.create(
+  "cleaned_data",
+  showWarnings = FALSE,
+  recursive = TRUE
+)
+
+write_csv(
+  mbm_clean,
+  "cleaned_data/mbm_ontario_2020_2025.csv"
+)
+```

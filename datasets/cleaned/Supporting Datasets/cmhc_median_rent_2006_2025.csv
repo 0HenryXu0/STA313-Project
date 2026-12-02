@@ -1,0 +1,1201 @@
+year,cma,source_centre,bedroom_type,median_rent,reliability
+2006,Barrie,Barrie,1 Bedroom,800,Excellent
+2006,Barrie,Barrie,2 Bedroom,900,Excellent
+2006,Barrie,Barrie,3 Bedroom +,1000,Very good
+2006,Barrie,Barrie,Studio,650,Very good
+2007,Barrie,Barrie,1 Bedroom,810,Excellent
+2007,Barrie,Barrie,2 Bedroom,945,Excellent
+2007,Barrie,Barrie,3 Bedroom +,1100,Good
+2007,Barrie,Barrie,Studio,650,Excellent
+2008,Barrie,Barrie,1 Bedroom,825,Excellent
+2008,Barrie,Barrie,2 Bedroom,950,Excellent
+2008,Barrie,Barrie,3 Bedroom +,1140,Excellent
+2008,Barrie,Barrie,Studio,700,Excellent
+2009,Barrie,Barrie,1 Bedroom,825,Excellent
+2009,Barrie,Barrie,2 Bedroom,950,Excellent
+2009,Barrie,Barrie,3 Bedroom +,1085,Excellent
+2009,Barrie,Barrie,Studio,695,Excellent
+2010,Barrie,Barrie,1 Bedroom,850,Excellent
+2010,Barrie,Barrie,2 Bedroom,975,Excellent
+2010,Barrie,Barrie,3 Bedroom +,1125,Excellent
+2010,Barrie,Barrie,Studio,695,Excellent
+2011,Barrie,Barrie,1 Bedroom,875,Excellent
+2011,Barrie,Barrie,2 Bedroom,995,Excellent
+2011,Barrie,Barrie,3 Bedroom +,1095,Excellent
+2011,Barrie,Barrie,Studio,685,Excellent
+2012,Barrie,Barrie,1 Bedroom,880,Excellent
+2012,Barrie,Barrie,2 Bedroom,1025,Excellent
+2012,Barrie,Barrie,3 Bedroom +,1166,Very good
+2012,Barrie,Barrie,Studio,695,Excellent
+2013,Barrie,Barrie,1 Bedroom,895,Excellent
+2013,Barrie,Barrie,2 Bedroom,1042,Excellent
+2013,Barrie,Barrie,3 Bedroom +,1300,Very good
+2013,Barrie,Barrie,Studio,675,Excellent
+2014,Barrie,Barrie,1 Bedroom,957,Excellent
+2014,Barrie,Barrie,2 Bedroom,1067,Excellent
+2014,Barrie,Barrie,3 Bedroom +,1325,Excellent
+2014,Barrie,Barrie,Studio,739,Excellent
+2015,Barrie,Barrie,1 Bedroom,983,Excellent
+2015,Barrie,Barrie,2 Bedroom,1092,Excellent
+2015,Barrie,Barrie,3 Bedroom +,1325,Very good
+2015,Barrie,Barrie,Studio,700,Excellent
+2016,Barrie,Barrie,1 Bedroom,1005,Excellent
+2016,Barrie,Barrie,2 Bedroom,1146,Excellent
+2016,Barrie,Barrie,3 Bedroom +,1375,Very good
+2016,Barrie,Barrie,Studio,750,Excellent
+2017,Barrie,Barrie,1 Bedroom,1017,Excellent
+2017,Barrie,Barrie,2 Bedroom,1200,Excellent
+2017,Barrie,Barrie,3 Bedroom +,1382,Excellent
+2017,Barrie,Barrie,Studio,700,Good
+2018,Barrie,Barrie,1 Bedroom,1132,Excellent
+2018,Barrie,Barrie,2 Bedroom,1250,Excellent
+2018,Barrie,Barrie,3 Bedroom +,1500,Very good
+2018,Barrie,Barrie,Studio,800,Very good
+2019,Barrie,Barrie,1 Bedroom,1120,Excellent
+2019,Barrie,Barrie,2 Bedroom,1281,Excellent
+2019,Barrie,Barrie,3 Bedroom +,1500,Excellent
+2019,Barrie,Barrie,Studio,825,Very good
+2020,Barrie,Barrie,1 Bedroom,1188,Excellent
+2020,Barrie,Barrie,2 Bedroom,1383,Excellent
+2020,Barrie,Barrie,3 Bedroom +,1725,Very good
+2020,Barrie,Barrie,Studio,843,Fair (Use with Caution)
+2021,Barrie,Barrie,1 Bedroom,1248,Excellent
+2021,Barrie,Barrie,2 Bedroom,1450,Excellent
+2021,Barrie,Barrie,3 Bedroom +,1600,Very good
+2021,Barrie,Barrie,Studio,900,Good
+2022,Barrie,Barrie,1 Bedroom,1300,Excellent
+2022,Barrie,Barrie,2 Bedroom,1460,Excellent
+2022,Barrie,Barrie,3 Bedroom +,1554,Very good
+2022,Barrie,Barrie,Studio,NA,NA
+2023,Barrie,Barrie,1 Bedroom,1400,Excellent
+2023,Barrie,Barrie,2 Bedroom,1535,Excellent
+2023,Barrie,Barrie,3 Bedroom +,1750,Excellent
+2023,Barrie,Barrie,Studio,1200,Fair (Use with Caution)
+2024,Barrie,Barrie,1 Bedroom,1500,Excellent
+2024,Barrie,Barrie,2 Bedroom,1640,Excellent
+2024,Barrie,Barrie,3 Bedroom +,1695,Very good
+2024,Barrie,Barrie,Studio,1006,Very good
+2025,Barrie,Barrie,1 Bedroom,1594,Very good
+2025,Barrie,Barrie,2 Bedroom,1738,Excellent
+2025,Barrie,Barrie,3 Bedroom +,2000,Very good
+2025,Barrie,Barrie,Studio,1000,Good
+2006,Brantford,Brantford,1 Bedroom,665,Excellent
+2006,Brantford,Brantford,2 Bedroom,725,Excellent
+2006,Brantford,Brantford,3 Bedroom +,785,Excellent
+2006,Brantford,Brantford,Studio,520,Excellent
+2007,Brantford,Brantford,1 Bedroom,675,Excellent
+2007,Brantford,Brantford,2 Bedroom,750,Excellent
+2007,Brantford,Brantford,3 Bedroom +,799,Excellent
+2007,Brantford,Brantford,Studio,535,Excellent
+2008,Brantford,Brantford,1 Bedroom,691,Excellent
+2008,Brantford,Brantford,2 Bedroom,775,Excellent
+2008,Brantford,Brantford,3 Bedroom +,811,Excellent
+2008,Brantford,Brantford,Studio,595,Very good
+2009,Brantford,Brantford,1 Bedroom,697,Excellent
+2009,Brantford,Brantford,2 Bedroom,775,Excellent
+2009,Brantford,Brantford,3 Bedroom +,825,Excellent
+2009,Brantford,Brantford,Studio,550,Very good
+2010,Brantford,Brantford,1 Bedroom,710,Excellent
+2010,Brantford,Brantford,2 Bedroom,800,Excellent
+2010,Brantford,Brantford,3 Bedroom +,842,Excellent
+2010,Brantford,Brantford,Studio,600,Excellent
+2011,Brantford,Brantford,1 Bedroom,730,Excellent
+2011,Brantford,Brantford,2 Bedroom,800,Excellent
+2011,Brantford,Brantford,3 Bedroom +,925,Good
+2011,Brantford,Brantford,Studio,NA,NA
+2012,Brantford,Brantford,1 Bedroom,735,Excellent
+2012,Brantford,Brantford,2 Bedroom,820,Excellent
+2012,Brantford,Brantford,3 Bedroom +,885,Excellent
+2012,Brantford,Brantford,Studio,600,Very good
+2013,Brantford,Brantford,1 Bedroom,758,Excellent
+2013,Brantford,Brantford,2 Bedroom,849,Excellent
+2013,Brantford,Brantford,3 Bedroom +,925,Excellent
+2013,Brantford,Brantford,Studio,620,Very good
+2014,Brantford,Brantford,1 Bedroom,778,Excellent
+2014,Brantford,Brantford,2 Bedroom,868,Excellent
+2014,Brantford,Brantford,3 Bedroom +,948,Excellent
+2014,Brantford,Brantford,Studio,620,Very good
+2015,Brantford,Brantford,1 Bedroom,795,Excellent
+2015,Brantford,Brantford,2 Bedroom,890,Excellent
+2015,Brantford,Brantford,3 Bedroom +,962,Excellent
+2015,Brantford,Brantford,Studio,625,Very good
+2016,Brantford,Brantford,1 Bedroom,824,Excellent
+2016,Brantford,Brantford,2 Bedroom,900,Excellent
+2016,Brantford,Brantford,3 Bedroom +,1055,Very good
+2016,Brantford,Brantford,Studio,650,Very good
+2017,Brantford,Brantford,1 Bedroom,852,Excellent
+2017,Brantford,Brantford,2 Bedroom,937,Excellent
+2017,Brantford,Brantford,3 Bedroom +,1062,Excellent
+2017,Brantford,Brantford,Studio,635,Excellent
+2018,Brantford,Brantford,1 Bedroom,874,Excellent
+2018,Brantford,Brantford,2 Bedroom,975,Excellent
+2018,Brantford,Brantford,3 Bedroom +,1118,Very good
+2018,Brantford,Brantford,Studio,650,Very good
+2019,Brantford,Brantford,1 Bedroom,930,Excellent
+2019,Brantford,Brantford,2 Bedroom,1000,Excellent
+2019,Brantford,Brantford,3 Bedroom +,1196,Very good
+2019,Brantford,Brantford,Studio,700,Very good
+2020,Brantford,Brantford,1 Bedroom,1000,Excellent
+2020,Brantford,Brantford,2 Bedroom,1083,Excellent
+2020,Brantford,Brantford,3 Bedroom +,1236,Excellent
+2020,Brantford,Brantford,Studio,745,Good
+2021,Brantford,Brantford,1 Bedroom,1100,Excellent
+2021,Brantford,Brantford,2 Bedroom,1150,Excellent
+2021,Brantford,Brantford,3 Bedroom +,1150,Excellent
+2021,Brantford,Brantford,Studio,894,Good
+2022,Brantford,Brantford,1 Bedroom,1100,Excellent
+2022,Brantford,Brantford,2 Bedroom,1220,Very good
+2022,Brantford,Brantford,3 Bedroom +,1226,Very good
+2022,Brantford,Brantford,Studio,834,Good
+2023,Brantford,Brantford,1 Bedroom,1193,Very good
+2023,Brantford,Brantford,2 Bedroom,1417,Very good
+2023,Brantford,Brantford,3 Bedroom +,1353,Good
+2023,Brantford,Brantford,Studio,956,Fair (Use with Caution)
+2024,Brantford,Brantford,1 Bedroom,1399,Very good
+2024,Brantford,Brantford,2 Bedroom,1350,Very good
+2024,Brantford,Brantford,3 Bedroom +,1275,Fair (Use with Caution)
+2024,Brantford,Brantford,Studio,1099,Fair (Use with Caution)
+2025,Brantford,Brantford,1 Bedroom,1408,Excellent
+2025,Brantford,Brantford,2 Bedroom,1550,Very good
+2025,Brantford,Brantford,3 Bedroom +,1592,Excellent
+2025,Brantford,Brantford,Studio,NA,NA
+2006,Greater Sudbury,Greater Sudbury,1 Bedroom,550,Excellent
+2006,Greater Sudbury,Greater Sudbury,2 Bedroom,699,Excellent
+2006,Greater Sudbury,Greater Sudbury,3 Bedroom +,790,Excellent
+2006,Greater Sudbury,Greater Sudbury,Studio,420,Excellent
+2007,Greater Sudbury,Greater Sudbury,1 Bedroom,600,Excellent
+2007,Greater Sudbury,Greater Sudbury,2 Bedroom,726,Excellent
+2007,Greater Sudbury,Greater Sudbury,3 Bedroom +,850,Excellent
+2007,Greater Sudbury,Greater Sudbury,Studio,440,Excellent
+2008,Greater Sudbury,Greater Sudbury,1 Bedroom,650,Excellent
+2008,Greater Sudbury,Greater Sudbury,2 Bedroom,800,Excellent
+2008,Greater Sudbury,Greater Sudbury,3 Bedroom +,920,Excellent
+2008,Greater Sudbury,Greater Sudbury,Studio,475,Excellent
+2009,Greater Sudbury,Greater Sudbury,1 Bedroom,675,Excellent
+2009,Greater Sudbury,Greater Sudbury,2 Bedroom,820,Excellent
+2009,Greater Sudbury,Greater Sudbury,3 Bedroom +,900,Excellent
+2009,Greater Sudbury,Greater Sudbury,Studio,500,Very good
+2010,Greater Sudbury,Greater Sudbury,1 Bedroom,675,Excellent
+2010,Greater Sudbury,Greater Sudbury,2 Bedroom,814,Excellent
+2010,Greater Sudbury,Greater Sudbury,3 Bedroom +,925,Excellent
+2010,Greater Sudbury,Greater Sudbury,Studio,500,Excellent
+2011,Greater Sudbury,Greater Sudbury,1 Bedroom,700,Excellent
+2011,Greater Sudbury,Greater Sudbury,2 Bedroom,885,Excellent
+2011,Greater Sudbury,Greater Sudbury,3 Bedroom +,992,Excellent
+2011,Greater Sudbury,Greater Sudbury,Studio,550,Excellent
+2012,Greater Sudbury,Greater Sudbury/Grand Sudbury,1 Bedroom,725,Excellent
+2012,Greater Sudbury,Greater Sudbury/Grand Sudbury,2 Bedroom,900,Excellent
+2012,Greater Sudbury,Greater Sudbury/Grand Sudbury,3 Bedroom +,1025,Excellent
+2012,Greater Sudbury,Greater Sudbury/Grand Sudbury,Studio,595,Excellent
+2013,Greater Sudbury,Greater Sudbury/Grand Sudbury,1 Bedroom,750,Excellent
+2013,Greater Sudbury,Greater Sudbury/Grand Sudbury,2 Bedroom,900,Excellent
+2013,Greater Sudbury,Greater Sudbury/Grand Sudbury,3 Bedroom +,1010,Excellent
+2013,Greater Sudbury,Greater Sudbury/Grand Sudbury,Studio,600,Excellent
+2014,Greater Sudbury,Greater Sudbury/Grand Sudbury,1 Bedroom,750,Excellent
+2014,Greater Sudbury,Greater Sudbury/Grand Sudbury,2 Bedroom,919,Excellent
+2014,Greater Sudbury,Greater Sudbury/Grand Sudbury,3 Bedroom +,1028,Excellent
+2014,Greater Sudbury,Greater Sudbury/Grand Sudbury,Studio,595,Excellent
+2015,Greater Sudbury,Greater Sudbury/Grand Sudbury,1 Bedroom,750,Excellent
+2015,Greater Sudbury,Greater Sudbury/Grand Sudbury,2 Bedroom,950,Excellent
+2015,Greater Sudbury,Greater Sudbury/Grand Sudbury,3 Bedroom +,1100,Very good
+2015,Greater Sudbury,Greater Sudbury/Grand Sudbury,Studio,620,Excellent
+2016,Greater Sudbury,Greater Sudbury/Grand Sudbury,1 Bedroom,750,Excellent
+2016,Greater Sudbury,Greater Sudbury/Grand Sudbury,2 Bedroom,975,Excellent
+2016,Greater Sudbury,Greater Sudbury/Grand Sudbury,3 Bedroom +,1092,Very good
+2016,Greater Sudbury,Greater Sudbury/Grand Sudbury,Studio,600,Excellent
+2017,Greater Sudbury,Greater Sudbury / Grand Sudbury,1 Bedroom,850,Excellent
+2017,Greater Sudbury,Greater Sudbury / Grand Sudbury,2 Bedroom,1000,Excellent
+2017,Greater Sudbury,Greater Sudbury / Grand Sudbury,3 Bedroom +,1200,Very good
+2017,Greater Sudbury,Greater Sudbury / Grand Sudbury,Studio,665,Excellent
+2018,Greater Sudbury,Greater Sudbury / Grand Sudbury,1 Bedroom,813,Excellent
+2018,Greater Sudbury,Greater Sudbury / Grand Sudbury,2 Bedroom,1000,Excellent
+2018,Greater Sudbury,Greater Sudbury / Grand Sudbury,3 Bedroom +,1150,Very good
+2018,Greater Sudbury,Greater Sudbury / Grand Sudbury,Studio,650,Very good
+2019,Greater Sudbury,Greater Sudbury / Grand Sudbury,1 Bedroom,851,Excellent
+2019,Greater Sudbury,Greater Sudbury / Grand Sudbury,2 Bedroom,1068,Excellent
+2019,Greater Sudbury,Greater Sudbury / Grand Sudbury,3 Bedroom +,1080,Very good
+2019,Greater Sudbury,Greater Sudbury / Grand Sudbury,Studio,675,Excellent
+2020,Greater Sudbury,Greater Sudbury / Grand Sudbury,1 Bedroom,888,Excellent
+2020,Greater Sudbury,Greater Sudbury / Grand Sudbury,2 Bedroom,1100,Excellent
+2020,Greater Sudbury,Greater Sudbury / Grand Sudbury,3 Bedroom +,1200,Very good
+2020,Greater Sudbury,Greater Sudbury / Grand Sudbury,Studio,695,Very good
+2021,Greater Sudbury,Greater Sudbury / Grand Sudbury,1 Bedroom,985,Very good
+2021,Greater Sudbury,Greater Sudbury / Grand Sudbury,2 Bedroom,1300,Excellent
+2021,Greater Sudbury,Greater Sudbury / Grand Sudbury,3 Bedroom +,1310,Very good
+2021,Greater Sudbury,Greater Sudbury / Grand Sudbury,Studio,753,Very good
+2022,Greater Sudbury,Greater Sudbury / Grand Sudbury,1 Bedroom,850,Very good
+2022,Greater Sudbury,Greater Sudbury / Grand Sudbury,2 Bedroom,1235,Very good
+2022,Greater Sudbury,Greater Sudbury / Grand Sudbury,3 Bedroom +,1450,Good
+2022,Greater Sudbury,Greater Sudbury / Grand Sudbury,Studio,800,Very good
+2023,Greater Sudbury,Greater Sudbury / Grand Sudbury,1 Bedroom,950,Very good
+2023,Greater Sudbury,Greater Sudbury / Grand Sudbury,2 Bedroom,1300,Excellent
+2023,Greater Sudbury,Greater Sudbury / Grand Sudbury,3 Bedroom +,1440,Good
+2023,Greater Sudbury,Greater Sudbury / Grand Sudbury,Studio,800,Good
+2024,Greater Sudbury,Greater Sudbury / Grand Sudbury,1 Bedroom,1057,Very good
+2024,Greater Sudbury,Greater Sudbury / Grand Sudbury,2 Bedroom,1492,Very good
+2024,Greater Sudbury,Greater Sudbury / Grand Sudbury,3 Bedroom +,1850,Fair (Use with Caution)
+2024,Greater Sudbury,Greater Sudbury / Grand Sudbury,Studio,797,Very good
+2025,Greater Sudbury,Greater Sudbury / Grand Sudbury,1 Bedroom,1300,Excellent
+2025,Greater Sudbury,Greater Sudbury / Grand Sudbury,2 Bedroom,1625,Very good
+2025,Greater Sudbury,Greater Sudbury / Grand Sudbury,3 Bedroom +,1850,Very good
+2025,Greater Sudbury,Greater Sudbury / Grand Sudbury,Studio,900,Good
+2006,Guelph,Guelph,1 Bedroom,750,Excellent
+2006,Guelph,Guelph,2 Bedroom,840,Excellent
+2006,Guelph,Guelph,3 Bedroom +,1046,Very good
+2006,Guelph,Guelph,Studio,580,Excellent
+2007,Guelph,Guelph,1 Bedroom,750,Excellent
+2007,Guelph,Guelph,2 Bedroom,850,Excellent
+2007,Guelph,Guelph,3 Bedroom +,975,Very good
+2007,Guelph,Guelph,Studio,595,Excellent
+2008,Guelph,Guelph,1 Bedroom,775,Excellent
+2008,Guelph,Guelph,2 Bedroom,875,Excellent
+2008,Guelph,Guelph,3 Bedroom +,952,Excellent
+2008,Guelph,Guelph,Studio,610,Excellent
+2009,Guelph,Guelph,1 Bedroom,775,Excellent
+2009,Guelph,Guelph,2 Bedroom,869,Excellent
+2009,Guelph,Guelph,3 Bedroom +,975,Excellent
+2009,Guelph,Guelph,Studio,634,Excellent
+2010,Guelph,Guelph,1 Bedroom,790,Excellent
+2010,Guelph,Guelph,2 Bedroom,895,Excellent
+2010,Guelph,Guelph,3 Bedroom +,993,Excellent
+2010,Guelph,Guelph,Studio,605,Excellent
+2011,Guelph,Guelph,1 Bedroom,795,Excellent
+2011,Guelph,Guelph,2 Bedroom,907,Excellent
+2011,Guelph,Guelph,3 Bedroom +,969,Excellent
+2011,Guelph,Guelph,Studio,615,Excellent
+2012,Guelph,Guelph,1 Bedroom,820,Excellent
+2012,Guelph,Guelph,2 Bedroom,937,Excellent
+2012,Guelph,Guelph,3 Bedroom +,999,Very good
+2012,Guelph,Guelph,Studio,648,Excellent
+2013,Guelph,Guelph,1 Bedroom,834,Excellent
+2013,Guelph,Guelph,2 Bedroom,950,Excellent
+2013,Guelph,Guelph,3 Bedroom +,1060,Excellent
+2013,Guelph,Guelph,Studio,670,Excellent
+2014,Guelph,Guelph,1 Bedroom,856,Excellent
+2014,Guelph,Guelph,2 Bedroom,981,Excellent
+2014,Guelph,Guelph,3 Bedroom +,1067,Excellent
+2014,Guelph,Guelph,Studio,680,Excellent
+2015,Guelph,Guelph,1 Bedroom,880,Excellent
+2015,Guelph,Guelph,2 Bedroom,1000,Excellent
+2015,Guelph,Guelph,3 Bedroom +,1066,Excellent
+2015,Guelph,Guelph,Studio,713,Excellent
+2016,Guelph,Guelph,1 Bedroom,940,Excellent
+2016,Guelph,Guelph,2 Bedroom,1044,Excellent
+2016,Guelph,Guelph,3 Bedroom +,1107,Very good
+2016,Guelph,Guelph,Studio,690,Good
+2017,Guelph,Guelph,1 Bedroom,959,Excellent
+2017,Guelph,Guelph,2 Bedroom,1092,Excellent
+2017,Guelph,Guelph,3 Bedroom +,1175,Excellent
+2017,Guelph,Guelph,Studio,750,Very good
+2018,Guelph,Guelph,1 Bedroom,1012,Excellent
+2018,Guelph,Guelph,2 Bedroom,1104,Excellent
+2018,Guelph,Guelph,3 Bedroom +,1213,Very good
+2018,Guelph,Guelph,Studio,755,Very good
+2019,Guelph,Guelph,1 Bedroom,1101,Excellent
+2019,Guelph,Guelph,2 Bedroom,1200,Excellent
+2019,Guelph,Guelph,3 Bedroom +,1320,Excellent
+2019,Guelph,Guelph,Studio,800,Excellent
+2020,Guelph,Guelph,1 Bedroom,1170,Excellent
+2020,Guelph,Guelph,2 Bedroom,1290,Excellent
+2020,Guelph,Guelph,3 Bedroom +,1325,Very good
+2020,Guelph,Guelph,Studio,869,Excellent
+2021,Guelph,Guelph,1 Bedroom,1255,Excellent
+2021,Guelph,Guelph,2 Bedroom,1400,Excellent
+2021,Guelph,Guelph,3 Bedroom +,1426,Very good
+2021,Guelph,Guelph,Studio,900,Very good
+2022,Guelph,Guelph,1 Bedroom,1339,Excellent
+2022,Guelph,Guelph,2 Bedroom,1467,Excellent
+2022,Guelph,Guelph,3 Bedroom +,1415,Very good
+2022,Guelph,Guelph,Studio,1000,Very good
+2023,Guelph,Guelph,1 Bedroom,1508,Excellent
+2023,Guelph,Guelph,2 Bedroom,1607,Excellent
+2023,Guelph,Guelph,3 Bedroom +,1500,Very good
+2023,Guelph,Guelph,Studio,1070,Fair (Use with Caution)
+2024,Guelph,Guelph,1 Bedroom,1629,Excellent
+2024,Guelph,Guelph,2 Bedroom,1661,Excellent
+2024,Guelph,Guelph,3 Bedroom +,NA,NA
+2024,Guelph,Guelph,Studio,1392,Fair (Use with Caution)
+2025,Guelph,Guelph,1 Bedroom,1691,Excellent
+2025,Guelph,Guelph,2 Bedroom,1740,Excellent
+2025,Guelph,Guelph,3 Bedroom +,2035,Very good
+2025,Guelph,Guelph,Studio,NA,NA
+2006,Hamilton,Hamilton,1 Bedroom,629,Excellent
+2006,Hamilton,Hamilton,2 Bedroom,765,Excellent
+2006,Hamilton,Hamilton,3 Bedroom +,900,Excellent
+2006,Hamilton,Hamilton,Studio,475,Excellent
+2007,Hamilton,Hamilton,1 Bedroom,630,Excellent
+2007,Hamilton,Hamilton,2 Bedroom,785,Excellent
+2007,Hamilton,Hamilton,3 Bedroom +,945,Excellent
+2007,Hamilton,Hamilton,Studio,500,Excellent
+2008,Hamilton,Hamilton,1 Bedroom,650,Excellent
+2008,Hamilton,Hamilton,2 Bedroom,800,Excellent
+2008,Hamilton,Hamilton,3 Bedroom +,949,Excellent
+2008,Hamilton,Hamilton,Studio,520,Excellent
+2009,Hamilton,Hamilton,1 Bedroom,650,Excellent
+2009,Hamilton,Hamilton,2 Bedroom,799,Excellent
+2009,Hamilton,Hamilton,3 Bedroom +,940,Excellent
+2009,Hamilton,Hamilton,Studio,509,Excellent
+2010,Hamilton,Hamilton,1 Bedroom,667,Excellent
+2010,Hamilton,Hamilton,2 Bedroom,815,Excellent
+2010,Hamilton,Hamilton,3 Bedroom +,1000,Excellent
+2010,Hamilton,Hamilton,Studio,500,Excellent
+2011,Hamilton,Hamilton,1 Bedroom,670,Excellent
+2011,Hamilton,Hamilton,2 Bedroom,825,Excellent
+2011,Hamilton,Hamilton,3 Bedroom +,1030,Excellent
+2011,Hamilton,Hamilton,Studio,530,Excellent
+2012,Hamilton,Hamilton,1 Bedroom,692,Excellent
+2012,Hamilton,Hamilton,2 Bedroom,836,Excellent
+2012,Hamilton,Hamilton,3 Bedroom +,1020,Excellent
+2012,Hamilton,Hamilton,Studio,557,Excellent
+2013,Hamilton,Hamilton,1 Bedroom,730,Excellent
+2013,Hamilton,Hamilton,2 Bedroom,890,Excellent
+2013,Hamilton,Hamilton,3 Bedroom +,1057,Excellent
+2013,Hamilton,Hamilton,Studio,575,Excellent
+2014,Hamilton,Hamilton,1 Bedroom,756,Excellent
+2014,Hamilton,Hamilton,2 Bedroom,905,Excellent
+2014,Hamilton,Hamilton,3 Bedroom +,1099,Excellent
+2014,Hamilton,Hamilton,Studio,579,Excellent
+2015,Hamilton,Hamilton,1 Bedroom,762,Excellent
+2015,Hamilton,Hamilton,2 Bedroom,968,Excellent
+2015,Hamilton,Hamilton,3 Bedroom +,1205,Excellent
+2015,Hamilton,Hamilton,Studio,595,Excellent
+2016,Hamilton,Hamilton,1 Bedroom,825,Excellent
+2016,Hamilton,Hamilton,2 Bedroom,990,Excellent
+2016,Hamilton,Hamilton,3 Bedroom +,1124,Excellent
+2016,Hamilton,Hamilton,Studio,650,Very good
+2017,Hamilton,Hamilton,1 Bedroom,850,Excellent
+2017,Hamilton,Hamilton,2 Bedroom,1044,Excellent
+2017,Hamilton,Hamilton,3 Bedroom +,1250,Excellent
+2017,Hamilton,Hamilton,Studio,625,Very good
+2018,Hamilton,Hamilton,1 Bedroom,936,Excellent
+2018,Hamilton,Hamilton,2 Bedroom,1099,Excellent
+2018,Hamilton,Hamilton,3 Bedroom +,1295,Excellent
+2018,Hamilton,Hamilton,Studio,792,Excellent
+2019,Hamilton,Hamilton,1 Bedroom,988,Excellent
+2019,Hamilton,Hamilton,2 Bedroom,1136,Excellent
+2019,Hamilton,Hamilton,3 Bedroom +,1322,Excellent
+2019,Hamilton,Hamilton,Studio,858,Very good
+2020,Hamilton,Hamilton,1 Bedroom,1035,Excellent
+2020,Hamilton,Hamilton,2 Bedroom,1200,Excellent
+2020,Hamilton,Hamilton,3 Bedroom +,1400,Excellent
+2020,Hamilton,Hamilton,Studio,936,Excellent
+2021,Hamilton,Hamilton,1 Bedroom,1105,Excellent
+2021,Hamilton,Hamilton,2 Bedroom,1300,Excellent
+2021,Hamilton,Hamilton,3 Bedroom +,1481,Excellent
+2021,Hamilton,Hamilton,Studio,965,Excellent
+2022,Hamilton,Hamilton,1 Bedroom,1140,Excellent
+2022,Hamilton,Hamilton,2 Bedroom,1312,Excellent
+2022,Hamilton,Hamilton,3 Bedroom +,1500,Excellent
+2022,Hamilton,Hamilton,Studio,1011,Excellent
+2023,Hamilton,Hamilton,1 Bedroom,1350,Excellent
+2023,Hamilton,Hamilton,2 Bedroom,1560,Excellent
+2023,Hamilton,Hamilton,3 Bedroom +,1624,Excellent
+2023,Hamilton,Hamilton,Studio,1050,Very good
+2024,Hamilton,Hamilton,1 Bedroom,1397,Excellent
+2024,Hamilton,Hamilton,2 Bedroom,1539,Excellent
+2024,Hamilton,Hamilton,3 Bedroom +,1744,Excellent
+2024,Hamilton,Hamilton,Studio,1150,Good
+2025,Hamilton,Hamilton,1 Bedroom,1380,Excellent
+2025,Hamilton,Hamilton,2 Bedroom,1538,Excellent
+2025,Hamilton,Hamilton,3 Bedroom +,1700,Excellent
+2025,Hamilton,Hamilton,Studio,1206,Very good
+2006,Kingston,Kingston,1 Bedroom,685,Excellent
+2006,Kingston,Kingston,2 Bedroom,804,Excellent
+2006,Kingston,Kingston,3 Bedroom +,975,Good
+2006,Kingston,Kingston,Studio,565,Excellent
+2007,Kingston,Kingston,1 Bedroom,685,Excellent
+2007,Kingston,Kingston,2 Bedroom,813,Excellent
+2007,Kingston,Kingston,3 Bedroom +,1040,Good
+2007,Kingston,Kingston,Studio,565,Excellent
+2008,Kingston,Kingston,1 Bedroom,709,Excellent
+2008,Kingston,Kingston,2 Bedroom,831,Excellent
+2008,Kingston,Kingston,3 Bedroom +,1200,Very good
+2008,Kingston,Kingston,Studio,573,Excellent
+2009,Kingston,Kingston,1 Bedroom,729,Excellent
+2009,Kingston,Kingston,2 Bedroom,860,Excellent
+2009,Kingston,Kingston,3 Bedroom +,1050,Very good
+2009,Kingston,Kingston,Studio,585,Excellent
+2010,Kingston,Kingston,1 Bedroom,745,Excellent
+2010,Kingston,Kingston,2 Bedroom,890,Excellent
+2010,Kingston,Kingston,3 Bedroom +,1135,Good
+2010,Kingston,Kingston,Studio,611,Excellent
+2011,Kingston,Kingston,1 Bedroom,760,Excellent
+2011,Kingston,Kingston,2 Bedroom,895,Excellent
+2011,Kingston,Kingston,3 Bedroom +,1160,Very good
+2011,Kingston,Kingston,Studio,604,Excellent
+2012,Kingston,Kingston,1 Bedroom,795,Excellent
+2012,Kingston,Kingston,2 Bedroom,932,Excellent
+2012,Kingston,Kingston,3 Bedroom +,1160,Excellent
+2012,Kingston,Kingston,Studio,650,Excellent
+2013,Kingston,Kingston,1 Bedroom,819,Excellent
+2013,Kingston,Kingston,2 Bedroom,980,Excellent
+2013,Kingston,Kingston,3 Bedroom +,1249,Good
+2013,Kingston,Kingston,Studio,675,Excellent
+2014,Kingston,Kingston,1 Bedroom,839,Excellent
+2014,Kingston,Kingston,2 Bedroom,987,Excellent
+2014,Kingston,Kingston,3 Bedroom +,1200,Good
+2014,Kingston,Kingston,Studio,665,Excellent
+2015,Kingston,Kingston,1 Bedroom,850,Excellent
+2015,Kingston,Kingston,2 Bedroom,1010,Excellent
+2015,Kingston,Kingston,3 Bedroom +,1338,Good
+2015,Kingston,Kingston,Studio,675,Excellent
+2016,Kingston,Kingston,1 Bedroom,875,Excellent
+2016,Kingston,Kingston,2 Bedroom,1046,Excellent
+2016,Kingston,Kingston,3 Bedroom +,1600,Fair (Use with Caution)
+2016,Kingston,Kingston,Studio,715,Excellent
+2017,Kingston,Kingston,1 Bedroom,893,Excellent
+2017,Kingston,Kingston,2 Bedroom,1066,Excellent
+2017,Kingston,Kingston,3 Bedroom +,1668,Fair (Use with Caution)
+2017,Kingston,Kingston,Studio,725,Very good
+2018,Kingston,Kingston,1 Bedroom,925,Excellent
+2018,Kingston,Kingston,2 Bedroom,1095,Excellent
+2018,Kingston,Kingston,3 Bedroom +,1875,Fair (Use with Caution)
+2018,Kingston,Kingston,Studio,730,Excellent
+2019,Kingston,Kingston,1 Bedroom,1045,Excellent
+2019,Kingston,Kingston,2 Bedroom,1209,Excellent
+2019,Kingston,Kingston,3 Bedroom +,1530,Good
+2019,Kingston,Kingston,Studio,817,Excellent
+2020,Kingston,Kingston,1 Bedroom,1100,Excellent
+2020,Kingston,Kingston,2 Bedroom,1275,Excellent
+2020,Kingston,Kingston,3 Bedroom +,1521,Good
+2020,Kingston,Kingston,Studio,890,Very good
+2021,Kingston,Kingston,1 Bedroom,1150,Excellent
+2021,Kingston,Kingston,2 Bedroom,1350,Excellent
+2021,Kingston,Kingston,3 Bedroom +,NA,NA
+2021,Kingston,Kingston,Studio,850,Excellent
+2022,Kingston,Kingston,1 Bedroom,1195,Excellent
+2022,Kingston,Kingston,2 Bedroom,1420,Excellent
+2022,Kingston,Kingston,3 Bedroom +,1605,Good
+2022,Kingston,Kingston,Studio,950,Very good
+2023,Kingston,Kingston,1 Bedroom,1295,Excellent
+2023,Kingston,Kingston,2 Bedroom,1576,Excellent
+2023,Kingston,Kingston,3 Bedroom +,NA,NA
+2023,Kingston,Kingston,Studio,1000,Good
+2024,Kingston,Kingston,1 Bedroom,1400,Excellent
+2024,Kingston,Kingston,2 Bedroom,1695,Excellent
+2024,Kingston,Kingston,3 Bedroom +,2100,Fair (Use with Caution)
+2024,Kingston,Kingston,Studio,1100,Very good
+2025,Kingston,Kingston,1 Bedroom,1500,Excellent
+2025,Kingston,Kingston,2 Bedroom,1720,Excellent
+2025,Kingston,Kingston,3 Bedroom +,2495,Good
+2025,Kingston,Kingston,Studio,1250,Excellent
+2006,Kitchener-Cambridge-Waterloo,Kitchener,1 Bedroom,672,Excellent
+2006,Kitchener-Cambridge-Waterloo,Kitchener,2 Bedroom,775,Excellent
+2006,Kitchener-Cambridge-Waterloo,Kitchener,3 Bedroom +,1015,Excellent
+2006,Kitchener-Cambridge-Waterloo,Kitchener,Studio,560,Very good
+2007,Kitchener-Cambridge-Waterloo,Kitchener,1 Bedroom,675,Excellent
+2007,Kitchener-Cambridge-Waterloo,Kitchener,2 Bedroom,787,Excellent
+2007,Kitchener-Cambridge-Waterloo,Kitchener,3 Bedroom +,900,Excellent
+2007,Kitchener-Cambridge-Waterloo,Kitchener,Studio,535,Excellent
+2008,Kitchener-Cambridge-Waterloo,Kitchener,1 Bedroom,695,Excellent
+2008,Kitchener-Cambridge-Waterloo,Kitchener,2 Bedroom,800,Excellent
+2008,Kitchener-Cambridge-Waterloo,Kitchener,3 Bedroom +,950,Excellent
+2008,Kitchener-Cambridge-Waterloo,Kitchener,Studio,550,Excellent
+2009,Kitchener-Cambridge-Waterloo,Kitchener,1 Bedroom,706,Excellent
+2009,Kitchener-Cambridge-Waterloo,Kitchener,2 Bedroom,820,Excellent
+2009,Kitchener-Cambridge-Waterloo,Kitchener,3 Bedroom +,950,Excellent
+2009,Kitchener-Cambridge-Waterloo,Kitchener,Studio,585,Excellent
+2010,Kitchener-Cambridge-Waterloo,Kitchener,1 Bedroom,724,Excellent
+2010,Kitchener-Cambridge-Waterloo,Kitchener,2 Bedroom,828,Excellent
+2010,Kitchener-Cambridge-Waterloo,Kitchener,3 Bedroom +,950,Excellent
+2010,Kitchener-Cambridge-Waterloo,Kitchener,Studio,575,Excellent
+2011,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,1 Bedroom,730,Excellent
+2011,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,2 Bedroom,844,Excellent
+2011,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,3 Bedroom +,957,Excellent
+2011,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,Studio,599,Excellent
+2012,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,1 Bedroom,750,Excellent
+2012,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,2 Bedroom,863,Excellent
+2012,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,3 Bedroom +,1011,Excellent
+2012,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,Studio,635,Excellent
+2013,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,1 Bedroom,785,Excellent
+2013,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,2 Bedroom,900,Excellent
+2013,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,3 Bedroom +,1070,Excellent
+2013,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,Studio,645,Excellent
+2014,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,1 Bedroom,798,Excellent
+2014,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,2 Bedroom,925,Excellent
+2014,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,3 Bedroom +,1083,Excellent
+2014,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,Studio,650,Very good
+2015,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,1 Bedroom,815,Excellent
+2015,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,2 Bedroom,942,Excellent
+2015,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,3 Bedroom +,1110,Excellent
+2015,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,Studio,684,Very good
+2016,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,1 Bedroom,849,Excellent
+2016,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,2 Bedroom,994,Excellent
+2016,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,3 Bedroom +,1290,Very good
+2016,Kitchener-Cambridge-Waterloo,Kitchener-Cambridge-Waterloo,Studio,700,Excellent
+2017,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,1 Bedroom,886,Excellent
+2017,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,2 Bedroom,1039,Excellent
+2017,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,3 Bedroom +,1250,Excellent
+2017,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,Studio,708,Excellent
+2018,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,1 Bedroom,943,Excellent
+2018,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,2 Bedroom,1098,Excellent
+2018,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,3 Bedroom +,1200,Excellent
+2018,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,Studio,780,Excellent
+2019,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,1 Bedroom,992,Excellent
+2019,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,2 Bedroom,1159,Excellent
+2019,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,3 Bedroom +,1299,Excellent
+2019,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,Studio,800,Excellent
+2020,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,1 Bedroom,1030,Excellent
+2020,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,2 Bedroom,1216,Excellent
+2020,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,3 Bedroom +,1350,Very good
+2020,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,Studio,818,Very good
+2021,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,1 Bedroom,1100,Excellent
+2021,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,2 Bedroom,1290,Excellent
+2021,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,3 Bedroom +,1585,Very good
+2021,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,Studio,900,Very good
+2022,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,1 Bedroom,1213,Excellent
+2022,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,2 Bedroom,1411,Excellent
+2022,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,3 Bedroom +,1549,Very good
+2022,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,Studio,1062,Very good
+2023,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,1 Bedroom,1343,Excellent
+2023,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,2 Bedroom,1634,Excellent
+2023,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,3 Bedroom +,1835,Very good
+2023,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,Studio,1198,Very good
+2024,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,1 Bedroom,1467,Excellent
+2024,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,2 Bedroom,1740,Excellent
+2024,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,3 Bedroom +,1786,Very good
+2024,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,Studio,1298,Very good
+2025,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,1 Bedroom,1599,Excellent
+2025,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,2 Bedroom,1860,Excellent
+2025,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,3 Bedroom +,1900,Good
+2025,Kitchener-Cambridge-Waterloo,Kitchener - Cambridge - Waterloo,Studio,1238,Good
+2006,London,London,1 Bedroom,625,Excellent
+2006,London,London,2 Bedroom,749,Excellent
+2006,London,London,3 Bedroom +,859,Excellent
+2006,London,London,Studio,494,Excellent
+2007,London,London,1 Bedroom,649,Excellent
+2007,London,London,2 Bedroom,769,Excellent
+2007,London,London,3 Bedroom +,907,Excellent
+2007,London,London,Studio,503,Excellent
+2008,London,London,1 Bedroom,665,Excellent
+2008,London,London,2 Bedroom,794,Excellent
+2008,London,London,3 Bedroom +,900,Excellent
+2008,London,London,Studio,525,Excellent
+2009,London,London,1 Bedroom,679,Excellent
+2009,London,London,2 Bedroom,800,Excellent
+2009,London,London,3 Bedroom +,959,Excellent
+2009,London,London,Studio,544,Excellent
+2010,London,London,1 Bedroom,686,Excellent
+2010,London,London,2 Bedroom,803,Excellent
+2010,London,London,3 Bedroom +,985,Excellent
+2010,London,London,Studio,553,Excellent
+2011,London,London,1 Bedroom,689,Excellent
+2011,London,London,2 Bedroom,816,Excellent
+2011,London,London,3 Bedroom +,991,Excellent
+2011,London,London,Studio,548,Excellent
+2012,London,London,1 Bedroom,722,Excellent
+2012,London,London,2 Bedroom,842,Excellent
+2012,London,London,3 Bedroom +,996,Excellent
+2012,London,London,Studio,589,Excellent
+2013,London,London,1 Bedroom,726,Excellent
+2013,London,London,2 Bedroom,850,Excellent
+2013,London,London,3 Bedroom +,1013,Excellent
+2013,London,London,Studio,600,Excellent
+2014,London,London,1 Bedroom,739,Excellent
+2014,London,London,2 Bedroom,857,Excellent
+2014,London,London,3 Bedroom +,1033,Excellent
+2014,London,London,Studio,601,Excellent
+2015,London,London,1 Bedroom,751,Excellent
+2015,London,London,2 Bedroom,875,Excellent
+2015,London,London,3 Bedroom +,1034,Excellent
+2015,London,London,Studio,619,Excellent
+2016,London,London,1 Bedroom,769,Excellent
+2016,London,London,2 Bedroom,895,Excellent
+2016,London,London,3 Bedroom +,1040,Excellent
+2016,London,London,Studio,640,Excellent
+2017,London,London,1 Bedroom,800,Excellent
+2017,London,London,2 Bedroom,933,Excellent
+2017,London,London,3 Bedroom +,1090,Excellent
+2017,London,London,Studio,651,Excellent
+2018,London,London,1 Bedroom,833,Excellent
+2018,London,London,2 Bedroom,979,Excellent
+2018,London,London,3 Bedroom +,1150,Very good
+2018,London,London,Studio,675,Excellent
+2019,London,London,1 Bedroom,880,Excellent
+2019,London,London,2 Bedroom,1024,Excellent
+2019,London,London,3 Bedroom +,1182,Excellent
+2019,London,London,Studio,697,Excellent
+2020,London,London,1 Bedroom,942,Excellent
+2020,London,London,2 Bedroom,1120,Excellent
+2020,London,London,3 Bedroom +,1250,Very good
+2020,London,London,Studio,750,Excellent
+2021,London,London,1 Bedroom,1000,Excellent
+2021,London,London,2 Bedroom,1205,Excellent
+2021,London,London,3 Bedroom +,1380,Excellent
+2021,London,London,Studio,775,Very good
+2022,London,London,1 Bedroom,1100,Excellent
+2022,London,London,2 Bedroom,1337,Excellent
+2022,London,London,3 Bedroom +,1543,Excellent
+2022,London,London,Studio,850,Very good
+2023,London,London,1 Bedroom,1170,Excellent
+2023,London,London,2 Bedroom,1411,Excellent
+2023,London,London,3 Bedroom +,1702,Very good
+2023,London,London,Studio,972,Excellent
+2024,London,London,1 Bedroom,1302,Excellent
+2024,London,London,2 Bedroom,1530,Excellent
+2024,London,London,3 Bedroom +,1793,Very good
+2024,London,London,Studio,1015,Very good
+2025,London,London,1 Bedroom,1400,Excellent
+2025,London,London,2 Bedroom,1640,Excellent
+2025,London,London,3 Bedroom +,1928,Very good
+2025,London,London,Studio,1054,Very good
+2006,Oshawa,Oshawa,1 Bedroom,760,Excellent
+2006,Oshawa,Oshawa,2 Bedroom,850,Excellent
+2006,Oshawa,Oshawa,3 Bedroom +,977,Excellent
+2006,Oshawa,Oshawa,Studio,600,Very good
+2007,Oshawa,Oshawa,1 Bedroom,766,Excellent
+2007,Oshawa,Oshawa,2 Bedroom,865,Excellent
+2007,Oshawa,Oshawa,3 Bedroom +,995,Excellent
+2007,Oshawa,Oshawa,Studio,612,Excellent
+2008,Oshawa,Oshawa,1 Bedroom,795,Excellent
+2008,Oshawa,Oshawa,2 Bedroom,885,Excellent
+2008,Oshawa,Oshawa,3 Bedroom +,1020,Excellent
+2008,Oshawa,Oshawa,Studio,650,Excellent
+2009,Oshawa,Oshawa,1 Bedroom,785,Excellent
+2009,Oshawa,Oshawa,2 Bedroom,895,Excellent
+2009,Oshawa,Oshawa,3 Bedroom +,1025,Excellent
+2009,Oshawa,Oshawa,Studio,625,Excellent
+2010,Oshawa,Oshawa,1 Bedroom,800,Excellent
+2010,Oshawa,Oshawa,2 Bedroom,895,Excellent
+2010,Oshawa,Oshawa,3 Bedroom +,1025,Excellent
+2010,Oshawa,Oshawa,Studio,670,Excellent
+2011,Oshawa,Oshawa,1 Bedroom,825,Excellent
+2011,Oshawa,Oshawa,2 Bedroom,938,Excellent
+2011,Oshawa,Oshawa,3 Bedroom +,1050,Excellent
+2011,Oshawa,Oshawa,Studio,670,Excellent
+2012,Oshawa,Oshawa,1 Bedroom,840,Excellent
+2012,Oshawa,Oshawa,2 Bedroom,930,Excellent
+2012,Oshawa,Oshawa,3 Bedroom +,1045,Excellent
+2012,Oshawa,Oshawa,Studio,675,Excellent
+2013,Oshawa,Oshawa,1 Bedroom,880,Excellent
+2013,Oshawa,Oshawa,2 Bedroom,950,Excellent
+2013,Oshawa,Oshawa,3 Bedroom +,1050,Excellent
+2013,Oshawa,Oshawa,Studio,695,Excellent
+2014,Oshawa,Oshawa,1 Bedroom,895,Excellent
+2014,Oshawa,Oshawa,2 Bedroom,990,Excellent
+2014,Oshawa,Oshawa,3 Bedroom +,1100,Excellent
+2014,Oshawa,Oshawa,Studio,700,Excellent
+2015,Oshawa,Oshawa,1 Bedroom,900,Excellent
+2015,Oshawa,Oshawa,2 Bedroom,1000,Excellent
+2015,Oshawa,Oshawa,3 Bedroom +,1135,Excellent
+2015,Oshawa,Oshawa,Studio,850,Very good
+2016,Oshawa,Oshawa,1 Bedroom,950,Excellent
+2016,Oshawa,Oshawa,2 Bedroom,1032,Excellent
+2016,Oshawa,Oshawa,3 Bedroom +,1146,Very good
+2016,Oshawa,Oshawa,Studio,730,Very good
+2017,Oshawa,Oshawa,1 Bedroom,1000,Excellent
+2017,Oshawa,Oshawa,2 Bedroom,1128,Excellent
+2017,Oshawa,Oshawa,3 Bedroom +,1220,Excellent
+2017,Oshawa,Oshawa,Studio,795,Very good
+2018,Oshawa,Oshawa,1 Bedroom,1050,Excellent
+2018,Oshawa,Oshawa,2 Bedroom,1200,Excellent
+2018,Oshawa,Oshawa,3 Bedroom +,1285,Excellent
+2018,Oshawa,Oshawa,Studio,850,Very good
+2019,Oshawa,Oshawa,1 Bedroom,1110,Excellent
+2019,Oshawa,Oshawa,2 Bedroom,1222,Excellent
+2019,Oshawa,Oshawa,3 Bedroom +,1303,Excellent
+2019,Oshawa,Oshawa,Studio,880,Very good
+2020,Oshawa,Oshawa,1 Bedroom,1200,Excellent
+2020,Oshawa,Oshawa,2 Bedroom,1325,Excellent
+2020,Oshawa,Oshawa,3 Bedroom +,1410,Very good
+2020,Oshawa,Oshawa,Studio,950,Good
+2021,Oshawa,Oshawa,1 Bedroom,1250,Excellent
+2021,Oshawa,Oshawa,2 Bedroom,1385,Excellent
+2021,Oshawa,Oshawa,3 Bedroom +,1400,Excellent
+2021,Oshawa,Oshawa,Studio,1000,Very good
+2022,Oshawa,Oshawa,1 Bedroom,1259,Very good
+2022,Oshawa,Oshawa,2 Bedroom,1430,Excellent
+2022,Oshawa,Oshawa,3 Bedroom +,1640,Good
+2022,Oshawa,Oshawa,Studio,1017,Very good
+2023,Oshawa,Oshawa,1 Bedroom,1360,Excellent
+2023,Oshawa,Oshawa,2 Bedroom,1550,Excellent
+2023,Oshawa,Oshawa,3 Bedroom +,1835,Very good
+2023,Oshawa,Oshawa,Studio,1090,Fair (Use with Caution)
+2024,Oshawa,Oshawa,1 Bedroom,1553,Very good
+2024,Oshawa,Oshawa,2 Bedroom,1575,Very good
+2024,Oshawa,Oshawa,3 Bedroom +,1725,Very good
+2024,Oshawa,Oshawa,Studio,1400,Very good
+2025,Oshawa,Oshawa,1 Bedroom,1600,Very good
+2025,Oshawa,Oshawa,2 Bedroom,1820,Excellent
+2025,Oshawa,Oshawa,3 Bedroom +,1976,Very good
+2025,Oshawa,Oshawa,Studio,1400,Good
+2006,Ottawa,Ottawa,1 Bedroom,750,Excellent
+2006,Ottawa,Ottawa,2 Bedroom,879,Excellent
+2006,Ottawa,Ottawa,3 Bedroom +,1050,Excellent
+2006,Ottawa,Ottawa,Studio,635,Excellent
+2007,Ottawa,Ottawa,1 Bedroom,769,Excellent
+2007,Ottawa,Ottawa,2 Bedroom,900,Excellent
+2007,Ottawa,Ottawa,3 Bedroom +,1051,Excellent
+2007,Ottawa,Ottawa,Studio,647,Excellent
+2008,Ottawa,Ottawa,1 Bedroom,800,Excellent
+2008,Ottawa,Ottawa,2 Bedroom,940,Excellent
+2008,Ottawa,Ottawa,3 Bedroom +,1150,Excellent
+2008,Ottawa,Ottawa,Studio,675,Excellent
+2009,Ottawa,Ottawa,1 Bedroom,825,Excellent
+2009,Ottawa,Ottawa,2 Bedroom,965,Excellent
+2009,Ottawa,Ottawa,3 Bedroom +,1200,Excellent
+2009,Ottawa,Ottawa,Studio,695,Excellent
+2010,Ottawa,Ottawa,1 Bedroom,850,Excellent
+2010,Ottawa,Ottawa,2 Bedroom,999,Excellent
+2010,Ottawa,Ottawa,3 Bedroom +,1250,Excellent
+2010,Ottawa,Ottawa,Studio,715,Excellent
+2011,Ottawa,Ottawa,1 Bedroom,869,Excellent
+2011,Ottawa,Ottawa,2 Bedroom,1026,Excellent
+2011,Ottawa,Ottawa,3 Bedroom +,1271,Excellent
+2011,Ottawa,Ottawa,Studio,727,Excellent
+2012,Ottawa,Ottawa,1 Bedroom,895,Excellent
+2012,Ottawa,Ottawa,2 Bedroom,1061,Excellent
+2012,Ottawa,Ottawa,3 Bedroom +,1347,Excellent
+2012,Ottawa,Ottawa,Studio,750,Excellent
+2013,Ottawa,Ottawa,1 Bedroom,900,Excellent
+2013,Ottawa,Ottawa,2 Bedroom,1087,Excellent
+2013,Ottawa,Ottawa,3 Bedroom +,1340,Excellent
+2013,Ottawa,Ottawa,Studio,775,Excellent
+2014,Ottawa,Ottawa,1 Bedroom,900,Excellent
+2014,Ottawa,Ottawa,2 Bedroom,1090,Excellent
+2014,Ottawa,Ottawa,3 Bedroom +,1397,Excellent
+2014,Ottawa,Ottawa,Studio,787,Excellent
+2015,Ottawa,Ottawa,1 Bedroom,950,Excellent
+2015,Ottawa,Ottawa,2 Bedroom,1120,Excellent
+2015,Ottawa,Ottawa,3 Bedroom +,1344,Excellent
+2015,Ottawa,Ottawa,Studio,813,Excellent
+2016,Ottawa,Ottawa,1 Bedroom,959,Excellent
+2016,Ottawa,Ottawa,2 Bedroom,1160,Excellent
+2016,Ottawa,Ottawa,3 Bedroom +,1419,Very good
+2016,Ottawa,Ottawa,Studio,825,Excellent
+2017,Ottawa,Ottawa,1 Bedroom,978,Excellent
+2017,Ottawa,Ottawa,2 Bedroom,1170,Excellent
+2017,Ottawa,Ottawa,3 Bedroom +,1475,Excellent
+2017,Ottawa,Ottawa,Studio,849,Excellent
+2018,Ottawa,Ottawa,1 Bedroom,1040,Excellent
+2018,Ottawa,Ottawa,2 Bedroom,1229,Excellent
+2018,Ottawa,Ottawa,3 Bedroom +,1550,Excellent
+2018,Ottawa,Ottawa,Studio,880,Excellent
+2019,Ottawa,Ottawa,1 Bedroom,1109,Excellent
+2019,Ottawa,Ottawa,2 Bedroom,1300,Excellent
+2019,Ottawa,Ottawa,3 Bedroom +,1664,Very good
+2019,Ottawa,Ottawa,Studio,916,Excellent
+2020,Ottawa,Ottawa,1 Bedroom,1199,Excellent
+2020,Ottawa,Ottawa,2 Bedroom,1399,Excellent
+2020,Ottawa,Ottawa,3 Bedroom +,1700,Very good
+2020,Ottawa,Ottawa,Studio,1020,Excellent
+2021,Ottawa,Ottawa,1 Bedroom,1235,Excellent
+2021,Ottawa,Ottawa,2 Bedroom,1440,Excellent
+2021,Ottawa,Ottawa,3 Bedroom +,1760,Very good
+2021,Ottawa,Ottawa,Studio,1049,Excellent
+2022,Ottawa,Ottawa,1 Bedroom,1290,Excellent
+2022,Ottawa,Ottawa,2 Bedroom,1520,Excellent
+2022,Ottawa,Ottawa,3 Bedroom +,1850,Excellent
+2022,Ottawa,Ottawa,Studio,1100,Excellent
+2023,Ottawa,Ottawa,1 Bedroom,1374,Excellent
+2023,Ottawa,Ottawa,2 Bedroom,1600,Excellent
+2023,Ottawa,Ottawa,3 Bedroom +,1920,Excellent
+2023,Ottawa,Ottawa,Studio,1126,Excellent
+2024,Ottawa,Ottawa,1 Bedroom,1495,Excellent
+2024,Ottawa,Ottawa,2 Bedroom,1780,Excellent
+2024,Ottawa,Ottawa,3 Bedroom +,2045,Excellent
+2024,Ottawa,Ottawa,Studio,1244,Excellent
+2025,Ottawa,Ottawa,1 Bedroom,1580,Excellent
+2025,Ottawa,Ottawa,2 Bedroom,1840,Excellent
+2025,Ottawa,Ottawa,3 Bedroom +,2157,Excellent
+2025,Ottawa,Ottawa,Studio,1329,Excellent
+2006,Peterborough,Peterborough,1 Bedroom,720,Excellent
+2006,Peterborough,Peterborough,2 Bedroom,800,Excellent
+2006,Peterborough,Peterborough,3 Bedroom +,940,Excellent
+2006,Peterborough,Peterborough,Studio,550,Very good
+2007,Peterborough,Peterborough,1 Bedroom,722,Excellent
+2007,Peterborough,Peterborough,2 Bedroom,815,Excellent
+2007,Peterborough,Peterborough,3 Bedroom +,948,Very good
+2007,Peterborough,Peterborough,Studio,578,Excellent
+2008,Peterborough,Peterborough,1 Bedroom,718,Excellent
+2008,Peterborough,Peterborough,2 Bedroom,861,Excellent
+2008,Peterborough,Peterborough,3 Bedroom +,1025,Excellent
+2008,Peterborough,Peterborough,Studio,593,Excellent
+2009,Peterborough,Peterborough,1 Bedroom,767,Excellent
+2009,Peterborough,Peterborough,2 Bedroom,850,Excellent
+2009,Peterborough,Peterborough,3 Bedroom +,1040,Excellent
+2009,Peterborough,Peterborough,Studio,600,Excellent
+2010,Peterborough,Peterborough,1 Bedroom,766,Excellent
+2010,Peterborough,Peterborough,2 Bedroom,875,Excellent
+2010,Peterborough,Peterborough,3 Bedroom +,1072,Excellent
+2010,Peterborough,Peterborough,Studio,610,Excellent
+2011,Peterborough,Peterborough,1 Bedroom,790,Excellent
+2011,Peterborough,Peterborough,2 Bedroom,893,Excellent
+2011,Peterborough,Peterborough,3 Bedroom +,1080,Excellent
+2011,Peterborough,Peterborough,Studio,621,Excellent
+2012,Peterborough,Peterborough,1 Bedroom,775,Excellent
+2012,Peterborough,Peterborough,2 Bedroom,895,Excellent
+2012,Peterborough,Peterborough,3 Bedroom +,1085,Excellent
+2012,Peterborough,Peterborough,Studio,650,Excellent
+2013,Peterborough,Peterborough,1 Bedroom,786,Excellent
+2013,Peterborough,Peterborough,2 Bedroom,900,Excellent
+2013,Peterborough,Peterborough,3 Bedroom +,1114,Excellent
+2013,Peterborough,Peterborough,Studio,650,Excellent
+2014,Peterborough,Peterborough,1 Bedroom,825,Excellent
+2014,Peterborough,Peterborough,2 Bedroom,985,Excellent
+2014,Peterborough,Peterborough,3 Bedroom +,1150,Excellent
+2014,Peterborough,Peterborough,Studio,672,Excellent
+2015,Peterborough,Peterborough,1 Bedroom,825,Excellent
+2015,Peterborough,Peterborough,2 Bedroom,985,Excellent
+2015,Peterborough,Peterborough,3 Bedroom +,1130,Excellent
+2015,Peterborough,Peterborough,Studio,675,Excellent
+2016,Peterborough,Peterborough,1 Bedroom,850,Excellent
+2016,Peterborough,Peterborough,2 Bedroom,990,Excellent
+2016,Peterborough,Peterborough,3 Bedroom +,1195,Excellent
+2016,Peterborough,Peterborough,Studio,704,Excellent
+2017,Peterborough,Peterborough,1 Bedroom,875,Excellent
+2017,Peterborough,Peterborough,2 Bedroom,995,Excellent
+2017,Peterborough,Peterborough,3 Bedroom +,1160,Excellent
+2017,Peterborough,Peterborough,Studio,710,Excellent
+2018,Peterborough,Peterborough,1 Bedroom,910,Excellent
+2018,Peterborough,Peterborough,2 Bedroom,1094,Excellent
+2018,Peterborough,Peterborough,3 Bedroom +,1285,Excellent
+2018,Peterborough,Peterborough,Studio,750,Excellent
+2019,Peterborough,Peterborough,1 Bedroom,938,Excellent
+2019,Peterborough,Peterborough,2 Bedroom,1108,Excellent
+2019,Peterborough,Peterborough,3 Bedroom +,1312,Excellent
+2019,Peterborough,Peterborough,Studio,800,Excellent
+2020,Peterborough,Peterborough,1 Bedroom,975,Excellent
+2020,Peterborough,Peterborough,2 Bedroom,1152,Excellent
+2020,Peterborough,Peterborough,3 Bedroom +,1418,Excellent
+2020,Peterborough,Peterborough,Studio,815,Excellent
+2021,Peterborough,Peterborough,1 Bedroom,1000,Excellent
+2021,Peterborough,Peterborough,2 Bedroom,1280,Very good
+2021,Peterborough,Peterborough,3 Bedroom +,1360,Very good
+2021,Peterborough,Peterborough,Studio,800,Excellent
+2022,Peterborough,Peterborough,1 Bedroom,1000,Excellent
+2022,Peterborough,Peterborough,2 Bedroom,1248,Very good
+2022,Peterborough,Peterborough,3 Bedroom +,1357,Very good
+2022,Peterborough,Peterborough,Studio,827,Excellent
+2023,Peterborough,Peterborough,1 Bedroom,1088,Excellent
+2023,Peterborough,Peterborough,2 Bedroom,1306,Very good
+2023,Peterborough,Peterborough,3 Bedroom +,1684,Good
+2023,Peterborough,Peterborough,Studio,850,Excellent
+2024,Peterborough,Peterborough,1 Bedroom,1123,Excellent
+2024,Peterborough,Peterborough,2 Bedroom,1400,Very good
+2024,Peterborough,Peterborough,3 Bedroom +,1700,Good
+2024,Peterborough,Peterborough,Studio,900,Very good
+2025,Peterborough,Peterborough,1 Bedroom,1200,Excellent
+2025,Peterborough,Peterborough,2 Bedroom,1478,Excellent
+2025,Peterborough,Peterborough,3 Bedroom +,1700,Very good
+2025,Peterborough,Peterborough,Studio,921,Very good
+2006,St. Catharines-Niagara,St. Catharines-Niagara,1 Bedroom,650,Excellent
+2006,St. Catharines-Niagara,St. Catharines-Niagara,2 Bedroom,755,Excellent
+2006,St. Catharines-Niagara,St. Catharines-Niagara,3 Bedroom +,850,Excellent
+2006,St. Catharines-Niagara,St. Catharines-Niagara,Studio,495,Excellent
+2007,St. Catharines-Niagara,St. Catharines-Niagara,1 Bedroom,665,Excellent
+2007,St. Catharines-Niagara,St. Catharines-Niagara,2 Bedroom,771,Excellent
+2007,St. Catharines-Niagara,St. Catharines-Niagara,3 Bedroom +,869,Excellent
+2007,St. Catharines-Niagara,St. Catharines-Niagara,Studio,500,Excellent
+2008,St. Catharines-Niagara,St. Catharines-Niagara,1 Bedroom,678,Excellent
+2008,St. Catharines-Niagara,St. Catharines-Niagara,2 Bedroom,788,Excellent
+2008,St. Catharines-Niagara,St. Catharines-Niagara,3 Bedroom +,875,Excellent
+2008,St. Catharines-Niagara,St. Catharines-Niagara,Studio,525,Excellent
+2009,St. Catharines-Niagara,St. Catharines-Niagara,1 Bedroom,695,Excellent
+2009,St. Catharines-Niagara,St. Catharines-Niagara,2 Bedroom,804,Excellent
+2009,St. Catharines-Niagara,St. Catharines-Niagara,3 Bedroom +,900,Excellent
+2009,St. Catharines-Niagara,St. Catharines-Niagara,Studio,525,Excellent
+2010,St. Catharines-Niagara,St. Catharines-Niagara,1 Bedroom,698,Excellent
+2010,St. Catharines-Niagara,St. Catharines-Niagara,2 Bedroom,820,Excellent
+2010,St. Catharines-Niagara,St. Catharines-Niagara,3 Bedroom +,900,Excellent
+2010,St. Catharines-Niagara,St. Catharines-Niagara,Studio,510,Very good
+2011,St. Catharines-Niagara,St. Catharines-Niagara,1 Bedroom,714,Excellent
+2011,St. Catharines-Niagara,St. Catharines-Niagara,2 Bedroom,837,Excellent
+2011,St. Catharines-Niagara,St. Catharines-Niagara,3 Bedroom +,918,Excellent
+2011,St. Catharines-Niagara,St. Catharines-Niagara,Studio,525,Very good
+2012,St. Catharines-Niagara,St. Catharines-Niagara,1 Bedroom,740,Excellent
+2012,St. Catharines-Niagara,St. Catharines-Niagara,2 Bedroom,860,Excellent
+2012,St. Catharines-Niagara,St. Catharines-Niagara,3 Bedroom +,925,Excellent
+2012,St. Catharines-Niagara,St. Catharines-Niagara,Studio,550,Excellent
+2013,St. Catharines-Niagara,St. Catharines-Niagara,1 Bedroom,750,Excellent
+2013,St. Catharines-Niagara,St. Catharines-Niagara,2 Bedroom,875,Excellent
+2013,St. Catharines-Niagara,St. Catharines-Niagara,3 Bedroom +,975,Excellent
+2013,St. Catharines-Niagara,St. Catharines-Niagara,Studio,550,Excellent
+2014,St. Catharines-Niagara,St. Catharines-Niagara,1 Bedroom,765,Excellent
+2014,St. Catharines-Niagara,St. Catharines-Niagara,2 Bedroom,900,Excellent
+2014,St. Catharines-Niagara,St. Catharines-Niagara,3 Bedroom +,980,Excellent
+2014,St. Catharines-Niagara,St. Catharines-Niagara,Studio,587,Excellent
+2015,St. Catharines-Niagara,St. Catharines-Niagara,1 Bedroom,781,Excellent
+2015,St. Catharines-Niagara,St. Catharines-Niagara,2 Bedroom,909,Excellent
+2015,St. Catharines-Niagara,St. Catharines-Niagara,3 Bedroom +,1000,Excellent
+2015,St. Catharines-Niagara,St. Catharines-Niagara,Studio,603,Excellent
+2016,St. Catharines-Niagara,St. Catharines-Niagara,1 Bedroom,810,Excellent
+2016,St. Catharines-Niagara,St. Catharines-Niagara,2 Bedroom,951,Excellent
+2016,St. Catharines-Niagara,St. Catharines-Niagara,3 Bedroom +,1066,Very good
+2016,St. Catharines-Niagara,St. Catharines-Niagara,Studio,619,Excellent
+2017,St. Catharines-Niagara,St. Catharines - Niagara,1 Bedroom,825,Excellent
+2017,St. Catharines-Niagara,St. Catharines - Niagara,2 Bedroom,975,Excellent
+2017,St. Catharines-Niagara,St. Catharines - Niagara,3 Bedroom +,1100,Excellent
+2017,St. Catharines-Niagara,St. Catharines - Niagara,Studio,637,Very good
+2018,St. Catharines-Niagara,St. Catharines - Niagara,1 Bedroom,870,Excellent
+2018,St. Catharines-Niagara,St. Catharines - Niagara,2 Bedroom,1005,Excellent
+2018,St. Catharines-Niagara,St. Catharines - Niagara,3 Bedroom +,1110,Very good
+2018,St. Catharines-Niagara,St. Catharines - Niagara,Studio,625,Very good
+2019,St. Catharines-Niagara,St. Catharines - Niagara,1 Bedroom,910,Excellent
+2019,St. Catharines-Niagara,St. Catharines - Niagara,2 Bedroom,1053,Excellent
+2019,St. Catharines-Niagara,St. Catharines - Niagara,3 Bedroom +,1151,Very good
+2019,St. Catharines-Niagara,St. Catharines - Niagara,Studio,661,Very good
+2020,St. Catharines-Niagara,St. Catharines - Niagara,1 Bedroom,936,Excellent
+2020,St. Catharines-Niagara,St. Catharines - Niagara,2 Bedroom,1119,Excellent
+2020,St. Catharines-Niagara,St. Catharines - Niagara,3 Bedroom +,1204,Very good
+2020,St. Catharines-Niagara,St. Catharines - Niagara,Studio,750,Good
+2021,St. Catharines-Niagara,St. Catharines - Niagara,1 Bedroom,979,Excellent
+2021,St. Catharines-Niagara,St. Catharines - Niagara,2 Bedroom,1175,Excellent
+2021,St. Catharines-Niagara,St. Catharines - Niagara,3 Bedroom +,1195,Very good
+2021,St. Catharines-Niagara,St. Catharines - Niagara,Studio,754,Very good
+2022,St. Catharines-Niagara,St. Catharines - Niagara,1 Bedroom,1000,Excellent
+2022,St. Catharines-Niagara,St. Catharines - Niagara,2 Bedroom,1200,Excellent
+2022,St. Catharines-Niagara,St. Catharines - Niagara,3 Bedroom +,1310,Good
+2022,St. Catharines-Niagara,St. Catharines - Niagara,Studio,750,Very good
+2023,St. Catharines-Niagara,St. Catharines - Niagara,1 Bedroom,1200,Very good
+2023,St. Catharines-Niagara,St. Catharines - Niagara,2 Bedroom,1384,Excellent
+2023,St. Catharines-Niagara,St. Catharines - Niagara,3 Bedroom +,1432,Good
+2023,St. Catharines-Niagara,St. Catharines - Niagara,Studio,800,Fair (Use with Caution)
+2024,St. Catharines-Niagara,St. Catharines - Niagara,1 Bedroom,1190,Very good
+2024,St. Catharines-Niagara,St. Catharines - Niagara,2 Bedroom,1425,Excellent
+2024,St. Catharines-Niagara,St. Catharines - Niagara,3 Bedroom +,1424,Good
+2024,St. Catharines-Niagara,St. Catharines - Niagara,Studio,1025,Very good
+2025,St. Catharines-Niagara,St. Catharines - Niagara,1 Bedroom,1226,Excellent
+2025,St. Catharines-Niagara,St. Catharines - Niagara,2 Bedroom,1494,Excellent
+2025,St. Catharines-Niagara,St. Catharines - Niagara,3 Bedroom +,1630,Fair (Use with Caution)
+2025,St. Catharines-Niagara,St. Catharines - Niagara,Studio,1340,Fair (Use with Caution)
+2006,Thunder Bay,Thunder Bay,1 Bedroom,565,Excellent
+2006,Thunder Bay,Thunder Bay,2 Bedroom,695,Excellent
+2006,Thunder Bay,Thunder Bay,3 Bedroom +,800,Very good
+2006,Thunder Bay,Thunder Bay,Studio,425,Very good
+2007,Thunder Bay,Thunder Bay,1 Bedroom,590,Excellent
+2007,Thunder Bay,Thunder Bay,2 Bedroom,700,Excellent
+2007,Thunder Bay,Thunder Bay,3 Bedroom +,875,Excellent
+2007,Thunder Bay,Thunder Bay,Studio,450,Very good
+2008,Thunder Bay,Thunder Bay,1 Bedroom,600,Excellent
+2008,Thunder Bay,Thunder Bay,2 Bedroom,700,Excellent
+2008,Thunder Bay,Thunder Bay,3 Bedroom +,850,Excellent
+2008,Thunder Bay,Thunder Bay,Studio,460,Excellent
+2009,Thunder Bay,Thunder Bay,1 Bedroom,608,Excellent
+2009,Thunder Bay,Thunder Bay,2 Bedroom,750,Excellent
+2009,Thunder Bay,Thunder Bay,3 Bedroom +,910,Excellent
+2009,Thunder Bay,Thunder Bay,Studio,475,Excellent
+2010,Thunder Bay,Thunder Bay,1 Bedroom,627,Excellent
+2010,Thunder Bay,Thunder Bay,2 Bedroom,755,Excellent
+2010,Thunder Bay,Thunder Bay,3 Bedroom +,925,Excellent
+2010,Thunder Bay,Thunder Bay,Studio,490,Excellent
+2011,Thunder Bay,Thunder Bay,1 Bedroom,640,Excellent
+2011,Thunder Bay,Thunder Bay,2 Bedroom,765,Excellent
+2011,Thunder Bay,Thunder Bay,3 Bedroom +,950,Excellent
+2011,Thunder Bay,Thunder Bay,Studio,500,Very good
+2012,Thunder Bay,Thunder Bay,1 Bedroom,675,Excellent
+2012,Thunder Bay,Thunder Bay,2 Bedroom,800,Excellent
+2012,Thunder Bay,Thunder Bay,3 Bedroom +,985,Excellent
+2012,Thunder Bay,Thunder Bay,Studio,515,Excellent
+2013,Thunder Bay,Thunder Bay,1 Bedroom,710,Excellent
+2013,Thunder Bay,Thunder Bay,2 Bedroom,838,Excellent
+2013,Thunder Bay,Thunder Bay,3 Bedroom +,1050,Very good
+2013,Thunder Bay,Thunder Bay,Studio,550,Excellent
+2014,Thunder Bay,Thunder Bay,1 Bedroom,749,Excellent
+2014,Thunder Bay,Thunder Bay,2 Bedroom,860,Excellent
+2014,Thunder Bay,Thunder Bay,3 Bedroom +,1025,Excellent
+2014,Thunder Bay,Thunder Bay,Studio,554,Excellent
+2015,Thunder Bay,Thunder Bay,1 Bedroom,761,Excellent
+2015,Thunder Bay,Thunder Bay,2 Bedroom,895,Excellent
+2015,Thunder Bay,Thunder Bay,3 Bedroom +,1100,Excellent
+2015,Thunder Bay,Thunder Bay,Studio,600,Excellent
+2016,Thunder Bay,Thunder Bay,1 Bedroom,780,Excellent
+2016,Thunder Bay,Thunder Bay,2 Bedroom,895,Excellent
+2016,Thunder Bay,Thunder Bay,3 Bedroom +,1100,Excellent
+2016,Thunder Bay,Thunder Bay,Studio,600,Excellent
+2017,Thunder Bay,Thunder Bay,1 Bedroom,795,Excellent
+2017,Thunder Bay,Thunder Bay,2 Bedroom,935,Excellent
+2017,Thunder Bay,Thunder Bay,3 Bedroom +,1149,Very good
+2017,Thunder Bay,Thunder Bay,Studio,625,Excellent
+2018,Thunder Bay,Thunder Bay,1 Bedroom,842,Excellent
+2018,Thunder Bay,Thunder Bay,2 Bedroom,999,Excellent
+2018,Thunder Bay,Thunder Bay,3 Bedroom +,1200,Very good
+2018,Thunder Bay,Thunder Bay,Studio,660,Excellent
+2019,Thunder Bay,Thunder Bay,1 Bedroom,850,Excellent
+2019,Thunder Bay,Thunder Bay,2 Bedroom,1043,Excellent
+2019,Thunder Bay,Thunder Bay,3 Bedroom +,1200,Very good
+2019,Thunder Bay,Thunder Bay,Studio,725,Very good
+2020,Thunder Bay,Thunder Bay,1 Bedroom,884,Excellent
+2020,Thunder Bay,Thunder Bay,2 Bedroom,1050,Excellent
+2020,Thunder Bay,Thunder Bay,3 Bedroom +,1240,Excellent
+2020,Thunder Bay,Thunder Bay,Studio,700,Excellent
+2021,Thunder Bay,Thunder Bay,1 Bedroom,950,Excellent
+2021,Thunder Bay,Thunder Bay,2 Bedroom,1060,Excellent
+2021,Thunder Bay,Thunder Bay,3 Bedroom +,1250,Very good
+2021,Thunder Bay,Thunder Bay,Studio,750,Excellent
+2022,Thunder Bay,Thunder Bay,1 Bedroom,950,Excellent
+2022,Thunder Bay,Thunder Bay,2 Bedroom,1187,Excellent
+2022,Thunder Bay,Thunder Bay,3 Bedroom +,1425,Very good
+2022,Thunder Bay,Thunder Bay,Studio,715,Excellent
+2023,Thunder Bay,Thunder Bay,1 Bedroom,1050,Excellent
+2023,Thunder Bay,Thunder Bay,2 Bedroom,1325,Excellent
+2023,Thunder Bay,Thunder Bay,3 Bedroom +,1600,Very good
+2023,Thunder Bay,Thunder Bay,Studio,837,Very good
+2024,Thunder Bay,Thunder Bay,1 Bedroom,1200,Excellent
+2024,Thunder Bay,Thunder Bay,2 Bedroom,1495,Excellent
+2024,Thunder Bay,Thunder Bay,3 Bedroom +,1800,Good
+2024,Thunder Bay,Thunder Bay,Studio,900,Very good
+2025,Thunder Bay,Thunder Bay,1 Bedroom,1158,Very good
+2025,Thunder Bay,Thunder Bay,2 Bedroom,1451,Excellent
+2025,Thunder Bay,Thunder Bay,3 Bedroom +,1950,Very good
+2025,Thunder Bay,Thunder Bay,Studio,1050,Good
+2006,Toronto,Toronto,1 Bedroom,860,Excellent
+2006,Toronto,Toronto,2 Bedroom,995,Excellent
+2006,Toronto,Toronto,3 Bedroom +,1150,Excellent
+2006,Toronto,Toronto,Studio,725,Excellent
+2007,Toronto,Toronto,1 Bedroom,870,Excellent
+2007,Toronto,Toronto,2 Bedroom,999,Excellent
+2007,Toronto,Toronto,3 Bedroom +,1168,Excellent
+2007,Toronto,Toronto,Studio,745,Excellent
+2008,Toronto,Toronto,1 Bedroom,882,Excellent
+2008,Toronto,Toronto,2 Bedroom,1025,Excellent
+2008,Toronto,Toronto,3 Bedroom +,1199,Excellent
+2008,Toronto,Toronto,Studio,750,Excellent
+2009,Toronto,Toronto,1 Bedroom,887,Excellent
+2009,Toronto,Toronto,2 Bedroom,1034,Excellent
+2009,Toronto,Toronto,3 Bedroom +,1200,Excellent
+2009,Toronto,Toronto,Studio,748,Excellent
+2010,Toronto,Toronto,1 Bedroom,900,Excellent
+2010,Toronto,Toronto,2 Bedroom,1050,Excellent
+2010,Toronto,Toronto,3 Bedroom +,1213,Excellent
+2010,Toronto,Toronto,Studio,750,Excellent
+2011,Toronto,Toronto,1 Bedroom,925,Excellent
+2011,Toronto,Toronto,2 Bedroom,1080,Excellent
+2011,Toronto,Toronto,3 Bedroom +,1259,Excellent
+2011,Toronto,Toronto,Studio,799,Excellent
+2012,Toronto,Toronto,1 Bedroom,950,Excellent
+2012,Toronto,Toronto,2 Bedroom,1110,Excellent
+2012,Toronto,Toronto,3 Bedroom +,1300,Excellent
+2012,Toronto,Toronto,Studio,815,Excellent
+2013,Toronto,Toronto,1 Bedroom,980,Excellent
+2013,Toronto,Toronto,2 Bedroom,1150,Excellent
+2013,Toronto,Toronto,3 Bedroom +,1322,Excellent
+2013,Toronto,Toronto,Studio,850,Excellent
+2014,Toronto,Toronto,1 Bedroom,1010,Excellent
+2014,Toronto,Toronto,2 Bedroom,1185,Excellent
+2014,Toronto,Toronto,3 Bedroom +,1350,Excellent
+2014,Toronto,Toronto,Studio,889,Excellent
+2015,Toronto,Toronto,1 Bedroom,1050,Excellent
+2015,Toronto,Toronto,2 Bedroom,1221,Excellent
+2015,Toronto,Toronto,3 Bedroom +,1395,Excellent
+2015,Toronto,Toronto,Studio,925,Excellent
+2016,Toronto,Toronto,1 Bedroom,1094,Excellent
+2016,Toronto,Toronto,2 Bedroom,1250,Excellent
+2016,Toronto,Toronto,3 Bedroom +,1409,Excellent
+2016,Toronto,Toronto,Studio,938,Excellent
+2017,Toronto,Toronto,1 Bedroom,1150,Excellent
+2017,Toronto,Toronto,2 Bedroom,1322,Excellent
+2017,Toronto,Toronto,3 Bedroom +,1460,Excellent
+2017,Toronto,Toronto,Studio,994,Excellent
+2018,Toronto,Toronto,1 Bedroom,1200,Excellent
+2018,Toronto,Toronto,2 Bedroom,1373,Excellent
+2018,Toronto,Toronto,3 Bedroom +,1549,Excellent
+2018,Toronto,Toronto,Studio,1039,Excellent
+2019,Toronto,Toronto,1 Bedroom,1300,Excellent
+2019,Toronto,Toronto,2 Bedroom,1450,Excellent
+2019,Toronto,Toronto,3 Bedroom +,1606,Excellent
+2019,Toronto,Toronto,Studio,1089,Excellent
+2020,Toronto,Toronto,1 Bedroom,1400,Excellent
+2020,Toronto,Toronto,2 Bedroom,1550,Excellent
+2020,Toronto,Toronto,3 Bedroom +,1717,Excellent
+2020,Toronto,Toronto,Studio,1200,Excellent
+2021,Toronto,Toronto,1 Bedroom,1445,Excellent
+2021,Toronto,Toronto,2 Bedroom,1620,Excellent
+2021,Toronto,Toronto,3 Bedroom +,1779,Excellent
+2021,Toronto,Toronto,Studio,1220,Excellent
+2022,Toronto,Toronto,1 Bedroom,1540,Excellent
+2022,Toronto,Toronto,2 Bedroom,1750,Excellent
+2022,Toronto,Toronto,3 Bedroom +,1913,Excellent
+2022,Toronto,Toronto,Studio,1310,Excellent
+2023,Toronto,Toronto,1 Bedroom,1650,Excellent
+2023,Toronto,Toronto,2 Bedroom,1894,Excellent
+2023,Toronto,Toronto,3 Bedroom +,2000,Excellent
+2023,Toronto,Toronto,Studio,1383,Excellent
+2024,Toronto,Toronto,1 Bedroom,1695,Excellent
+2024,Toronto,Toronto,2 Bedroom,1900,Excellent
+2024,Toronto,Toronto,3 Bedroom +,2000,Excellent
+2024,Toronto,Toronto,Studio,1448,Excellent
+2025,Toronto,Toronto,1 Bedroom,1780,Excellent
+2025,Toronto,Toronto,2 Bedroom,2000,Excellent
+2025,Toronto,Toronto,3 Bedroom +,2177,Excellent
+2025,Toronto,Toronto,Studio,1550,Excellent
+2006,Windsor,Windsor,1 Bedroom,650,Excellent
+2006,Windsor,Windsor,2 Bedroom,799,Excellent
+2006,Windsor,Windsor,3 Bedroom +,825,Very good
+2006,Windsor,Windsor,Studio,500,Excellent
+2007,Windsor,Windsor,1 Bedroom,650,Excellent
+2007,Windsor,Windsor,2 Bedroom,775,Excellent
+2007,Windsor,Windsor,3 Bedroom +,875,Excellent
+2007,Windsor,Windsor,Studio,500,Excellent
+2008,Windsor,Windsor,1 Bedroom,650,Excellent
+2008,Windsor,Windsor,2 Bedroom,775,Excellent
+2008,Windsor,Windsor,3 Bedroom +,850,Excellent
+2008,Windsor,Windsor,Studio,500,Excellent
+2009,Windsor,Windsor,1 Bedroom,625,Excellent
+2009,Windsor,Windsor,2 Bedroom,750,Excellent
+2009,Windsor,Windsor,3 Bedroom +,775,Excellent
+2009,Windsor,Windsor,Studio,450,Excellent
+2010,Windsor,Windsor,1 Bedroom,640,Excellent
+2010,Windsor,Windsor,2 Bedroom,750,Excellent
+2010,Windsor,Windsor,3 Bedroom +,825,Very good
+2010,Windsor,Windsor,Studio,495,Excellent
+2011,Windsor,Windsor,1 Bedroom,625,Excellent
+2011,Windsor,Windsor,2 Bedroom,750,Excellent
+2011,Windsor,Windsor,3 Bedroom +,820,Very good
+2011,Windsor,Windsor,Studio,488,Excellent
+2012,Windsor,Windsor,1 Bedroom,650,Excellent
+2012,Windsor,Windsor,2 Bedroom,769,Excellent
+2012,Windsor,Windsor,3 Bedroom +,840,Excellent
+2012,Windsor,Windsor,Studio,500,Excellent
+2013,Windsor,Windsor,1 Bedroom,650,Excellent
+2013,Windsor,Windsor,2 Bedroom,775,Excellent
+2013,Windsor,Windsor,3 Bedroom +,840,Very good
+2013,Windsor,Windsor,Studio,500,Excellent
+2014,Windsor,Windsor,1 Bedroom,650,Excellent
+2014,Windsor,Windsor,2 Bedroom,792,Excellent
+2014,Windsor,Windsor,3 Bedroom +,850,Excellent
+2014,Windsor,Windsor,Studio,520,Excellent
+2015,Windsor,Windsor,1 Bedroom,685,Excellent
+2015,Windsor,Windsor,2 Bedroom,805,Excellent
+2015,Windsor,Windsor,3 Bedroom +,850,Excellent
+2015,Windsor,Windsor,Studio,530,Excellent
+2016,Windsor,Windsor,1 Bedroom,700,Excellent
+2016,Windsor,Windsor,2 Bedroom,830,Excellent
+2016,Windsor,Windsor,3 Bedroom +,1000,Fair (Use with Caution)
+2016,Windsor,Windsor,Studio,550,Excellent
+2017,Windsor,Windsor,1 Bedroom,715,Excellent
+2017,Windsor,Windsor,2 Bedroom,850,Excellent
+2017,Windsor,Windsor,3 Bedroom +,950,Good
+2017,Windsor,Windsor,Studio,550,Very good
+2018,Windsor,Windsor,1 Bedroom,750,Excellent
+2018,Windsor,Windsor,2 Bedroom,895,Excellent
+2018,Windsor,Windsor,3 Bedroom +,1125,Good
+2018,Windsor,Windsor,Studio,600,Very good
+2019,Windsor,Windsor,1 Bedroom,825,Excellent
+2019,Windsor,Windsor,2 Bedroom,930,Excellent
+2019,Windsor,Windsor,3 Bedroom +,NA,NA
+2019,Windsor,Windsor,Studio,669,Excellent
+2020,Windsor,Windsor,1 Bedroom,884,Excellent
+2020,Windsor,Windsor,2 Bedroom,1019,Excellent
+2020,Windsor,Windsor,3 Bedroom +,1100,Fair (Use with Caution)
+2020,Windsor,Windsor,Studio,680,Very good
+2021,Windsor,Windsor,1 Bedroom,950,Excellent
+2021,Windsor,Windsor,2 Bedroom,1117,Excellent
+2021,Windsor,Windsor,3 Bedroom +,1445,Very good
+2021,Windsor,Windsor,Studio,750,Very good
+2022,Windsor,Windsor,1 Bedroom,1007,Excellent
+2022,Windsor,Windsor,2 Bedroom,1150,Excellent
+2022,Windsor,Windsor,3 Bedroom +,1400,Very good
+2022,Windsor,Windsor,Studio,748,Very good
+2023,Windsor,Windsor,1 Bedroom,1000,Excellent
+2023,Windsor,Windsor,2 Bedroom,1223,Excellent
+2023,Windsor,Windsor,3 Bedroom +,1302,Fair (Use with Caution)
+2023,Windsor,Windsor,Studio,800,Very good
+2024,Windsor,Windsor,1 Bedroom,1087,Excellent
+2024,Windsor,Windsor,2 Bedroom,1310,Very good
+2024,Windsor,Windsor,3 Bedroom +,1148,Very good
+2024,Windsor,Windsor,Studio,840,Excellent
+2025,Windsor,Windsor,1 Bedroom,1177,Excellent
+2025,Windsor,Windsor,2 Bedroom,1400,Excellent
+2025,Windsor,Windsor,3 Bedroom +,NA,NA
+2025,Windsor,Windsor,Studio,934,Very good

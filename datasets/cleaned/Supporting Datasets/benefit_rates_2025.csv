@@ -1,0 +1,13 @@
+year,effective_date,program,household_type,basic_needs,max_shelter,max_ocb,monthly_benefit,total_with_ocb
+2025,2025-07-01,OW,Single,343,390,0,733,733
+2025,2025-07-01,OW,Single parent - 1 child,360,642,143.91,1002,1145.91
+2025,2025-07-01,OW,Single parent - 2 children,360,697,287.82,1057,1344.82
+2025,2025-07-01,OW,Couple,494,642,0,1136,1136
+2025,2025-07-01,OW,Couple - 1 child,494,697,143.91,1191,1334.91
+2025,2025-07-01,OW,Couple - 2 children,494,756,287.82,1250,1537.82
+2025,2025-07-01,ODSP,Single,809,599,0,1408,1408
+2025,2025-07-01,ODSP,Single parent - 1 child,952,941,143.91,1893,2036.91
+2025,2025-07-01,ODSP,Single parent - 2 children,952,1018,287.82,1970,2257.82
+2025,2025-07-01,ODSP,Couple,1166,941,0,2107,2107
+2025,2025-07-01,ODSP,Couple - 1 child,1166,1018,143.91,2184,2327.91
+2025,2025-07-01,ODSP,Couple - 2 children,1166,1105,287.82,2271,2558.82

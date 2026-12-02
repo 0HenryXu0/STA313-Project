@@ -1,0 +1,50 @@
+
+```{r setup, include=FALSE}
+library(tidyverse)
+
+housing_map <- tribble(
+  ~household_type, ~bedroom_type,
+  "Single", "1 Bedroom",
+  "Single parent - 1 child", "2 Bedroom",
+  "Couple - 2 children", "3 Bedroom +"
+)
+
+benefit_selected <- benefit_2025 |>
+  inner_join(housing_map, by = "household_type")
+
+rent_2025 <- rent_cma |>
+  filter(year == 2025)
+
+benefit_by_cma <- tidyr::expand_grid(
+  benefit_selected,
+  cma = sort(unique(rent_2025$cma))
+)
+
+rent_benefit_2025 <- benefit_by_cma |>
+  left_join(
+    rent_2025 |>
+      select(year, cma, bedroom_type,
+             median_rent, reliability),
+    by = c("year", "cma", "bedroom_type")
+  ) |>
+  mutate(
+    rent_burden_pct = 100 * median_rent / monthly_benefit,
+    monthly_rent_gap = median_rent - monthly_benefit
+  ) |>
+  arrange(cma, program, household_type)
+
+rent_benefit_2025 |>
+  filter(cma == "Toronto", household_type == "Single") |>
+  select(
+    cma, program, household_type,
+    median_rent, monthly_benefit,
+    rent_burden_pct, monthly_rent_gap
+  )
+
+dir.create("cleaned_data", showWarnings = FALSE)
+
+write_csv(
+  rent_benefit_2025,
+  "cleaned_data/rent_benefit_2025.csv"
+)
+```

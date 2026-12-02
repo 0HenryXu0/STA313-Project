@@ -1,0 +1,40 @@
+
+```{r}
+benefit_2025 <- tribble(
+  ~program, ~household_type, ~basic_needs, ~max_shelter, ~max_ocb,
+
+  "OW", "Single", 343, 390, 0,
+  "OW", "Single parent - 1 child", 360, 642, 143.91,
+  "OW", "Single parent - 2 children", 360, 697, 287.82,
+  "OW", "Couple", 494, 642, 0,
+  "OW", "Couple - 1 child", 494, 697, 143.91,
+  "OW", "Couple - 2 children", 494, 756, 287.82,
+
+  "ODSP", "Single", 809, 599, 0,
+  "ODSP", "Single parent - 1 child", 952, 941, 143.91,
+  "ODSP", "Single parent - 2 children", 952, 1018, 287.82,
+  "ODSP", "Couple", 1166, 941, 0,
+  "ODSP", "Couple - 1 child", 1166, 1018, 143.91,
+  "ODSP", "Couple - 2 children", 1166, 1105, 287.82
+) |>
+  mutate(
+    year = 2025,
+    effective_date = as.Date("2025-07-01"),
+    monthly_benefit = basic_needs + max_shelter,
+    total_with_ocb = monthly_benefit + max_ocb
+  ) |>
+  relocate(year, effective_date)
+
+stopifnot(
+  nrow(benefit_2025) == 12,
+  benefit_2025$monthly_benefit[
+    benefit_2025$program == "OW" &
+    benefit_2025$household_type == "Single"
+  ] == 733
+)
+
+write_csv(
+  benefit_2025,
+  "cleaned_data/benefit_rates_2025.csv"
+)
+```
