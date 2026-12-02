@@ -11,11 +11,11 @@ First open a terminal, if you are on VS Code you can do it by pressing ``Ctrl + 
 - If you have Python, run `python3 -m http.server` in terminal
 - If you have Mac or Linux, run `nc -l -p 8080` in termincal
 
+**Note**: Keep terminal open when working, the server needs to be alive to serve assets. You can close it by pressing `Ctrl + C` in terminal when you are done working.
+
 ### 2. See the visualization on the web
 
-Visit https://localhost:8000 in browser. 
-
-**Note**: Keep terminal open when working, the server needs to be alive to serve assets. You can close it by pressing `Ctrl + C` in terminal when you are done working.
+Visit this website in your browser: https://localhost:8000 
 
 ### 3. Refresh page after making a change
 
