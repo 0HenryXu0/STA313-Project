@@ -23,8 +23,8 @@ If you made any changes on any JS, HTML or CSS files, you may need to refresh th
 
 ## Project structure
 
-- Project entry point is index.html.
-- Source codes are in `web/`, and each question has its own JavaScript file.
-- We are not using anything R related for the final product.
-- Styles are currently written in a single file in `styles.css`
-
+- `index.html` is the entry point for all four chapters.
+- `web/scroll-story.js` draws the charts and moves the shared city marks as you scroll.
+- `styles.css` defines the layout and chart styles.
+- `datasets/cleaned/` contains the CSV inputs used by the story.
+- `charts.html` opens the original individual charts, rendered by `web/charts/q1.js` through `web/charts/q4.js`.

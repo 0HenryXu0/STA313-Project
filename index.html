@@ -3,104 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Social assistance and housing costs in Ontario</title>
+  <meta name="description" content="Follow Ontario social assistance across four linked views, from caseloads to the monthly cost of living.">
+  <title>Can You Live On It? | STA313</title>
   <link rel="stylesheet" href="./styles.css">
   <script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-  <script type="module" src="./web/main.js"></script>
+  <script type="module" src="./web/scroll-story.js"></script>
 </head>
 <body>
-  <main class="project">
-    <h1>Social assistance and housing costs in Ontario</h1>
-    <section class="visualization q1" id="q1" aria-labelledby="q1-title">
-      <h2 id="q1-title">Single adults make up a growing share of assistance cases</h2>
-      <p>Share of cases by family type, quarterly, 2003–2026. Labels show percentage-point
-        and relative changes from September 2003 to September 2025.</p>
-      <div class="chart-grid">
-        <div>
-          <h3>Ontario Works</h3>
-          <div class="chart-scroll"><svg id="q1-ow" role="img" aria-label="Ontario Works cases by family type" viewBox="0 0 560 288"></svg></div>
-        </div>
-        <div>
-          <h3>ODSP</h3>
-          <div class="chart-scroll"><svg id="q1-odsp" role="img" aria-label="ODSP cases by family type" viewBox="0 0 560 288"></svg></div>
-        </div>
-      </div>
-      <small>Source: Ontario Data Catalogue, Social Assistance case characteristics.</small>
-      <p class="chart-error" role="status" hidden>This visualization could not load.</p>
-    </section>
-    <section class="visualization q2" id="q2" aria-labelledby="q2-title">
-      <h2 id="q2-title">How has rent changed compared with what a single person receives?</h2>
-      <p>October median one-bedroom rent as a percentage of the maximum monthly core benefit.</p>
-      <label>City <select id="q2-city"></select></label>
-      <div class="chart-scroll"><svg id="q2-trends" role="img" aria-label="Historical rent as a percentage of Ontario Works and ODSP benefits" viewBox="0 0 900 525"></svg></div>
-      <p>The thicker line shows the selected city alongside other Ontario metro areas.
-        At 100%, rent equals the full benefit. The 30% line is a reference benchmark.</p>
-      <small>Sources: CMHC rental data, ISAC rate sheets and City of Toronto historical OW rates.</small>
-      <p class="chart-error" role="status" hidden>This visualization could not load.</p>
-    </section>
-    <section class="visualization q3" id="q3" aria-labelledby="q3-title">
-      <div class="app">
-        <header class="topbar">
-          <div class="title-wrap">
-            <h2 id="q3-title">Where is the rent burden worst?</h2>
-          </div>
-          <div class="controls">
-            <div class="view-buttons" role="group" aria-label="Choose visualization">
-              <button class="view-btn" id="dotViewButton" type="button" aria-pressed="true">Dot plot</button>
-              <button class="view-btn" id="mapViewButton" type="button" aria-pressed="false">Map</button>
-            </div>
-            <select id="householdSelect" aria-label="Household type">
-              <option value="Single">Single · 1 bedroom</option>
-              <option value="Single parent - 1 child">Single parent + 1 child · 2 bedroom</option>
-              <option value="Couple - 2 children">Couple + 2 children · 3+ bedroom</option>
-            </select>
-          </div>
-        </header>
+  <header class="site-head">
+    <span>STA313 · Teamwork 101</span>
+    <a href="./charts.html">Individual Q1–Q4 charts</a>
+    <a href="#sources">About the data</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>Can you live on it?</h1>
+      <p>Follow a metro area to see how Ontario’s social assistance measures up against rent and the cost of getting through a month.</p>
+    </div>
+    <p id="load-status" role="status">Loading the project data…</p>
+    <noscript><p>Enable JavaScript to explore the charts.</p></noscript>
 
-        <div class="legend" id="dotLegend">
-          <span class="legend-item"><i class="swatch ow"></i> OW</span>
-          <span class="legend-item"><i class="swatch odsp"></i> ODSP</span>
-          <span class="legend-item"><i class="threshold-key"></i> 100% of monthly benefit</span>
+    <div class="story" id="story" hidden>
+      <div class="stage" id="stage">
+        <div class="stage-controls">
+          <label class="city-control">Metro area <select id="city"></select></label>
+          <fieldset>
+            <legend>Benefit program</legend>
+            <button type="button" data-program="OW" aria-pressed="true">Ontario Works</button>
+            <button type="button" data-program="ODSP" aria-pressed="false">ODSP</button>
+          </fieldset>
         </div>
-
-        <div class="stage">
-          <section class="view-panel chart-scroll" id="dotPanel">
-            <svg id="dotPlot" role="img" aria-label="Rent burden by Ontario city and benefit program"></svg>
-          </section>
-          <section class="view-panel" id="mapPanel" hidden>
-            <svg id="map" viewBox="0 0 1000 650" role="img"
-              aria-label="Ontario city locations with OW and ODSP rent burden markers"></svg>
-            <p id="mapError" class="error-state" role="status" hidden>The map boundary could not load.</p>
-          </section>
+        <div class="stage-caption" aria-hidden="true">
+          <span id="plot-unit"></span>
+          <span id="plot-date"></span>
         </div>
+        <svg id="chart" role="img" aria-labelledby="chart-title chart-description">
+          <title id="chart-title">Social assistance and housing costs across 15 Ontario metro areas</title>
+          <desc id="chart-description"></desc>
+        </svg>
+        <nav class="chapter-nav" aria-label="Story chapters">
+          <a href="#caseloads" aria-current="step">Caseloads</a>
+          <a href="#history">History</a>
+          <a href="#cities">Cities</a>
+          <a href="#budget">Budget</a>
+        </nav>
       </div>
-
-      <div class="tooltip" id="tooltip"></div>
-      <p class="chart-error" role="status" hidden>This visualization could not load.</p>
-    </section>
-    <section class="visualization q4" id="q4" aria-labelledby="q4-title">
-      <h2 id="q4-title">How much more do families need to cover basic living costs?</h2>
-      <p>Estimated monthly budgets in 2025 for a couple with two children receiving Ontario Works.</p>
-      <div class="chart-grid">
-        <div>
-          <h3>Toronto monthly budget</h3>
-          <div class="chart-scroll"><svg id="q4-budget" role="img" aria-label="Toronto monthly budget waterfall" viewBox="0 0 510 405"></svg></div>
-        </div>
-        <div>
-          <h3>Shortfall by city</h3>
-          <button type="button" aria-pressed="false" aria-controls="q4-map">Map view</button>
-          <div class="chart-scroll" id="q4-ranking"><svg role="img" aria-label="Estimated monthly shortfall by city, ranked highest first" viewBox="0 0 570 450"></svg></div>
-          <div class="chart-scroll" id="q4-map" hidden>
-            <svg role="img" aria-label="Ontario shortfall map, including a Thunder Bay inset" viewBox="-5 -693 689 705"></svg>
-            <p class="q4-map-error" role="status" hidden>The shortfall map could not load.</p>
+      <div class="steps">
+        <section id="caseloads" aria-labelledby="caseloads-title">
+          <div class="chapter">
+            <p class="eyebrow">Who relies on it?</p>
+            <h2 id="caseloads-title">Single adults make up a larger share</h2>
+            <p>Each row is a metro area. The hollow dot is September 2003. The filled dot is September 2025. Follow the highlighted metro area through the story.</p>
+            <p class="finding" id="finding-caseloads"></p>
+            <p class="forward">Scroll to follow one single adult <span aria-hidden="true">↓</span></p>
           </div>
-          <p><small>† Use this rent estimate with caution (CMHC). Windsor’s rent estimate is unavailable.</small></p>
-        </div>
+        </section>
+        <section id="history" aria-labelledby="history-title">
+          <div class="chapter">
+            <p class="eyebrow">Has the benefit kept pace?</p>
+            <h2 id="history-title">When rent takes the whole benefit</h2>
+            <p>Each city’s dot moves to the end of its rent history. Above the dashed line, a one-bedroom apartment costs more than the maximum core benefit.</p>
+            <p class="finding" id="finding-history"></p>
+          </div>
+        </section>
+        <section id="cities" aria-labelledby="cities-title">
+          <div class="chapter">
+            <p class="eyebrow">Where is the pressure greatest?</p>
+            <h2 id="cities-title">The same rent takes a different share</h2>
+            <p>The 2025 endpoints line up by city. Each pair compares Ontario Works and ODSP for the same apartment rent.</p>
+            <p class="finding" id="finding-cities"></p>
+          </div>
+        </section>
+        <section id="budget" aria-labelledby="budget-title">
+          <div class="chapter">
+            <p class="eyebrow">What would it take?</p>
+            <h2 id="budget-title">The cost of getting through a month</h2>
+            <p>Now the dots measure dollars. Each shows the gap after paying rent and other essentials. The striped portion of the budget shows what the benefit leaves uncovered.</p>
+            <p class="finding" id="finding-budget"></p>
+          </div>
+        </section>
       </div>
-      <small>Sources: October 2025 CMHC median rents, July 2025 core benefit rates, and Statistics Canada’s
-        Market Basket Measure and 2021 Census Boundary Files.</small>
-      <p class="chart-error" role="status" hidden>This visualization could not load.</p>
-    </section>
+    </div>
+    <footer class="sources" id="sources">
+      <h2>About the data</h2>
+      <p>Caseloads are September snapshots from Ontario’s social assistance case characteristics data. The metro area called Ottawa in the rent data is Ottawa–Gatineau in the caseload data.</p>
+      <p>Rent is the October median for a one-bedroom purpose-built unit, from CMHC. It includes existing tenancies. Benefits are maximum monthly core rates from ISAC and Toronto’s historical tables. The ODSP history begins in 2015, when verified rates are available in the project data.</p>
+      <p>Other essentials use the non-shelter portion of Statistics Canada’s Market Basket Measure. The estimates describe a single adult and cover 15 metro areas.</p>
+    </footer>
   </main>
 </body>
 </html>
