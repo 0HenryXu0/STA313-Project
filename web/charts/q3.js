@@ -17,7 +17,7 @@ export async function renderQ3(root, d3) {
   const mapButton = root.querySelector("#mapViewButton");
   const dotPanel = root.querySelector("#dotPanel");
   const mapPanel = root.querySelector("#mapPanel");
-  const legend = root.querySelector("#dotLegend");
+  const thresholdLegend = root.querySelector("#thresholdLegend");
   const mapError = root.querySelector("#mapError");
   const dotSvg = d3.select(dotPanel.querySelector("svg"));
   const mapSvg = d3.select(mapPanel.querySelector("svg"));
@@ -63,7 +63,7 @@ export async function renderQ3(root, d3) {
   function showView(view) {
     showingMap = view === "map";
     dotPanel.hidden = showingMap;
-    legend.hidden = showingMap;
+    thresholdLegend.hidden = showingMap;
     mapPanel.hidden = !showingMap;
     dotButton.setAttribute("aria-pressed", String(!showingMap));
     mapButton.setAttribute("aria-pressed", String(showingMap));
@@ -193,18 +193,10 @@ function drawDotPlot(svg, d3, cities, { showTooltip, hideTooltip }) {
     )
     .call(g => g.select(".domain").remove())
     .call(g => g.selectAll("text")
-      .attr("font-size", 10)
-      .attr("fill", "var(--muted)")
+      .attr("font-size", 14)
+      .attr("fill", value => value === 100 ? "var(--threshold)" : "var(--muted)")
       .attr("dy", -3)
     );
-
-  svg.append("text")
-    .attr("x", x(100) + 5)
-    .attr("y", top - 15)
-    .attr("fill", "var(--threshold)")
-    .attr("font-size", 8)
-    .attr("font-weight", 800)
-    .text("100%");
 
   const rows = svg.selectAll("g.city-row")
     .data(cities, d => d.key)
@@ -230,7 +222,7 @@ function drawDotPlot(svg, d3, cities, { showTooltip, hideTooltip }) {
     .attr("x", 9)
     .attr("y", 21)
     .attr("fill", "var(--ink)")
-    .attr("font-size", 11)
+    .attr("font-size", 14)
     .attr("font-weight", 700)
     .style("cursor", "default")
     .text(d => d.label)

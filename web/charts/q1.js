@@ -54,7 +54,7 @@ export async function renderQ1(root, d3) {
       const end = points.find(row => row.dateKey === "2025-09-01").share;
       const change = end - start;
       const latest = points.at(-1).share;
-      const labelShare = program === "ODSP" ? ({ Couple: 18, "Single parent": 8 })[family] ?? latest : latest;
+      const labelShare = program === "ODSP" ? ({ Couple: 20, "Single parent": 7 })[family] ?? latest : latest;
 
       svg.append("path").datum(points).attr("d", line).attr("fill", "none")
         .attr("stroke", color).attr("stroke-width", family === "Single" ? 3 : 2);
