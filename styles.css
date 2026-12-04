@@ -89,9 +89,30 @@ a:hover {
   color: var(--accent-hover);
 }
 
-:focus-visible {
-  outline: 3px solid var(--focus);
-  outline-offset: 3px;
+:focus {
+  outline: none;
+}
+
+:is(button, select):focus-visible {
+  box-shadow: inset 0 -3px var(--focus);
+}
+
+a:focus-visible {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+}
+
+svg .interactive-mark:focus-visible {
+  filter: brightness(.8);
+}
+
+svg rect.interactive-mark[fill="transparent"]:focus-visible {
+  fill: rgb(0 154 219 / .12);
+}
+
+svg .interactive-mark:focus-visible text,
+svg text.interactive-mark:focus-visible {
+  text-decoration: underline;
 }
 
 .skip-link {
