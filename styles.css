@@ -14,14 +14,15 @@
   --ow: #284162;
   --odsp: #17675e;
   --threshold: #87473d;
-  --single-adults: #284162;
+  --single-adults: #a14600;
   --single-parents: #17675e;
   --couples: #70518c;
   --recession: #f2f2f2;
   --pandemic: #e2f0f4;
   --shortfall: #a62a37;
-  --rent: #70518c;
-  --essentials: #86743d;
+  --benefit: #17675e;
+  --rent: #546b84;
+  --essentials: #79899d;
   --map-water: #e2f0f4;
   --map-land: #f2f2f2;
   --map-border: #999;
@@ -246,10 +247,6 @@ a:hover {
   gap: .5rem;
 }
 
-.q4 button {
-  margin-bottom: .75rem;
-}
-
 .visualization svg {
   display: block;
   width: 100%;
@@ -272,6 +269,72 @@ a:hover {
 .q2 .chart-scroll > svg {
   min-width: 44rem;
   max-width: 62rem;
+}
+
+.year-guide {
+  stroke: var(--ink);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+  opacity: .55;
+}
+
+.interactive-mark[role="button"], .city-trace {
+  cursor: pointer;
+}
+
+.q2 .city-line:has(+ .city-trace:hover) {
+  stroke: var(--comparison);
+  stroke-width: 2.5;
+}
+
+.q2 .city-line-selected:has(+ .city-trace:hover) {
+  stroke: var(--accent-hover);
+  stroke-width: 3.5;
+}
+
+.interactive-mark[role="img"] {
+  cursor: help;
+}
+
+.budget-summary {
+  margin: 0 0 .5rem;
+  font-size: 1rem;
+}
+
+.rank-target, .map-hit-area {
+  fill: transparent;
+}
+
+.city-choice:is([aria-pressed="true"], :hover, :focus-visible) .rank-target {
+  fill: #eaf2fa;
+}
+
+.shortfall-bar {
+  fill: var(--comparison);
+}
+
+.missing-rent {
+  fill: var(--background);
+  stroke: var(--comparison);
+}
+
+.city-choice[aria-pressed="true"] .shortfall-bar {
+  fill: var(--shortfall);
+}
+
+.city-choice[aria-pressed="true"] .missing-rent {
+  stroke: var(--shortfall);
+  stroke-width: 2;
+}
+
+.city-choice[aria-pressed="true"] text {
+  font-weight: 700;
+}
+
+#explore nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.25rem;
 }
 
 .source, .visualization small {
@@ -330,10 +393,25 @@ a:hover {
   min-width: 48rem;
 }
 
-.q3 .map-base {
-  fill: var(--map-land);
-  stroke: var(--map-border);
-  stroke-width: 1.1;
+.q3 #map {
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+.q3 .row-background {
+  fill: var(--background);
+}
+
+.q3 .city-row:nth-child(odd) .row-background {
+  fill: var(--panel);
+}
+
+.q3 .city-row.city-selected .row-background {
+  fill: #eaf2fa;
+}
+
+.q3 .city-selected .city-name {
+  fill: var(--accent-hover);
 }
 
 .q3 .map-leader {
@@ -342,29 +420,12 @@ a:hover {
   opacity: .8;
 }
 
-.q3 .map-marker {
-  cursor: crosshair;
-}
-
-.q3 .map-marker .ow-dot {
-  fill: var(--ow);
-}
-
-.q3 .map-marker .odsp-dot {
-  fill: var(--odsp);
-}
-
-.q3 .map-marker :is(.ow-dot, .odsp-dot) {
-  stroke: var(--background);
-  stroke-width: 1.4;
-}
-
-.q3 .map-marker:is(:hover, :focus) :is(.ow-dot, .odsp-dot) {
-  stroke: var(--ink);
+.q3 .map-marker:is([aria-pressed="true"], :hover, :focus-visible) .map-target {
+  stroke: var(--accent-hover);
   stroke-width: 2;
 }
 
-.q3 .tooltip {
+.chart-tooltip {
   position: fixed;
   z-index: 30;
   max-width: min(18rem, calc(100% - 1rem));
@@ -374,19 +435,6 @@ a:hover {
   font-size: .875rem;
   line-height: 1.5;
   pointer-events: none;
-  visibility: hidden;
-}
-
-.q3 .tooltip.visible {
-  visibility: visible;
-}
-
-.q3 .tooltip-program, .q3 .tooltip-reliability {
-  margin-top: .375rem;
-}
-
-.q3 .tooltip-reliability {
-  color: var(--tooltip-muted);
 }
 
 .q3 .error-state {

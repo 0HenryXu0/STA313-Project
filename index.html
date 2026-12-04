@@ -29,21 +29,68 @@
         <li><a href="#q2">Rent and benefits over time</a></li>
         <li><a href="#q3">Rent burden by city</a></li>
         <li><a href="#q4">Monthly budget shortfalls</a></li>
+        <li><a href="#explore">Explore the figures</a></li>
       </ul>
     </nav>
+    <section class="visualization" id="explore" aria-labelledby="explore-title">
+      <h2 id="explore-title">Explore the figures</h2>
+      <p>Choose a city to follow it across the figures. The household menu updates Figures 3 and 4,
+        and the program menu sets the budget in Figure 4.</p>
+      <div class="chart-controls">
+        <div class="field">
+          <label for="explore-city">City</label>
+          <select id="explore-city" data-filter="city"></select>
+        </div>
+        <div class="field">
+          <label for="explore-household">Household type</label>
+          <select id="explore-household" data-filter="household"></select>
+        </div>
+        <div class="field">
+          <label for="explore-program">Benefit program</label>
+          <select id="explore-program" data-filter="program"></select>
+        </div>
+        <div class="field">
+          <label for="explore-year">Reference year</label>
+          <select id="explore-year" data-filter="year"></select>
+        </div>
+      </div>
+      <p>The reference year marks a point in Figures 1 and 2 where data are available. Figures 3 and 4 show 2025.</p>
+      <nav aria-label="Explore figures">
+        <a href="#q1">Figure 1</a>
+        <a href="#q2">Figure 2</a>
+        <a href="#q3">Figure 3</a>
+        <a href="#q4">Figure 4</a>
+      </nav>
+    </section>
     <p class="chart-scroll-hint">Scroll charts sideways to see all the data.</p>
     <section class="visualization q1" id="q1" aria-labelledby="q1-title">
       <h2 id="q1-title">Single adults make up a growing share of assistance cases</h2>
-      <p>Share of cases by family type, quarterly, 2003–2026. Labels show percentage-point
-        and relative changes from September 2003 to September 2025.</p>
+      <p id="q1-description">Quarterly cases by family type in Ontario. End labels compare September 2003 with September 2025.</p>
+      <div class="chart-controls">
+        <div class="field">
+          <span id="q1-measure-label">Measure</span>
+          <div class="view-buttons" role="group" aria-labelledby="q1-measure-label">
+            <button type="button" data-measure="count" aria-pressed="true">Case counts</button>
+            <button type="button" data-measure="share" aria-pressed="false">Share of cases</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="q1-area">Area</label>
+          <select id="q1-area" data-filter="city" data-province></select>
+        </div>
+        <div class="field">
+          <label for="q1-year">Reference year</label>
+          <select id="q1-year" data-filter="year"></select>
+        </div>
+      </div>
       <div class="chart-grid">
         <div>
           <h3>Ontario Works</h3>
-          <div class="chart-scroll"><svg id="q1-ow" role="img" aria-label="Ontario Works cases by family type" viewBox="0 0 560 288"></svg></div>
+          <div class="chart-scroll"><svg id="q1-ow" role="group" aria-label="Ontario Works cases by family type" viewBox="0 0 560 288"></svg></div>
         </div>
         <div>
           <h3>Ontario Disability Support Program</h3>
-          <div class="chart-scroll"><svg id="q1-odsp" role="img" aria-label="ODSP cases by family type" viewBox="0 0 560 288"></svg></div>
+          <div class="chart-scroll"><svg id="q1-odsp" role="group" aria-label="ODSP cases by family type" viewBox="0 0 560 288"></svg></div>
         </div>
       </div>
       <p class="source">Source: Ontario Data Catalogue, Social Assistance case characteristics.</p>
@@ -55,11 +102,16 @@
       <div class="chart-controls">
         <div class="field">
           <label for="q2-city">City</label>
-          <select id="q2-city"></select>
+          <select id="q2-city" data-filter="city"></select>
+        </div>
+        <div class="field">
+          <label for="q2-year">Reference year</label>
+          <select id="q2-year" data-filter="year"></select>
         </div>
       </div>
-      <div class="chart-scroll"><svg id="q2-trends" role="img" aria-label="Historical rent as a percentage of Ontario Works and ODSP benefits" viewBox="0 0 900 525"></svg></div>
-      <p>The thicker line shows the selected city alongside other Ontario metro areas.
+      <div class="chart-scroll"><svg id="q2-trends" role="group" aria-label="Historical rent as a percentage of Ontario Works and ODSP benefits" viewBox="0 0 900 525"></svg></div>
+      <p id="q2-year-note" class="source" role="status" hidden>Figure 2 has data from 2006 to 2025.</p>
+      <p>Choose a city from the menu or select its line. Hover along the chart for annual values.
         At 100%, rent equals the full benefit. The 30% line is a reference benchmark.</p>
       <p class="source">Sources: CMHC rental data, ISAC rate sheets and City of Toronto historical OW rates.</p>
       <p class="chart-error" role="status" hidden>This visualization could not load.</p>
@@ -70,11 +122,7 @@
       <div class="chart-controls">
         <div class="field">
           <label for="householdSelect">Household type</label>
-          <select id="householdSelect">
-            <option value="Single">Single · 1 bedroom</option>
-            <option value="Single parent - 1 child">Single parent + 1 child · 2 bedroom</option>
-            <option value="Couple - 2 children">Couple + 2 children · 3+ bedroom</option>
-          </select>
+          <select id="householdSelect" data-filter="household" data-default="Single"></select>
         </div>
         <div class="field">
           <span id="q3-view-label">View</span>
@@ -90,33 +138,53 @@
         <span class="legend-item" id="thresholdLegend"><i class="threshold-key" aria-hidden="true"></i> 100% of monthly benefit</span>
       </div>
       <div class="view-panel chart-scroll" id="dotPanel">
-        <svg id="dotPlot" role="img" aria-label="Rent burden by Ontario city and benefit program"></svg>
+        <svg id="dotPlot" role="group" aria-label="Rent burden by Ontario city and benefit program"></svg>
       </div>
-      <div class="view-panel" id="mapPanel" hidden>
-        <svg id="map" viewBox="0 0 1000 650" role="img"
+      <div class="view-panel chart-scroll" id="mapPanel" hidden>
+        <svg id="map" role="group"
           aria-label="Ontario city locations with OW and ODSP rent burden markers"></svg>
         <p id="mapError" class="error-state" role="status" hidden>The map boundary could not load.</p>
       </div>
-      <div class="tooltip" id="tooltip"></div>
       <p class="chart-error" role="status" hidden>This visualization could not load.</p>
     </section>
     <section class="visualization q4" id="q4" aria-labelledby="q4-title">
       <h2 id="q4-title">How much more do families need to cover basic living costs?</h2>
-      <p>Estimated monthly budgets in 2025 for a couple with two children receiving Ontario Works.</p>
+      <p>Compare 2025 monthly budgets by city, household type, and program.</p>
+      <div class="chart-controls">
+        <div class="field">
+          <label for="q4-city">City</label>
+          <select id="q4-city" data-filter="city"></select>
+        </div>
+        <div class="field">
+          <label for="q4-household">Household type</label>
+          <select id="q4-household" data-filter="household" data-default="Couple - 2 children"></select>
+        </div>
+        <div class="field">
+          <label for="q4-program">Benefit program</label>
+          <select id="q4-program" data-filter="program"></select>
+        </div>
+        <div class="field">
+          <span id="q4-view-label">View</span>
+          <div class="view-buttons" role="group" aria-labelledby="q4-view-label">
+            <button type="button" data-view="ranking" aria-pressed="true" aria-controls="q4-ranking">Ranking</button>
+            <button type="button" data-view="map" aria-pressed="false" aria-controls="q4-map">Map view</button>
+          </div>
+        </div>
+      </div>
       <div class="chart-grid">
         <div>
-          <h3>Toronto monthly budget</h3>
-          <div class="chart-scroll"><svg id="q4-budget" role="img" aria-label="Toronto monthly budget waterfall" viewBox="0 0 510 405"></svg></div>
+          <h3 id="q4-budget-title">Toronto monthly budget</h3>
+          <p class="budget-summary" id="q4-budget-summary" aria-live="polite"></p>
+          <div class="chart-scroll"><svg id="q4-budget" role="group" aria-labelledby="q4-budget-title" viewBox="0 0 510 405"></svg></div>
         </div>
         <div>
           <h3>Shortfall by city</h3>
-          <button type="button" aria-pressed="false" aria-controls="q4-ranking q4-map">Map view</button>
-          <div class="chart-scroll" id="q4-ranking"><svg role="img" aria-label="Estimated monthly shortfall by city, ranked highest first" viewBox="0 0 570 450"></svg></div>
+          <div class="chart-scroll" id="q4-ranking"><svg role="group" aria-label="Estimated monthly shortfall by city, ranked highest first" viewBox="0 0 570 450"></svg></div>
           <div class="chart-scroll" id="q4-map" hidden>
-            <svg role="img" aria-label="Ontario shortfall map, including a Thunder Bay inset" viewBox="-5 -693 689 705"></svg>
+            <svg role="group" aria-label="Ontario shortfall map, including a Thunder Bay inset"></svg>
             <p class="q4-map-error" role="status" hidden>The shortfall map could not load.</p>
           </div>
-          <p><small>† Use this rent estimate with caution (CMHC). Windsor’s rent estimate is unavailable.</small></p>
+          <p id="q4-rent-note" hidden><small>† Use this rent estimate with caution (CMHC).</small></p>
         </div>
       </div>
       <p class="source">Sources: October 2025 CMHC median rents, July 2025 core benefit rates, and Statistics Canada’s
