@@ -11,8 +11,6 @@
   --accent-hover: #00478f;
   --focus: #009adb;
   --title-rule: #a62a37;
-  --ow: #284162;
-  --odsp: #17675e;
   --threshold: #87473d;
   --single-adults: #a14600;
   --single-parents: #17675e;
@@ -370,6 +368,11 @@ a:hover {
 
 .visualization .chart-error, .q4-map-error, .q3 .error-state {
   color: var(--shortfall);
+}
+
+.q3 {
+  --ow: #2364a0;
+  --odsp: #b65312;
 }
 
 .q3 .legend {
