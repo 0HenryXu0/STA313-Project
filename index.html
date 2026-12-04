@@ -64,8 +64,8 @@
     </section>
     <p class="chart-scroll-hint">Scroll charts sideways to see all the data.</p>
     <section class="visualization q1" id="q1" aria-labelledby="q1-title">
-      <h2 id="q1-title">Single adults make up a growing share of assistance cases</h2>
-      <p id="q1-description">Quarterly cases by family type in Ontario. End labels compare September 2003 with September 2025.</p>
+      <h2 id="q1-title">Single adults drove almost all the growth in Ontario's social assistance caseload</h2>
+      <p id="q1-description">Cases by family type, quarterly, 2003-2025. Labels show the changes from Sep 2003 to Sept 2025. Panels have their own scales.</p>
       <div class="chart-controls">
         <div class="field">
           <span id="q1-measure-label">Measure</span>
@@ -85,11 +85,11 @@
       </div>
       <div class="chart-grid">
         <div>
-          <h3>Ontario Works</h3>
+          <h3 id="q1-ow-title">Ontario Works</h3>
           <div class="chart-scroll"><svg id="q1-ow" role="group" aria-label="Ontario Works cases by family type" viewBox="0 0 560 288"></svg></div>
         </div>
         <div>
-          <h3>Ontario Disability Support Program</h3>
+          <h3 id="q1-odsp-title">Ontario Disability Support Program</h3>
           <div class="chart-scroll"><svg id="q1-odsp" role="group" aria-label="ODSP cases by family type" viewBox="0 0 560 288"></svg></div>
         </div>
       </div>
@@ -97,7 +97,7 @@
       <p class="chart-error" role="status" hidden>This visualization could not load.</p>
     </section>
     <section class="visualization q2" id="q2" aria-labelledby="q2-title">
-      <h2 id="q2-title">How has rent changed compared with what a single person receives?</h2>
+      <h2 id="q2-title">Since 2006, how has median rent changed compared with what a single person on OW or ODSP receives?</h2>
       <p>October median one-bedroom rent as a percentage of the maximum monthly core benefit.</p>
       <div class="chart-controls">
         <div class="field">
@@ -110,7 +110,7 @@
         </div>
       </div>
       <div class="chart-scroll"><svg id="q2-trends" role="group" aria-label="Historical rent as a percentage of Ontario Works and ODSP benefits" viewBox="0 0 900 525"></svg></div>
-      <p id="q2-year-note" class="source" role="status" hidden>Figure 2 has data from 2006 to 2025.</p>
+      <p id="q2-year-note" class="source" role="status">Dashed vertical lines mark 2025.</p>
       <p>Choose a city from the menu or select its line. Hover along the chart for annual values.
         At 100%, rent equals the full benefit. The 30% line is a reference benchmark.</p>
       <p class="source">Sources: CMHC rental data, ISAC rate sheets and City of Toronto historical OW rates.</p>
@@ -118,7 +118,7 @@
     </section>
     <section class="visualization q3" id="q3" aria-labelledby="q3-title">
       <h2 id="q3-title">Where is the rent burden worst?</h2>
-      <p>Compare median rent as a share of monthly benefits for different household types.</p>
+      <p id="q3-description">Dot plot of 2025 median rent as a share of monthly benefits (Single adult · 1 bedroom). Toronto is highlighted.</p>
       <div class="chart-controls">
         <div class="field">
           <label for="householdSelect">Household type</label>
@@ -148,8 +148,8 @@
       <p class="chart-error" role="status" hidden>This visualization could not load.</p>
     </section>
     <section class="visualization q4" id="q4" aria-labelledby="q4-title">
-      <h2 id="q4-title">How much more do families need to cover basic living costs?</h2>
-      <p>Compare 2025 monthly budgets by city, household type, and program.</p>
+      <h2 id="q4-title">How much more do households need to cover basic living costs?</h2>
+      <p id="q4-description">2025 monthly budget and shortfall ranking (Couple + 2 children · 3+ bedrooms · Ontario Works).</p>
       <div class="chart-controls">
         <div class="field">
           <label for="q4-city">City</label>

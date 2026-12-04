@@ -30,6 +30,7 @@ export async function renderQ2(root, d3, explore) {
   const nearestYear = d3.bisector(row => row.year).center;
 
   function details(row) {
+    if (!row) return [cityLabel(explore.state.city), [yearNote.textContent]];
     return [`${cityLabel(row.city)} · ${row.year} · ${row.program}`, [
       `Median rent: ${available(row.rent, money)}`,
       `Monthly benefit: ${available(row.benefit, money)}`,
@@ -45,9 +46,16 @@ export async function renderQ2(root, d3, explore) {
     tooltip.show(event, ...details(series[nearestYear(series, x.invert(position))]));
   }
 
+  const yearNote = root.querySelector("#q2-year-note");
+
   function draw() {
     const { city, year } = explore.state;
-    root.querySelector("#q2-year-note").hidden = Number(year) >= 2006 && Number(year) <= 2025;
+    const place = cityLabel(city);
+    const hasReference = Number(year) >= 2006 && Number(year) <= 2025;
+    yearNote.textContent = hasReference
+      ? `Dashed vertical lines mark ${year}.`
+      : `No data for the ${year} reference year. Figure 2 covers 2006–2025.`;
+    svg.attr("aria-label", `Rent compared with social assistance benefits in ${place}. ${yearNote.textContent}`);
     tooltip.hide();
     svg.selectAll("*").remove();
     for (const [program, label, offset] of [
@@ -84,7 +92,7 @@ export async function renderQ2(root, d3, explore) {
           .attr("x2", x(reference.year)).attr("y1", 0).attr("y2", y(0));
       }
 
-      const hitArea = plot.append("rect").datum(reference ?? selectedSeries.at(-1))
+      const hitArea = plot.append("rect").datum(reference ?? null)
         .attr("x", x(2006)).attr("width", x(2025) - x(2006)).attr("height", y(0)).attr("fill", "transparent")
         .attr("aria-label", row => details(row).flat().join(". "));
       interactiveMark(hitArea, tooltip, details);

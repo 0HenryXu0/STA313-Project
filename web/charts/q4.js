@@ -25,6 +25,9 @@ export async function renderQ4(root, d3, explore) {
   const rankSvg = d3.select(ranked.querySelector("svg"));
   const mapSvg = d3.select(map.querySelector("svg"));
   const budgetSvg = d3.select(root.querySelector("#q4-budget"));
+  const description = root.querySelector("#q4-description");
+  const householdSelect = root.querySelector("#q4-household");
+  const programSelect = root.querySelector("#q4-program");
   const buttons = [...root.querySelectorAll("[data-view]")];
   const tooltip = createTooltip(root);
   let geography;
@@ -77,6 +80,11 @@ export async function renderQ4(root, d3, explore) {
   function draw() {
     tooltip.hide();
     const { household, program } = explore.state;
+    const householdLabel = householdSelect.selectedOptions[0].textContent;
+    const programLabel = programSelect.selectedOptions[0].textContent;
+    const comparisonLabel = showingMap ? "shortfall map" : "shortfall ranking";
+    description.textContent = `2025 monthly budget and ${comparisonLabel} (${householdLabel} · ${programLabel}).`;
+    (showingMap ? mapSvg : rankSvg).attr("aria-label", `2025 monthly ${comparisonLabel} by city (${householdLabel} · ${programLabel}).`);
     scenario = [...scenarios.get(household || "Couple - 2 children").get(program)]
       .sort((a, b) => d3.descending(Number.isFinite(a.shortfall) ? a.shortfall : -Infinity,
         Number.isFinite(b.shortfall) ? b.shortfall : -Infinity) || d3.ascending(a.city, b.city));

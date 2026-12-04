@@ -49,6 +49,8 @@ export async function renderQ3(root, d3, explore) {
   const mapPanel = root.querySelector("#mapPanel");
   const thresholdLegend = root.querySelector("#thresholdLegend");
   const mapError = root.querySelector("#mapError");
+  const description = root.querySelector("#q3-description");
+  const householdSelect = root.querySelector("#householdSelect");
   const dotSvg = d3.select(dotPanel.querySelector("svg"));
   const mapSvg = d3.select(mapPanel.querySelector("svg"));
   const tooltip = createTooltip(root);
@@ -93,6 +95,10 @@ export async function renderQ3(root, d3, explore) {
 
   function highlight() {
     const { city } = explore.state;
+    const householdLabel = householdSelect.selectedOptions[0].textContent;
+    const viewLabel = showingMap ? "Map" : "Dot plot";
+    description.textContent = `${viewLabel} of 2025 median rent as a share of monthly benefits (${householdLabel}). ${cityLabel(city)} is highlighted.`;
+    (showingMap ? mapSvg : dotSvg).attr("aria-label", description.textContent);
     dotSvg.selectAll(".city-row").classed("city-selected", row => row.key === city);
     for (const svg of [dotSvg, mapSvg]) {
       svg.selectAll("[data-city]").attr("aria-pressed", function () {
