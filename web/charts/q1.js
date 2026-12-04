@@ -65,15 +65,13 @@ export async function renderQ1(root, d3, explore) {
       const line = d3.line().defined(row => Number.isFinite(row[measure]))
         .x(row => x(row.date)).y(row => y(row[measure]));
 
-      if (program === "OW") {
-        for (const [start, end, name, fill] of periods) {
-          const left = x(parseDate(start));
-          const right = x(parseDate(end));
-          svg.append("rect").attr("x", left).attr("y", 26)
-            .attr("width", right - left).attr("height", 226).attr("fill", fill);
-          svg.append("text").attr("x", (left + right) / 2).attr("y", 17)
-            .attr("text-anchor", "middle").attr("font-size", 11).text(name);
-        }
+      for (const [start, end, name, fill] of periods) {
+        const left = x(parseDate(start));
+        const right = x(parseDate(end));
+        svg.append("rect").attr("x", left).attr("y", 26)
+          .attr("width", right - left).attr("height", 226).attr("fill", fill);
+        svg.append("text").attr("x", (left + right) / 2).attr("y", 17)
+          .attr("text-anchor", "middle").attr("font-size", 11).text(name);
       }
 
       svg.append("g").attr("transform", "translate(60,0)")
