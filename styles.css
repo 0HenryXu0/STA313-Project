@@ -435,15 +435,21 @@ a:hover {
   fill: var(--accent-hover);
 }
 
-.q3 .map-leader {
-  stroke: var(--comparison);
-  stroke-width: .85;
-  opacity: .8;
+.q3 .burden-ow {
+  fill: var(--ow);
 }
 
-.q3 .map-marker:is([aria-pressed="true"], :hover, :focus-visible) .map-target {
+.q3 .burden-odsp {
+  fill: var(--odsp);
+}
+
+.q3 .burden-scale {
+  fill: var(--comparison);
+}
+
+.q3 #map .city-choice:is([aria-pressed="true"], :hover, :focus-visible) .map-hit-area {
   stroke: var(--accent-hover);
-  stroke-width: 2;
+  stroke-width: 1.5;
 }
 
 .chart-tooltip {

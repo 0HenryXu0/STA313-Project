@@ -1,5 +1,5 @@
 import { cityLabel } from "../explore.js";
-import { drawMapBase, loadMap } from "../geography.js";
+import { drawMapBase, drawMapCityLabel, drawMapSpike, loadMap } from "../geography.js";
 import { cleanedCsv, createTooltip, interactiveMark, number } from "../shared.js";
 
 export async function renderQ4(root, d3, explore) {
@@ -179,27 +179,13 @@ function ranking(svg, d3, rows, maxShortfall, money, displayShortfall, bind) {
   bind(choices);
 }
 
-const labelPositions = {
-  Windsor: [94, 49, "start"], London: [155, 216, "end"], Brantford: [241, 198, "end"],
-  Hamilton: [294, 209, "start"], "St. Catharines-Niagara": [368, 198, "start"],
-  "Kitchener-Cambridge-Waterloo": [219, 287, "end"], Guelph: [233, 330, "end"],
-  Toronto: [320, 416, "middle"], Oshawa: [383, 310, "start"], Barrie: [260, 431, "end"],
-  Peterborough: [411, 437, "start"], Kingston: [520, 491, "end"],
-  Ottawa: [574, 584, "start"], "Greater Sudbury": [174, 628, "start"],
-};
-
 function spikeMap(svg, d3, rows, geography, money, bind) {
   svg.selectAll("*").remove();
   const cityLocations = drawMapBase(svg, d3, geography);
   const baseline = Math.floor(d3.min(rows, row => row.shortfall) / 500) * 500;
 
   function spike(mark, x, y, value) {
-    const tip = y - (value - baseline) * 0.042;
-    mark.append("rect").attr("class", "shortfall-bar").attr("x", x - 3.2).attr("y", tip)
-      .attr("width", 6.4).attr("height", y - tip);
-    mark.append("line").attr("x1", x - 4.7).attr("x2", x + 4.7)
-      .attr("y1", y).attr("y2", y).attr("stroke", "var(--comparison)");
-    return tip;
+    return drawMapSpike(mark, x, y, (value - baseline) * 0.042, "shortfall-bar");
   }
 
   const choices = svg.append("g").selectAll("g").data(rows).join("g").attr("class", "city-choice");
@@ -215,22 +201,8 @@ function spikeMap(svg, d3, rows, geography, money, bind) {
     mark.append("rect").attr("class", "map-hit-area").attr("x", x - 7).attr("y", tip - 4)
       .attr("width", 14).attr("height", y - tip + 8);
 
-    if (row.city === "Thunder Bay") {
-      mark.append("text").attr("x", x + 15).attr("y", (y + tip) / 2).attr("font-size", 11)
-        .text(Number.isFinite(row.shortfall) ? money(row.shortfall) + row.caution : "Rent unavailable");
-      return;
-    }
-
-    const [labelX, northLabel, anchor] = labelPositions[row.city];
-    const labelY = -northLabel;
-    mark.append("line").attr("x1", x).attr("y1", labelY < y ? tip : y)
-      .attr("x2", labelX).attr("y2", labelY).attr("stroke", "var(--comparison)");
-    const name = row.city === "Kitchener-Cambridge-Waterloo" ? "Kitchener–Cambridge" : cityLabel(row.city);
-    const label = mark.append("text").attr("x", labelX).attr("y", labelY - 3)
-      .attr("text-anchor", anchor).attr("font-size", 11).text(name + row.caution);
-    if (row.city === "Kitchener-Cambridge-Waterloo") {
-      label.append("tspan").attr("x", labelX).attr("dy", "1.2em").text("Waterloo");
-    }
+    const insetText = Number.isFinite(row.shortfall) ? money(row.shortfall) + row.caution : "Rent unavailable";
+    drawMapCityLabel(mark, row.city, x, y, tip, { insetText, suffix: row.caution });
   });
   bind(choices);
 

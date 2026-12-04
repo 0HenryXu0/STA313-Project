@@ -1,46 +1,10 @@
 import { cityLabel } from "../explore.js";
-import { drawMapBase, loadMap } from "../geography.js";
+import { drawMapBase, drawMapCityLabel, drawMapSpike, loadMap } from "../geography.js";
 import { cleanedCsv, createTooltip, interactiveMark, number } from "../shared.js";
 
 const programs = ["OW", "ODSP"];
 const programColor = program => program === "OW" ? "var(--ow)" : "var(--odsp)";
 const percent = value => Number.isFinite(value) ? `${Math.round(value)}%` : "Unavailable";
-
-const outlineUrls = [
-  "https://cdn.jsdelivr.net/gh/codeforgermany/click_that_hood@main/public/data/canada.geojson",
-  "https://raw.githubusercontent.com/codeforgermany/click_that_hood/main/public/data/canada.geojson",
-];
-
-const cityCentres = {
-  "Thunder Bay": [-89.2477, 48.3809],
-  "Greater Sudbury": [-80.9930, 46.4917],
-  Ottawa: [-75.6972, 45.4215],
-  Barrie: [-79.6903, 44.3894],
-  Kingston: [-76.4860, 44.2312],
-  Peterborough: [-78.3197, 44.3091],
-  Oshawa: [-78.8658, 43.8971],
-  Toronto: [-79.3832, 43.6532],
-  "St. Catharines-Niagara": [-79.2469, 43.1594],
-  Hamilton: [-79.8711, 43.2557],
-  Guelph: [-80.2497, 43.5448],
-  "Kitchener-Cambridge-Waterloo": [-80.4925, 43.4516],
-  Brantford: [-80.2644, 43.1394],
-  London: [-81.2453, 42.9849],
-  Windsor: [-83.0364, 42.3149],
-};
-
-async function loadBasemap(d3) {
-  for (const url of outlineUrls) {
-    try {
-      const geo = await d3.json(url, { signal: AbortSignal.timeout(3500) });
-      const outline = geo.features.find(feature => (feature.properties.name ?? feature.properties.NAME) === "Ontario");
-      if (outline) return { outline };
-    } catch {
-      // Try the next source before using the bundled city geography.
-    }
-  }
-  return { geography: await loadMap(d3) };
-}
 
 export async function renderQ3(root, d3, explore) {
   const dotButton = root.querySelector("#dotViewButton");
@@ -67,7 +31,7 @@ export async function renderQ3(root, d3, explore) {
     reliability: row.reliability,
   }));
   const households = d3.group(rows, row => row.household, row => row.city);
-  let basemap;
+  let geography;
   let mapLoad;
   let showingMap = false;
 
@@ -105,7 +69,9 @@ export async function renderQ3(root, d3, explore) {
         return String(this.getAttribute("data-city") === city);
       });
     }
-    mapSvg.select(".q3-map-city").text(`Selected city: ${cityLabel(city)}`);
+    const records = households.get(explore.state.household || "Single").get(city);
+    const values = programs.map(program => `${program} ${percent(records.find(row => row.program === program).burden)}`);
+    mapSvg.select(".q3-map-city").text(`${cityLabel(city)} · ${values.join(" · ")}`);
   }
 
   function draw() {
@@ -116,7 +82,7 @@ export async function renderQ3(root, d3, explore) {
     }));
 
     if (!showingMap) drawDotPlot(dotSvg, d3, cities, bind);
-    else if (basemap) drawMap(mapSvg, d3, cities, basemap, bind);
+    else if (geography) drawMap(mapSvg, d3, cities, geography, bind);
     highlight();
   }
 
@@ -131,8 +97,8 @@ export async function renderQ3(root, d3, explore) {
 
     if (!showingMap || mapLoad) return;
     mapError.hidden = true;
-    mapLoad = loadBasemap(d3).then(result => {
-      basemap = result;
+    mapLoad = loadMap(d3).then(result => {
+      geography = result;
       if (showingMap) draw();
     }).catch(error => {
       console.error(error);
@@ -198,42 +164,38 @@ function drawDotPlot(svg, d3, cities, bind) {
   bind(dots, dot => dot.city, dot => dot.program);
 }
 
-function drawMap(svg, d3, cities, { outline, geography }, bind) {
+function drawMap(svg, d3, cities, geography, bind) {
   svg.selectAll("*").remove();
-  let anchors;
-  if (outline) {
-    const projection = d3.geoMercator().fitExtent([[24, 20], [976, 630]], outline);
-    svg.attr("viewBox", "0 0 1000 650");
-    svg.append("path").datum(outline).attr("d", d3.geoPath(projection))
-      .attr("fill", "var(--map-land)").attr("stroke", "var(--map-border)");
-    anchors = new Map(Object.entries(cityCentres).map(([key, coordinates]) => {
-      const [x, y] = projection(coordinates);
-      return [key, { x, y }];
-    }));
-  } else {
-    anchors = drawMapBase(svg, d3, geography);
-  }
-  const nodes = cities.map(city => ({ city, anchor: anchors.get(city.key) }));
-  // Keep nearby city markers legible while leader lines preserve their locations.
-  const simulation = d3.forceSimulation(nodes)
-    .force("x", d3.forceX(node => node.anchor.x).strength(.4))
-    .force("y", d3.forceY(node => node.anchor.y).strength(.4))
-    .force("collide", d3.forceCollide(12).iterations(3)).stop();
-  simulation.tick(200);
+  const cityLocations = drawMapBase(svg, d3, geography);
+  const spikeHeight = burden => burden * 0.24;
+  const choices = svg.append("g").selectAll("g").data(cities).join("g").attr("class", "city-choice");
+  choices.each(function (city) {
+    const mark = d3.select(this);
+    const { x, y } = cityLocations.get(city.key);
+    const burdens = programs.map(program => city[program].burden);
+    const tips = burdens.map((burden, index) => {
+      const spikeX = x + (index === 0 ? -5 : 5);
+      if (Number.isFinite(burden)) {
+        return drawMapSpike(mark, spikeX, y, spikeHeight(burden), `burden-${programs[index].toLowerCase()}`);
+      }
+      mark.append("circle").attr("class", "missing-rent").attr("cx", spikeX).attr("cy", y).attr("r", 3.5);
+      return y;
+    });
+    const tip = Math.min(...tips);
+    mark.append("rect").attr("class", "map-hit-area").attr("x", x - 11).attr("y", tip - 4)
+      .attr("width", 22).attr("height", y - tip + 8);
 
-  svg.append("g").selectAll("line").data(nodes).join("line").attr("class", "map-leader")
-    .attr("x1", node => node.anchor.x).attr("y1", node => node.anchor.y)
-    .attr("x2", node => node.x).attr("y2", node => node.y);
-  const markers = svg.append("g").selectAll("g").data(nodes).join("g")
-    .attr("class", "map-marker").attr("transform", node => `translate(${node.x},${node.y})`);
-  markers.append("circle").attr("class", "map-target").attr("r", 11)
-    .attr("fill", "transparent").attr("stroke", "transparent");
-  for (const [i, program] of programs.entries()) {
-    markers.append("circle").attr("cx", i === 0 ? -4.5 : 4.5).attr("r", 5.2)
-      .attr("fill", node => Number.isFinite(node.city[program].burden) ? programColor(program) : "var(--background)")
-      .attr("stroke", node => Number.isFinite(node.city[program].burden) ? "var(--background)" : programColor(program));
+    const insetText = burdens.some(Number.isFinite) ? burdens.map(percent).join(" / ") : "Rent unavailable";
+    drawMapCityLabel(mark, city.key, x, y, tip, { insetText });
+  });
+  bind(choices, city => city);
+
+  svg.append("text").attr("class", "q3-map-city").attr("x", 15).attr("y", -670).attr("font-weight", 700);
+  svg.append("text").attr("x", 353).attr("y", -122).attr("text-anchor", "middle")
+    .attr("font-size", 12).text("Rent as a share of the benefit");
+  for (const [x, value] of [[275, 100], [353, 150], [431, 200]]) {
+    drawMapSpike(svg, x, -47, spikeHeight(value), "burden-scale");
+    svg.append("text").attr("x", x).attr("y", -30).attr("text-anchor", "middle")
+      .attr("font-size", 11).text(percent(value));
   }
-  bind(markers, node => node.city);
-  svg.append("text").attr("class", "q3-map-city").attr("x", 15).attr("y", outline ? 24 : -670)
-    .attr("font-weight", 700);
 }
