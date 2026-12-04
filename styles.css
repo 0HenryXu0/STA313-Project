@@ -422,6 +422,53 @@ a:hover {
   margin-inline: auto;
 }
 
+.q3-map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(18rem, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.q3-compare {
+  padding: 1rem;
+  background: var(--panel);
+}
+
+.q3-compare h3 {
+  margin-top: 0;
+}
+
+.q3-compare-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .5rem;
+}
+
+.q3-compare-picker button:disabled {
+  cursor: default;
+  opacity: .55;
+}
+
+.q3-compare table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .875rem;
+}
+
+.q3-compare :is(th, td) {
+  padding: .375rem .25rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+.q3-compare td[data-program="OW"] { color: var(--ow); }
+.q3-compare td[data-program="ODSP"] { color: var(--odsp); }
+
+@media (max-width: 55rem) {
+  .q3-map-layout { grid-template-columns: minmax(0, 1fr); }
+}
+
 .q3 .row-background {
   fill: var(--background);
 }
@@ -438,21 +485,24 @@ a:hover {
   fill: var(--accent-hover);
 }
 
-.q3 .burden-ow {
-  fill: var(--ow);
+.q3 .q3-map-label {
+  font-weight: 300;
+  paint-order: stroke;
+  stroke: var(--background);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
 }
 
-.q3 .burden-odsp {
-  fill: var(--odsp);
+.q3 .city-choice[aria-pressed="true"] .q3-map-label {
+  font-weight: 900;
 }
 
-.q3 .burden-scale {
-  fill: var(--comparison);
+.q3-map-check {
+  display: none;
 }
 
-.q3 #map .city-choice:is([aria-pressed="true"], :hover, :focus-visible) .map-hit-area {
-  stroke: var(--accent-hover);
-  stroke-width: 1.5;
+.q3 .city-choice[aria-pressed="true"] .q3-map-check {
+  display: inline;
 }
 
 .chart-tooltip {

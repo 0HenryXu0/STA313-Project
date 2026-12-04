@@ -6,7 +6,7 @@
   <title>Social assistance and housing costs in Ontario</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap">
   <link rel="stylesheet" href="./styles.css">
   <script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script type="module" src="./web/main.js"></script>
@@ -149,13 +149,43 @@
         <span class="legend-item"><i class="swatch odsp" aria-hidden="true"></i> ODSP</span>
         <span class="legend-item" id="thresholdLegend"><i class="threshold-key" aria-hidden="true"></i> 100% of monthly benefit</span>
       </div>
+      <p id="q3-map-guide" hidden>Darker circles show higher rent as a share of the benefit. City labels list Ontario Works first, then ODSP. Open circles show unavailable rent data.</p>
       <div class="view-panel chart-scroll" id="dotPanel">
         <svg id="dotPlot" role="group" aria-label="Rent burden by Ontario city and benefit program"></svg>
       </div>
-      <div class="view-panel chart-scroll" id="mapPanel" hidden>
-        <svg id="map" role="group"
-          aria-label="Rent burden by city and benefit program, with a Thunder Bay inset"></svg>
-        <p id="mapError" class="error-state" role="status" hidden>The map boundary could not load.</p>
+      <div class="q3-map-layout" id="mapPanel" hidden>
+        <div class="view-panel chart-scroll">
+          <svg id="map" role="group" aria-describedby="q3-map-guide"
+            aria-label="Rent burden by city and benefit program, with a Thunder Bay inset"></svg>
+          <p id="mapError" class="error-state" role="status" hidden>The map boundary could not load.</p>
+        </div>
+        <section class="q3-compare" aria-labelledby="q3-compare-title">
+          <h3 id="q3-compare-title">Compare cities</h3>
+          <p>Checked cities are in the comparison. Select a city on the map again to remove it. Values show rent as a share of each benefit.</p>
+          <form class="q3-compare-picker">
+            <div class="field">
+              <label for="q3-compare-city">City to compare</label>
+              <select id="q3-compare-city"><option value="">Choose a city</option></select>
+            </div>
+            <button type="submit" disabled>Add city</button>
+          </form>
+          <p id="q3-compare-status" role="status">No cities added yet.</p>
+          <div class="field" id="q3-compare-sort-field" hidden>
+            <label for="q3-compare-sort">Sort by</label>
+            <select id="q3-compare-sort">
+              <option value="added">Order added</option>
+              <option value="city">City name (A–Z)</option>
+              <option value="OW:desc">OW burden (highest first)</option>
+              <option value="OW:asc">OW burden (lowest first)</option>
+              <option value="ODSP:desc">ODSP burden (highest first)</option>
+              <option value="ODSP:asc">ODSP burden (lowest first)</option>
+            </select>
+          </div>
+          <table id="q3-compare-table" aria-label="Rent burden for cities added to the comparison" hidden>
+            <thead><tr><th scope="col">City</th><th scope="col">OW</th><th scope="col">ODSP</th><th scope="col">Remove</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </section>
       </div>
       <p class="chart-error" role="status" hidden>This visualization could not load.</p>
     </section>

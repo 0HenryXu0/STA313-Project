@@ -51,14 +51,13 @@ export function drawMapSpike(mark, x, y, height, className) {
   return tip;
 }
 
-export function drawMapCityLabel(mark, city, x, y, tip, { insetText, suffix = "" }) {
+export function drawMapCityLabel(mark, city, x, y, tip, { insetText, suffix = "", position = labelPositions[city] }) {
   if (city === "Thunder Bay") {
-    mark.append("text").attr("x", x + 15).attr("y", (y + tip) / 2).attr("font-size", 11)
+    return mark.append("text").attr("x", x + 15).attr("y", (y + tip) / 2).attr("font-size", 11)
       .text(insetText);
-    return;
   }
 
-  const [labelX, northLabel, anchor] = labelPositions[city];
+  const [labelX, northLabel, anchor] = position;
   const labelY = -northLabel;
   mark.append("line").attr("x1", x).attr("y1", labelY < y ? tip : y)
     .attr("x2", labelX).attr("y2", labelY).attr("stroke", "var(--comparison)");
@@ -69,4 +68,5 @@ export function drawMapCityLabel(mark, city, x, y, tip, { insetText, suffix = ""
   if (splitLabel) {
     label.append("tspan").attr("x", labelX).attr("dy", "1.2em").text("Waterloo");
   }
+  return label;
 }
