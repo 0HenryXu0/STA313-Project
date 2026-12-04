@@ -20,114 +20,151 @@ export async function renderQ2(root, d3, explore) {
   const programs = d3.group(rows.sort((a, b) => a.year - b.year), row => row.program, row => row.city);
   const svg = d3.select(root.querySelector("#q2-trends"));
   const tooltip = createTooltip(root);
-  const percent = value => `${Math.round(value)}%`;
+  const comparisonSelect = root.querySelector("#q2-comparison");
+  const programSelect = root.querySelector("#q2-program");
+  const yearNote = root.querySelector("#q2-year-note");
+  const benchmarkNote = root.querySelector("#q2-benchmark-note");
+  const primaryLegend = root.querySelector(".q2-primary");
+  const comparisonLegend = root.querySelector(".q2-comparison");
+  const cities = [...programs.get("OW").keys()];
+  comparisonSelect.replaceChildren(...cities.map(city => new Option(cityLabel(city), city)));
+  let previousCity = explore.state.city;
+  comparisonSelect.value = previousCity === "Ottawa" ? "Toronto" : "Ottawa";
+
+  const percent = d3.format(".1f");
   const money = d3.format("$,.2f");
   const available = (value, format) => Number.isFinite(value) ? format(value) : "Unavailable";
-  const x = d3.scaleLinear().domain([2006, 2027.5]).range([55, 875]);
-  const y = d3.scaleLinear().domain([0, 260]).range([195, 0]);
+  const left = 62;
+  const right = 830;
+  const top = 22;
+  const bottom = 305;
+  const affordabilityBenchmark = 30;
+  const x = d3.scaleLinear().domain(d3.extent(rows, row => row.year)).range([left, right]);
+  const y = d3.scaleLinear().range([bottom, top]);
   const line = d3.line().defined(row => Number.isFinite(row.share))
     .x(row => x(row.year)).y(row => y(row.share));
-  const nearestYear = d3.bisector(row => row.year).center;
-
-  function details(row) {
-    if (!row) return [cityLabel(explore.state.city), [yearNote.textContent]];
-    return [`${cityLabel(row.city)} · ${row.year} · ${row.program}`, [
-      `Median rent: ${available(row.rent, money)}`,
-      `Monthly benefit: ${available(row.benefit, money)}`,
-      `Rent / benefit: ${available(row.share, percent)}`,
-      `Rent minus benefit: ${available(row.gap, money)}`,
-      `CMHC reliability: ${row.reliability}`,
-      `Benefit rate: ${row.rateStatus}`,
-    ]];
-  }
-
-  function showAtPointer(event, series) {
-    const [position] = d3.pointer(event, svg.node());
-    tooltip.show(event, ...details(series[nearestYear(series, x.invert(position))]));
-  }
-
-  const yearNote = root.querySelector("#q2-year-note");
 
   function draw() {
-    const { city, year } = explore.state;
+    const { city, program, year } = explore.state;
+    const isOdsp = program === "ODSP";
+    benchmarkNote.hidden = !isOdsp;
+    svg.attr("aria-describedby", isOdsp ? benchmarkNote.id : null);
+    if (comparisonSelect.value === city) comparisonSelect.value = previousCity;
+    previousCity = city;
+    for (const option of comparisonSelect.options) option.disabled = option.value === city;
+
+    const comparisonCity = comparisonSelect.value;
     const place = cityLabel(city);
-    const hasReference = Number(year) >= 2006 && Number(year) <= 2025;
-    yearNote.textContent = hasReference
-      ? `Dashed vertical lines mark ${year}.`
-      : `No data for the ${year} reference year. Figure 2 covers 2006–2025.`;
-    svg.attr("aria-label", `Rent compared with social assistance benefits in ${place}. ${yearNote.textContent}`);
+    const comparisonPlace = cityLabel(comparisonCity);
+    const programLabel = programSelect.selectedOptions[0].textContent;
+    primaryLegend.textContent = place;
+    comparisonLegend.textContent = comparisonPlace;
+
+    const byCity = programs.get(program);
+    const selected = [
+      { rows: byCity.get(city), city, color: "var(--accent)", dash: null },
+      { rows: byCity.get(comparisonCity), city: comparisonCity, color: "var(--couples)", dash: "7 4" },
+    ];
+    const context = [...byCity].filter(([name]) => name !== city && name !== comparisonCity)
+      .map(([name, records]) => ({ rows: records, city: name, color: "var(--comparison-light)", muted: true }));
+    const byYear = d3.group(selected.flatMap(trend => trend.rows), row => row.year);
+    const years = d3.sort(byYear.keys());
+    const [firstYear, lastYear] = x.domain();
+    const reference = byYear.get(Number(year));
+    yearNote.textContent = reference
+      ? `The vertical guide marks ${year}.`
+      : `No data for the ${year} reference year. Figure 2 covers ${firstYear}–${lastYear}.`;
+    svg.attr("aria-label", `Rent as a share of ${programLabel} benefits in ${place} and ${comparisonPlace}. ${yearNote.textContent}`);
+
+    const [min, max] = d3.extent([...byCity.values()].flat(), row => row.share);
+    const padding = Math.max((max - min) * 0.1, 2);
+    const lowerBound = isOdsp ? Math.min(min, affordabilityBenchmark) : min;
+    y.domain([Math.max(0, lowerBound - padding), max + padding]).nice(6);
+    const [low, high] = y.domain();
+    const benchmarks = [affordabilityBenchmark, 100].filter(value => value >= low && value <= high);
+
     tooltip.hide();
     svg.selectAll("*").remove();
-    for (const [program, label, offset] of [
-      ["OW", "Ontario Works (OW)", 35],
-      ["ODSP", "Ontario Disability Support Program (ODSP)", 265],
-    ]) {
-      const plot = svg.append("g").attr("transform", `translate(0,${offset})`);
-      plot.append("text").attr("x", x(2006)).attr("y", -12).attr("font-weight", 600).text(label);
-      if (program === "ODSP") {
-        plot.append("rect").attr("x", x(2006)).attr("width", x(2014.5) - x(2006))
-          .attr("height", y(0)).attr("fill", "var(--recession)");
-        plot.append("text").attr("x", x(2006) + 8).attr("y", 18)
-          .attr("font-size", 12).text("2006–2014 rates pending verification");
-      }
+    if (isOdsp) {
+      svg.append("rect").attr("x", left).attr("y", top).attr("width", x(2014.5) - left)
+        .attr("height", bottom - top).attr("fill", "var(--recession)");
+      svg.append("text").attr("x", left + 9).attr("y", top + 18)
+        .attr("font-size", 13).text("2006–2014 rates pending verification");
+    }
 
-      for (const benchmark of [30, 100]) {
-        plot.append("line").attr("x1", x(2006)).attr("x2", x(2025))
-          .attr("y1", y(benchmark)).attr("y2", y(benchmark))
-          .attr("stroke", "var(--muted)").attr("stroke-dasharray", benchmark === 100 ? "6 4" : "2 4");
-      }
+    svg.append("g").attr("transform", `translate(${left},0)`)
+      .call(d3.axisLeft(y).ticks(6).tickSize(left - right).tickFormat(value => `${value}%`))
+      .call(axis => axis.selectAll(".tick line").attr("stroke", "var(--line)"));
+    svg.append("g").attr("transform", `translate(0,${bottom})`)
+      .call(d3.axisBottom(x).tickValues([2006, 2010, 2015, 2020, 2025]).tickFormat(d3.format("d")));
+    svg.append("text").attr("x", (left + right) / 2).attr("y", 349)
+      .attr("text-anchor", "middle").text("Year");
 
-      plot.append("g").attr("transform", `translate(${x(2006)},0)`)
-        .call(d3.axisLeft(y).tickValues([0, 30, 100, 150, 200, 250]).tickFormat(percent));
-      if (program === "ODSP") {
-        plot.append("g").attr("transform", `translate(0,${y(0)})`)
-          .call(d3.axisBottom(x).tickValues([2006, 2010, 2015, 2020, 2025]).tickFormat(d3.format("d")));
-      }
+    svg.selectAll(".q2-benchmark").data(benchmarks).join("line").attr("class", "q2-benchmark")
+      .attr("x1", left).attr("x2", right).attr("y1", value => y(value)).attr("y2", value => y(value))
+      .attr("stroke", "var(--threshold)").attr("stroke-dasharray", "5 4");
+    if (isOdsp) {
+      svg.append("text").attr("x", left + 9).attr("y", y(affordabilityBenchmark) - 7)
+        .attr("fill", "var(--threshold)").attr("font-size", 13).text("30% affordability reference");
+    }
 
-      const byCity = programs.get(program);
-      const selectedSeries = byCity.get(city);
-      const reference = selectedSeries.find(row => row.year === Number(year));
-      if (reference) {
-        plot.append("line").attr("class", "year-guide").attr("x1", x(reference.year))
-          .attr("x2", x(reference.year)).attr("y1", 0).attr("y2", y(0));
-      }
+    if (reference) {
+      svg.append("line").attr("class", "year-guide").attr("x1", x(Number(year)))
+        .attr("x2", x(Number(year))).attr("y1", top).attr("y2", bottom);
+    }
 
-      const hitArea = plot.append("rect").datum(reference ?? null)
-        .attr("x", x(2006)).attr("width", x(2025) - x(2006)).attr("height", y(0)).attr("fill", "transparent")
-        .attr("aria-label", row => details(row).flat().join(". "));
-      interactiveMark(hitArea, tooltip, details);
-      hitArea.on("pointerenter pointermove click", event => showAtPointer(event, selectedSeries));
+    function details(records) {
+      if (!records) return [`${place} and ${comparisonPlace} · ${programLabel}`, [yearNote.textContent]];
+      return [`${records[0].year} · ${programLabel}`, records.flatMap(row => [
+        `${cityLabel(row.city)} · Rent / benefit: ${available(row.share, value => `${percent(value)}%`)}`,
+        `Median rent: ${available(row.rent, money)} · Benefit: ${available(row.benefit, money)}`,
+        `Rent minus benefit: ${available(row.gap, money)}`,
+        `CMHC reliability: ${row.reliability} · Benefit rate: ${row.rateStatus}`,
+      ])];
+    }
 
-      for (const [name, series] of [...byCity].sort(([a], [b]) => Number(a === city) - Number(b === city))) {
-        const selected = name === city;
-        const trace = line(series);
-        plot.append("path").attr("d", trace).attr("class", "city-line")
-          .classed("city-line-selected", selected).attr("pointer-events", "none")
-          .attr("fill", "none").attr("stroke", selected ? "var(--accent)" : "var(--comparison-light)")
-          .attr("stroke-width", selected ? 3 : 1.25);
-        plot.append("path").datum(series).attr("d", trace).attr("class", "city-trace")
-          .attr("fill", "none").attr("stroke", "transparent").attr("stroke-width", 9)
-          .on("pointerenter pointermove", showAtPointer).on("pointerleave", tooltip.hide)
-          .on("click", () => explore.selectCity(name));
-      }
+    function pointerYear(event) {
+      const [position] = d3.pointer(event, svg.node());
+      return years[d3.bisectCenter(years, x.invert(position))];
+    }
 
-      const latest = selectedSeries.at(-1);
-      if (Number.isFinite(latest.share)) {
-        plot.append("text").attr("x", x(latest.year) + 9).attr("y", y(latest.share))
-          .attr("dy", ".35em").attr("fill", "var(--accent)").attr("font-weight", 600)
-          .text(percent(latest.share));
-      }
-      for (const row of new Set([latest, reference])) {
-        if (!row || !Number.isFinite(row.share)) continue;
-        const dot = plot.append("circle").datum(row).attr("cx", x(row.year)).attr("cy", y(row.share))
-          .attr("r", 4.5).attr("fill", "var(--accent)").attr("stroke", "var(--background)")
-          .attr("aria-label", details(row).flat().join(". "));
-        interactiveMark(dot, tooltip, details);
+    function showComparison(event) {
+      tooltip.show(event, ...details(byYear.get(pointerYear(event))));
+    }
+
+    const hitArea = svg.append("rect").datum(reference ?? null)
+      .attr("x", left).attr("y", top).attr("width", right - left).attr("height", bottom - top)
+      .attr("fill", "transparent").attr("aria-label", records => details(records).flat().join(". "));
+    interactiveMark(hitArea, tooltip, details);
+    hitArea.on("pointerenter pointermove click", showComparison);
+
+    for (const trend of [...context, ...selected]) {
+      const path = line(trend.rows);
+      svg.append("path").attr("class", "q2-series").attr("data-city", trend.city)
+        .attr("d", path).attr("fill", "none").attr("pointer-events", "none").attr("stroke", trend.color)
+        .attr("stroke-width", trend.muted ? 1.25 : 2.75).attr("stroke-dasharray", trend.dash ?? null);
+      const trace = svg.append("path").attr("class", "q2-trace").classed("q2-context-trace", !!trend.muted)
+        .attr("data-city", trend.city).attr("d", path).attr("fill", "none")
+        .attr("stroke", "transparent").attr("stroke-width", trend.muted ? 8 : 10)
+        .on("pointerleave", tooltip.hide);
+      if (trend.muted) {
+        trace.on("pointerenter pointermove", event => {
+          const hoveredYear = pointerYear(event);
+          const row = trend.rows.find(record => record.year === hoveredYear);
+          tooltip.show(event, ...details([row]));
+        }).on("click", () => explore.selectCity(trend.city));
+      } else {
+        trace.on("pointerenter pointermove click", showComparison);
+        const point = trend.rows.find(row => row.year === Number(year));
+        if (point && Number.isFinite(point.share)) {
+          svg.append("circle").attr("cx", x(point.year)).attr("cy", y(point.share))
+            .attr("r", 4.5).attr("fill", trend.color).attr("stroke", "var(--background)")
+            .attr("pointer-events", "none");
+        }
       }
     }
-    svg.append("text").attr("x", (x(2006) + x(2025)) / 2).attr("y", 507)
-      .attr("text-anchor", "middle").text("Year");
   }
 
-  explore.subscribe(["city", "year"], draw);
+  comparisonSelect.addEventListener("change", draw);
+  explore.subscribe(["city", "program", "year"], draw);
 }

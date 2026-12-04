@@ -35,7 +35,7 @@
     <section class="visualization" id="explore" aria-labelledby="explore-title">
       <h2 id="explore-title">Explore the figures</h2>
       <p>Choose a city to follow it across the figures. The household menu updates Figures 3 and 4,
-        and the program menu sets the budget in Figure 4.</p>
+        and the program menu updates Figures 2 and 4.</p>
       <div class="chart-controls">
         <div class="field">
           <label for="explore-city">City</label>
@@ -105,14 +105,26 @@
           <select id="q2-city" data-filter="city"></select>
         </div>
         <div class="field">
+          <label for="q2-comparison">Comparison city</label>
+          <select id="q2-comparison"></select>
+        </div>
+        <div class="field">
+          <label for="q2-program">Benefit program</label>
+          <select id="q2-program" data-filter="program"></select>
+        </div>
+        <div class="field">
           <label for="q2-year">Reference year</label>
           <select id="q2-year" data-filter="year"></select>
         </div>
       </div>
-      <div class="chart-scroll"><svg id="q2-trends" role="group" aria-label="Historical rent as a percentage of Ontario Works and ODSP benefits" viewBox="0 0 900 525"></svg></div>
-      <p id="q2-year-note" class="source" role="status">Dashed vertical lines mark 2025.</p>
-      <p>Choose a city from the menu or select its line. Hover along the chart for annual values.
-        At 100%, rent equals the full benefit. The 30% line is a reference benchmark.</p>
+      <div class="q2-legend">
+        <span class="q2-primary"></span>
+        <span class="q2-comparison"></span>
+      </div>
+      <div class="chart-scroll"><svg id="q2-trends" role="group" aria-label="Historical rent as a percentage of the selected benefit" viewBox="0 0 860 365"></svg></div>
+      <p id="q2-benchmark-note" hidden><strong>Why 30%?</strong> Statistics Canada uses 30% of before-tax household income as the cutoff for affordable shelter costs. The line here shows 30% of the ODSP core benefit as a point of reference. <a href="https://www.statcan.gc.ca/hub-carrefour/quality-life-qualite-vie/prosperite-prosperite/housing-logement-eng.htm">Statistics Canada’s affordability definition</a></p>
+      <p id="q2-year-note" class="source" role="status">The vertical guide marks 2025.</p>
+      <p>Hover or tap the chart to compare the two highlighted cities. Hover over a gray line for that city's values and select it to change the main city. At 100%, rent equals the full benefit.</p>
       <p class="source">Sources: CMHC rental data, ISAC rate sheets and City of Toronto historical OW rates.</p>
       <p class="chart-error" role="status" hidden>This visualization could not load.</p>
     </section>

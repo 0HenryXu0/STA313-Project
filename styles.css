@@ -267,8 +267,39 @@ a:hover {
 }
 
 .q2 .chart-scroll > svg {
-  min-width: 44rem;
   max-width: 62rem;
+}
+
+.q2-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  margin: .75rem 0 .25rem;
+}
+
+.q2-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.q2-legend span::before {
+  content: "";
+  flex: 0 0 1.75rem;
+  border-top: 3px solid var(--accent);
+}
+
+.q2-legend .q2-comparison::before {
+  border-top: 3px dashed var(--couples);
+}
+
+.q2-context-trace {
+  cursor: pointer;
+}
+
+.q2-series:has(+ .q2-context-trace:hover) {
+  stroke: var(--comparison);
+  stroke-width: 2.5;
 }
 
 .year-guide {
@@ -278,18 +309,8 @@ a:hover {
   opacity: .55;
 }
 
-.interactive-mark[role="button"], .city-trace {
+.interactive-mark[role="button"] {
   cursor: pointer;
-}
-
-.q2 .city-line:has(+ .city-trace:hover) {
-  stroke: var(--comparison);
-  stroke-width: 2.5;
-}
-
-.q2 .city-line-selected:has(+ .city-trace:hover) {
-  stroke: var(--accent-hover);
-  stroke-width: 3.5;
 }
 
 .interactive-mark[role="img"] {
