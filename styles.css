@@ -24,9 +24,6 @@
   --map-water: #e2f0f4;
   --map-land: #f2f2f2;
   --map-border: #999;
-  --tooltip-background: var(--navy);
-  --tooltip-text: #fff;
-  --tooltip-muted: #e2f0f4;
   --font: Lato, system-ui, sans-serif;
 }
 
@@ -529,13 +526,38 @@ svg text.interactive-mark:focus-visible {
 .chart-tooltip {
   position: fixed;
   z-index: 30;
-  max-width: min(18rem, calc(100% - 1rem));
-  padding: .5rem .75rem;
-  background: var(--tooltip-background);
-  color: var(--tooltip-text);
+  width: max-content;
+  max-width: min(22rem, calc(100% - 1rem));
+  padding: .625rem .875rem .75rem;
+  border: 1px solid #cbd5df;
+  border-radius: .625rem;
+  background: var(--background);
+  box-shadow: 0 6px 20px rgb(38 55 74 / 16%), 0 2px 4px rgb(38 55 74 / 8%);
+  color: var(--muted);
   font-size: .875rem;
+  font-variant-numeric: tabular-nums;
   line-height: 1.5;
   pointer-events: none;
+}
+
+.chart-tooltip > strong {
+  display: block;
+  color: var(--navy);
+  font-size: .9375rem;
+}
+
+.chart-tooltip > strong:not(:last-child) {
+  margin-bottom: .5rem;
+  padding-bottom: .375rem;
+  border-bottom: 1px solid #dce4ec;
+}
+
+.chart-tooltip > div + div {
+  margin-top: .625rem;
+}
+
+.chart-tooltip b {
+  color: var(--accent-hover);
 }
 
 .q3 .error-state {

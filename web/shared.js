@@ -31,7 +31,38 @@ export function createTooltip(root) {
     title.textContent = heading;
     element.replaceChildren(title, ...lines.map(line => {
       const detail = document.createElement("div");
-      detail.textContent = line;
+      const parts = line.split(" · ");
+      for (const [index, part] of parts.entries()) {
+        if (index) detail.append(" · ");
+        const field = part.match(/^([^:]+:)( )(.*)$/) ??
+          part.match(/^(Rent|Benefit)( )(\$.*)$/);
+        if (!field) {
+          const rate = part.match(/^([+−-]?\d+(?:\.\d+)?%)(.*)$/);
+          if (rate) {
+            const value = document.createElement("b");
+            value.textContent = rate[1];
+            detail.append(value, rate[2]);
+          } else if (index === 0 && parts.length > 1) {
+            const label = document.createElement("strong");
+            label.textContent = part;
+            detail.append(label);
+          } else {
+            detail.append(part);
+          }
+          continue;
+        }
+        const [, labelText, space, valueText] = field;
+        const label = document.createElement("strong");
+        label.textContent = labelText;
+        detail.append(label, space);
+        if (/^[+−-]?\$?\d/.test(valueText)) {
+          const value = document.createElement("b");
+          value.textContent = valueText;
+          detail.append(value);
+        } else {
+          detail.append(valueText);
+        }
+      }
       return detail;
     }));
     element.hidden = false;
@@ -41,7 +72,9 @@ export function createTooltip(root) {
     const y = event.clientY || anchor.top;
     const { width, height } = element.getBoundingClientRect();
     element.style.left = `${Math.max(8, Math.min(x + 13, window.innerWidth - width - 8))}px`;
-    element.style.top = `${Math.max(8, y + height + 21 > window.innerHeight ? y - height - 13 : y + 13)}px`;
+    const above = y - height - 13;
+    const top = y + height + 21 > window.innerHeight && above >= 8 ? above : y + 13;
+    element.style.top = `${Math.max(8, Math.min(top, window.innerHeight - height - 8))}px`;
   }
 
   window.addEventListener("scroll", hide, { capture: true, passive: true });
