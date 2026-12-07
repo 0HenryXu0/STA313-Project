@@ -24,6 +24,8 @@ export async function renderQ1(root, d3, explore) {
   const tooltip = createTooltip(root);
   const buttons = [...root.querySelectorAll("[data-measure]")];
   const description = root.querySelector("#q1-description");
+  const monthSelect = root.querySelector("#q1-month");
+  const monthName = month => monthSelect.querySelector(`option[value="${month}"]`).textContent;
 
   function parseRow(row) {
     const city = row.cma?.replaceAll("--", "-");
@@ -52,9 +54,10 @@ export async function renderQ1(root, d3, explore) {
     const { area, year } = explore.state;
     const place = area ? cityLabel(area) : "Ontario";
     const isShare = measure === "share";
+    const month = monthSelect.value;
     const measureLabel = isShare ? "Share of social assistance cases" : "Social assistance case counts";
     const programs = byArea.get(area);
-    description.textContent = `Cases by family type, quarterly, 2003-${year}. Labels show the changes from Sep 2003 to Sept 2025. Panels have their own scales.`;
+    description.textContent = `Cases by family type, quarterly, 2003-2025. Labels show the changes from Sep 2003 to Sept 2025. The marked quarter is ${monthName(month)} ${year}. Panels have their own scales.`;
     for (const button of buttons) {
       button.setAttribute("aria-pressed", String(button.dataset.measure === measure));
     }
@@ -88,11 +91,11 @@ export async function renderQ1(root, d3, explore) {
       })).sort((a, b) => a.date - b.date);
       const inYear = quarters.filter(quarter => quarter.key.startsWith(year) &&
         quarter.records.some(row => Number.isFinite(row[measure])));
-      const reference = inYear.find(quarter => quarter.key.endsWith("09-01")) ?? inYear.at(-1);
+      const reference = inYear.find(quarter => quarter.key.endsWith(`-${month}-01`));
       const referenceLabel = reference ? dateLabel(reference.date) : "";
       const referenceStatus = reference
         ? `Reference quarter is ${referenceLabel}.`
-        : `No data for the ${year} reference year.`;
+        : `No data for ${monthName(month)} ${year}.`;
       svg.attr("aria-label", `${programName}. ${measureLabel} by family type in ${place}. ${referenceStatus}`);
       if (reference) {
         svg.append("line").attr("class", "year-guide")
@@ -157,5 +160,6 @@ export async function renderQ1(root, d3, explore) {
       draw();
     });
   }
+  monthSelect.addEventListener("change", draw);
   explore.subscribe(["area", "year"], draw);
 }
