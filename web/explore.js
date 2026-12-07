@@ -15,7 +15,7 @@ const options = {
     ["Couple - 2 children", "Couple + 2 children · 3+ bedrooms"],
   ],
   program: [["OW", "Ontario Works"], ["ODSP", "ODSP"]],
-  year: Array.from({ length: 24 }, (_, i) => [String(2003 + i), String(2003 + i)]),
+  year: Array.from({ length: 23 }, (_, i) => [String(2003 + i), String(2003 + i)]),
 };
 
 export function createExplore(root) {

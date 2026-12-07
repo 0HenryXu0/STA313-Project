@@ -235,8 +235,15 @@ function drawDotPlot(svg, d3, cities, bind) {
   rows.filter(city => !Number.isFinite(city.OW.burden)).append("text")
     .attr("x", left + 8).attr("y", 22).attr("font-size", 14).text("Rent unavailable");
 
-  const dots = rows.selectAll("circle").data(city => programs.map((program, i) => ({
-    city, program, cy: i === 0 ? 10 : 25,
+  const rowCenter = 17;
+  rows.filter(city => programs.every(program => Number.isFinite(city[program].burden)))
+    .append("line").attr("class", "q3-gap").attr("aria-hidden", "true")
+    .attr("x1", city => x(city.OW.burden)).attr("x2", city => x(city.ODSP.burden))
+    .attr("y1", rowCenter).attr("y2", rowCenter)
+    .attr("stroke", "var(--muted)").attr("stroke-opacity", .45).attr("stroke-width", 1.5);
+
+  const dots = rows.selectAll("circle").data(city => programs.map(program => ({
+    city, program, cy: rowCenter,
   })).filter(({ program }) => Number.isFinite(city[program].burden))).join("circle")
     .attr("cx", ({ city, program }) => x(city[program].burden)).attr("cy", dot => dot.cy)
     .attr("r", 5).attr("fill", ({ program }) => programColor(program))
