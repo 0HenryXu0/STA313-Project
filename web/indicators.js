@@ -130,9 +130,17 @@ function dockOnScroll(tiles, dock) {
   }
 
   const toggle = dock.querySelector(".dock-change");
+  const menu = dock.querySelector(".dock-controls");
   function setOpen(open) {
     dock.classList.toggle("is-open", open);
     toggle.setAttribute("aria-expanded", String(open));
+    if (open && dock.classList.contains("dock-bar")) {
+      // Line the menu's right edge up with the button's, keeping it on screen.
+      const bar = dock.getBoundingClientRect();
+      const button = toggle.getBoundingClientRect();
+      const right = Math.min(bar.right - button.right, bar.width - menu.offsetWidth - 8);
+      dock.style.setProperty("--menu-right", `${Math.max(8, right)}px`);
+    }
   }
   toggle.addEventListener("click", () => setOpen(!dock.classList.contains("is-open")));
   document.addEventListener("click", event => {
