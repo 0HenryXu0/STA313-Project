@@ -58,9 +58,15 @@ export async function renderIndicators(root, d3, explore) {
       note: tile.querySelector(".indicator-note"),
     }]));
 
+  const dock = root.querySelector("#indicator-dock");
+  const dockCaption = dock.querySelector(".dock-caption");
+  const dockValues = Object.fromEntries([...dock.querySelectorAll("[data-dock]")]
+    .map(item => [item.dataset.dock, item.querySelector("dd")]));
+
   function set(name, value, note) {
     tiles[name].value.textContent = value;
     tiles[name].note.textContent = note;
+    dockValues[name].textContent = value;
   }
 
   function draw() {
@@ -71,6 +77,7 @@ export async function renderIndicators(root, d3, explore) {
     const row = budgetIndex.get(city)?.get(household)?.get(program);
     const cases = caseIndex.get(city)?.get(program)?.get(family.key);
     caption.textContent = `${place} · ${family.household} · ${program === "OW" ? "Ontario Works" : "ODSP"}`;
+    dockCaption.textContent = `${place} · ${family.label[0].toUpperCase()}${family.label.slice(1, -1)} · ${program}`;
 
     if (cases && Number.isFinite(cases.cases)) {
       set("cases", count(cases.cases),
@@ -104,4 +111,40 @@ export async function renderIndicators(root, d3, explore) {
   }
 
   explore.subscribe(["city", "household", "program"], draw);
+  dockOnScroll(root.querySelector(".key-indicators"), dock);
+}
+
+// Once the full tiles scroll out of view, show a compact copy that stays on screen:
+// a rail in the left margin when there is room for it, otherwise a bar along the top.
+function dockOnScroll(tiles, dock) {
+  const content = document.querySelector("main");
+  const railWidth = 232;
+
+  function layout() {
+    const margin = content.getBoundingClientRect().left;
+    const rail = margin >= railWidth + 24;
+    dock.classList.toggle("dock-rail", rail);
+    dock.classList.toggle("dock-bar", !rail);
+    dock.style.setProperty("--dock-width", `${Math.min(margin - 24, 260)}px`);
+  }
+
+  function show(visible) {
+    dock.classList.toggle("is-visible", visible);
+    dock.inert = !visible;
+  }
+
+  let queued = false;
+  function update() {
+    queued = false;
+    show(tiles.getBoundingClientRect().bottom < 0);
+  }
+  function queue() {
+    if (!queued) requestAnimationFrame(update);
+    queued = true;
+  }
+
+  layout();
+  update();
+  window.addEventListener("resize", () => { layout(); queue(); });
+  window.addEventListener("scroll", queue, { passive: true });
 }
