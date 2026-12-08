@@ -274,6 +274,12 @@ svg text.interactive-mark:focus-visible {
   font-family: var(--font);
 }
 
+.visualization .axis-title {
+  fill: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+
 .visualization .chart-scroll {
   overflow-x: auto;
 }

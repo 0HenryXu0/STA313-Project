@@ -202,7 +202,7 @@ function drawDotPlot(svg, d3, cities, bind) {
 
   const width = 1120;
   const left = 230, right = 48;
-  const top = 53, rowH = 35, bottom = 25;
+  const top = 61, rowH = 35, bottom = 25;
   const height = top + cities.length * rowH + bottom;
   const maxValue = d3.max(cities.flatMap(city => [city.OW.burden, city.ODSP.burden]));
   const domainMax = Math.max(250, Math.ceil(maxValue / 50) * 50);
@@ -228,6 +228,9 @@ function drawDotPlot(svg, d3, cities, bind) {
     .call(axis => axis.select(".domain").remove())
     .call(axis => axis.selectAll("text").attr("font-size", 14)
       .attr("fill", value => value === 100 ? "var(--threshold)" : "var(--muted)").attr("dy", -3));
+  svg.append("text").attr("class", "axis-title").attr("x", (left + width - right) / 2)
+    .attr("y", 20).attr("text-anchor", "middle").text("Rent as a share of benefits (%)");
+  svg.append("text").attr("class", "axis-title").attr("x", 9).attr("y", 20).text("City");
 
   const labels = rows.append("text").attr("class", "city-name").attr("x", 9).attr("y", 22)
     .attr("font-size", 14).attr("font-weight", 700).text(city => cityLabel(city.key));

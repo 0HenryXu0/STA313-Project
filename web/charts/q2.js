@@ -34,7 +34,7 @@ export async function renderQ2(root, d3, explore) {
   const percent = d3.format(".1f");
   const money = d3.format("$,.2f");
   const available = (value, format) => Number.isFinite(value) ? format(value) : "Unavailable";
-  const left = 62;
+  const left = 70;
   const right = 830;
   const top = 22;
   const bottom = 305;
@@ -97,8 +97,11 @@ export async function renderQ2(root, d3, explore) {
       .call(axis => axis.selectAll(".tick line").attr("stroke", "var(--line)"));
     svg.append("g").attr("transform", `translate(0,${bottom})`)
       .call(d3.axisBottom(x).tickValues([2006, 2010, 2015, 2020, 2025]).tickFormat(d3.format("d")));
-    svg.append("text").attr("x", (left + right) / 2).attr("y", 349)
+    svg.append("text").attr("class", "axis-title").attr("x", (left + right) / 2).attr("y", 349)
       .attr("text-anchor", "middle").text("Year");
+    svg.append("text").attr("class", "axis-title")
+      .attr("transform", `translate(14,${(top + bottom) / 2}) rotate(-90)`)
+      .attr("text-anchor", "middle").text("Rent as a share of benefits (%)");
 
     svg.selectAll(".q2-benchmark").data(benchmarks).join("line").attr("class", "q2-benchmark")
       .attr("x1", left).attr("x2", right).attr("y1", value => y(value)).attr("y2", value => y(value))

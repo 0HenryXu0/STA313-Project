@@ -129,13 +129,18 @@ function waterfall(svg, d3, row, money, domain, tooltip) {
     { name: "Other essentials", start: afterRent, end: balance, color: "var(--essentials)" },
     { name: "Shortfall", start: 0, end: balance, color: "var(--shortfall)" },
   ];
-  const x = d3.scaleBand(steps.map(step => step.name), [66, 500]).padding(0.27);
+  const left = 84, right = 500;
+  const x = d3.scaleBand(steps.map(step => step.name), [left, right]).padding(0.27);
   const y = d3.scaleLinear().domain(domain).nice().range([366, 18]);
 
-  svg.append("g").attr("transform", "translate(66,0)")
+  svg.append("g").attr("transform", `translate(${left},0)`)
     .call(d3.axisLeft(y).ticks(6).tickFormat(money));
   svg.append("g").attr("transform", "translate(0,366)").call(d3.axisBottom(x).tickSize(0));
-  svg.append("line").attr("x1", 66).attr("x2", 500)
+  svg.append("text").attr("class", "axis-title").attr("x", (left + right) / 2).attr("y", 408)
+    .attr("text-anchor", "middle").text("Budget step");
+  svg.append("text").attr("class", "axis-title").attr("transform", "translate(14,192) rotate(-90)")
+    .attr("text-anchor", "middle").text("Monthly balance (CAD)");
+  svg.append("line").attr("x1", left).attr("x2", right)
     .attr("y1", y(0)).attr("y2", y(0)).attr("stroke", "var(--comparison)").attr("stroke-dasharray", "4 4");
 
   svg.selectAll(".connector").data(steps.slice(0, 2)).join("line").attr("class", "connector")
@@ -163,9 +168,13 @@ function waterfall(svg, d3, row, money, domain, tooltip) {
 function ranking(svg, d3, rows, maxShortfall, money, displayShortfall, bind) {
   svg.selectAll("*").remove();
   const x = d3.scaleLinear().domain([0, maxShortfall]).range([181, 505]);
-  const y = d3.scaleBand(rows.map(row => row.city), [12, 408]).paddingInner(0.2);
+  const y = d3.scaleBand(rows.map(row => row.city), [35, 408]).paddingInner(0.2);
 
   svg.append("g").attr("transform", "translate(0,414)").call(d3.axisBottom(x).ticks(4).tickFormat(money));
+  svg.append("text").attr("class", "axis-title").attr("x", (181 + 505) / 2).attr("y", 453)
+    .attr("text-anchor", "middle").text("Monthly shortfall (CAD)");
+  svg.append("text").attr("class", "axis-title").attr("x", x(0) - 7).attr("y", 17)
+    .attr("text-anchor", "end").text("City");
   const choices = svg.append("g").selectAll("g").data(rows).join("g")
     .attr("class", "city-choice").attr("transform", row => `translate(0,${y(row.city)})`);
   choices.append("rect").attr("class", "rank-target").attr("width", 570).attr("height", y.bandwidth());

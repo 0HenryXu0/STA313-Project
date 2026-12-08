@@ -45,7 +45,8 @@ export async function renderQ1(root, d3, explore) {
     cleanedCsv(d3, "Q1/cma_family_long.csv", parseRow),
   ]);
   const byArea = d3.group([...province, ...metros], row => row.city, row => row.program);
-  const x = d3.scaleUtc().domain(d3.extent(province, row => row.date)).range([60, 406]);
+  const left = 68, right = 406;
+  const x = d3.scaleUtc().domain(d3.extent(province, row => row.date)).range([left, right]);
   const nearestQuarter = d3.bisector(row => row.date).center;
   let measure = "count";
 
@@ -80,11 +81,15 @@ export async function renderQ1(root, d3, explore) {
           .attr("text-anchor", "middle").attr("font-size", 11).text(name);
       }
 
-      svg.append("g").attr("transform", "translate(60,0)")
-        .call(d3.axisLeft(y).ticks(5).tickSize(-346).tickFormat(isShare ? value => `${value}%` : formatCount))
+      svg.append("g").attr("transform", `translate(${left},0)`)
+        .call(d3.axisLeft(y).ticks(5).tickSize(left - right).tickFormat(isShare ? value => `${value}%` : formatCount))
         .call(axis => axis.selectAll(".tick line").attr("stroke", "var(--line)"));
       svg.append("g").attr("transform", "translate(0,252)")
         .call(d3.axisBottom(x).ticks(d3.utcYear.every(5)).tickFormat(d3.utcFormat("%Y")));
+      svg.append("text").attr("class", "axis-title").attr("x", (left + right) / 2).attr("y", 290)
+        .attr("text-anchor", "middle").text("Year");
+      svg.append("text").attr("class", "axis-title").attr("transform", "translate(12,139) rotate(-90)")
+        .attr("text-anchor", "middle").text(isShare ? "Share of cases (%)" : "Number of cases");
 
       const quarters = d3.groups(rows, row => row.dateKey).map(([key, records]) => ({
         key, date: records[0].date, records,
@@ -143,7 +148,7 @@ export async function renderQ1(root, d3, explore) {
       }
 
       const hitArea = svg.append("rect").datum(reference ?? null)
-        .attr("x", 60).attr("y", 26).attr("width", 346).attr("height", 226).attr("fill", "transparent")
+        .attr("x", left).attr("y", 26).attr("width", right - left).attr("height", 226).attr("fill", "transparent")
         .attr("aria-label", quarter => details(quarter).flat().join(". "));
       interactiveMark(hitArea, tooltip, details);
       hitArea.on("pointerenter pointermove click", event => {
