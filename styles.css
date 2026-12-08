@@ -397,11 +397,13 @@ svg text.interactive-mark:focus-visible {
   font-weight: 700;
 }
 
-#explore nav {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: .5rem;
+#explore nav ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+#explore nav li + li {
+  margin-top: .5rem;
 }
 
 .source, .visualization small {
