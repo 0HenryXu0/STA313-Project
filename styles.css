@@ -44,11 +44,9 @@ h1, h2, h3 {
   font-family: var(--font);
   font-weight: 700;
   line-height: 1.2;
-  text-wrap: balance;
 }
 
 h1 {
-  max-width: 58rem;
   font-size: clamp(2rem, 4vw, 2.5625rem);
 }
 
@@ -70,7 +68,6 @@ h3 {
 }
 
 p {
-  max-width: 68ch;
   margin: .75rem 0 1rem;
 }
 
@@ -144,7 +141,6 @@ svg text.interactive-mark:focus-visible {
 }
 
 .page-intro p {
-  max-width: 64ch;
   margin: 1rem 0 1.5rem;
   font-size: clamp(1.125rem, 2vw, 1.25rem);
 }
@@ -410,6 +406,10 @@ svg text.interactive-mark:focus-visible {
   margin: .25rem 0 1rem;
 }
 
+.indicator-grid + .source {
+  margin-top: 1rem;
+}
+
 .indicator-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -639,7 +639,6 @@ svg text.interactive-mark:focus-visible {
 }
 
 .source {
-  max-width: 85ch;
   margin-bottom: 0;
 }
 
