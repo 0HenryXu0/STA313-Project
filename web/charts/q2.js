@@ -45,7 +45,7 @@ export async function renderQ2(root, d3, explore) {
     .x(row => x(row.year)).y(row => y(row.share));
 
   function draw() {
-    const { city, program, year } = explore.state;
+    const { city, program, rentYear: year } = explore.state;
     const isOdsp = program === "ODSP";
     benchmarkNote.hidden = !isOdsp;
     svg.attr("aria-describedby", isOdsp ? benchmarkNote.id : null);
@@ -169,5 +169,5 @@ export async function renderQ2(root, d3, explore) {
   }
 
   comparisonSelect.addEventListener("change", draw);
-  explore.subscribe(["city", "program", "year"], draw);
+  explore.subscribe(["city", "program", "rentYear"], draw);
 }

@@ -34,27 +34,17 @@
     </nav>
     <section class="visualization" id="explore" aria-labelledby="explore-title">
       <h2 id="explore-title">Explore the figures</h2>
-      <p>Choose a city to follow it across the figures. The household menu updates Figures 3 and 4,
-        and the program menu updates Figures 2 and 4.</p>
+      <p>Choose a city to follow it across the figures. The benefit program menu updates Figures 2 and 4.</p>
       <div class="chart-controls">
         <div class="field">
           <label for="explore-city">City</label>
           <select id="explore-city" data-filter="city"></select>
         </div>
         <div class="field">
-          <label for="explore-household">Household type</label>
-          <select id="explore-household" data-filter="household"></select>
-        </div>
-        <div class="field">
           <label for="explore-program">Benefit program</label>
           <select id="explore-program" data-filter="program"></select>
         </div>
-        <div class="field">
-          <label for="explore-year">Reference year</label>
-          <select id="explore-year" data-filter="year"></select>
-        </div>
       </div>
-      <p>The reference year marks a point in Figures 1 and 2 where data are available. Figures 3 and 4 show 2025.</p>
       <nav aria-label="Explore figures">
         <a href="#q1">Figure 1</a>
         <a href="#q2">Figure 2</a>
@@ -107,7 +97,7 @@
     </section>
     <section class="visualization q2" id="q2" aria-labelledby="q2-title">
       <h2 id="q2-title">Since 2006, how has median rent changed compared with what a single person on OW or ODSP receives?</h2>
-      <p>October median one-bedroom rent as a percentage of the maximum monthly core benefit.</p>
+      <p>October median one-bedroom rent as a percentage of the maximum monthly core benefit. Data for 2003–2005 are unavailable due to data availability constraints.</p>
       <div class="chart-controls">
         <div class="field">
           <label for="q2-city">City</label>
@@ -123,7 +113,7 @@
         </div>
         <div class="field">
           <label for="q2-year">Reference year</label>
-          <select id="q2-year" data-filter="year"></select>
+          <select id="q2-year" data-filter="rentYear"></select>
         </div>
       </div>
       <div class="q2-legend">

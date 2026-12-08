@@ -6,20 +6,25 @@ const cities = [
 
 export const cityLabel = city => city === "Ottawa" ? "Ottawa–Gatineau" : city.replaceAll("-", "–");
 
+const yearOptions = firstYear => Array.from({ length: 2025 - firstYear + 1 }, (_, i) => {
+  const year = String(firstYear + i);
+  return [year, year];
+});
+
 const options = {
   city: cities.map(city => [city, cityLabel(city)]),
   household: [
-    ["", "Figure defaults"],
     ["Single", "Single adult · 1 bedroom"],
     ["Single parent - 1 child", "Single parent + 1 child · 2 bedrooms"],
     ["Couple - 2 children", "Couple + 2 children · 3+ bedrooms"],
   ],
   program: [["OW", "Ontario Works"], ["ODSP", "ODSP"]],
-  year: Array.from({ length: 23 }, (_, i) => [String(2003 + i), String(2003 + i)]),
+  year: yearOptions(2003),
+  rentYear: yearOptions(2006),
 };
 
 export function createExplore(root) {
-  const state = { city: "Toronto", area: "", household: "", program: "OW", year: "2025" };
+  const state = { city: "Toronto", area: "", household: "", program: "OW", year: "2025", rentYear: "2025" };
   const subscribers = [];
 
   function update(values) {
@@ -44,7 +49,7 @@ export function createExplore(root) {
     const { filter, default: fallback, province } = select.dataset;
     const isArea = province !== undefined;
     const key = isArea ? "area" : filter;
-    const choices = options[filter].filter(([value]) => value || !fallback);
+    const choices = [...options[filter]];
     if (isArea) choices.unshift(["", "Ontario"]);
     select.replaceChildren(...choices.map(([value, label]) => new Option(label, value)));
     subscribe([key], () => { select.value = state[key] || fallback || ""; });
