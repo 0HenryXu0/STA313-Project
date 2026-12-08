@@ -36,22 +36,56 @@
     </nav>
     <section class="visualization" id="explore" aria-labelledby="explore-title">
       <h2 id="explore-title">Explore the figures</h2>
-      <p>Choose a city to follow it across the figures. The benefit program menu updates Figures 2 and 4.</p>
+      <p>Choose a city, household and benefit program to see its key indicators, then follow the city across the figures. The household menu also updates Figures 3 and 4, and the program menu updates Figures 2 and 4.</p>
       <div class="chart-controls">
         <div class="field">
           <label for="explore-city">City</label>
           <select id="explore-city" data-filter="city"></select>
         </div>
         <div class="field">
+          <label for="explore-household">Household type</label>
+          <select id="explore-household" data-filter="household" data-default="Single"></select>
+        </div>
+        <div class="field">
           <label for="explore-program">Benefit program</label>
           <select id="explore-program" data-filter="program"></select>
         </div>
       </div>
+      <div class="key-indicators" aria-labelledby="indicators-title">
+        <h3 id="indicators-title">Key indicators</h3>
+        <p id="indicators-caption" class="source" role="status"></p>
+        <ul class="indicator-grid">
+          <li data-indicator="cases">
+            <a href="#q1">Who receives assistance</a>
+            <span class="indicator-value"></span>
+            <span class="indicator-note"></span>
+          </li>
+          <li data-indicator="benefit">
+            <a href="#q2">Monthly benefit</a>
+            <span class="indicator-value"></span>
+            <span class="indicator-note"></span>
+          </li>
+          <li data-indicator="burden">
+            <a href="#q3">Rent burden</a>
+            <span class="indicator-value"></span>
+            <span class="indicator-note"></span>
+          </li>
+          <li data-indicator="shortfall">
+            <a href="#q4">Monthly shortfall</a>
+            <span class="indicator-value"></span>
+            <span class="indicator-note"></span>
+          </li>
+        </ul>
+        <p class="source">2025 figures. Cases: Ontario Data Catalogue (September 2025). Rent: CMHC October median rent. Benefits: July 2025 maximum core rates. Living costs: Market Basket Measure estimates.</p>
+        <p class="indicators-error" role="status" hidden>The key indicators could not load.</p>
+      </div>
       <nav aria-label="Explore figures">
-        <a href="#q1">Figure 1</a>
-        <a href="#q2">Figure 2</a>
-        <a href="#q3">Figure 3</a>
-        <a href="#q4">Figure 4</a>
+        <ul>
+          <li><a href="#q1">Single adults drove almost all the growth in Ontario's social assistance caseload</a></li>
+          <li><a href="#q2">Since 2006, how has median rent changed compared with what a single person on OW or ODSP receives?</a></li>
+          <li><a href="#q3">Where is the rent burden worst?</a></li>
+          <li><a href="#q4">How much more do households need to cover basic living costs?</a></li>
+        </ul>
       </nav>
     </section>
     <p class="chart-scroll-hint">Scroll charts sideways to see all the data.</p>

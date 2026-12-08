@@ -398,10 +398,72 @@ svg text.interactive-mark:focus-visible {
   font-weight: 700;
 }
 
-#explore nav {
+.key-indicators {
+  margin: 1.5rem 0;
+}
+
+.key-indicators h3 {
+  margin: 0;
+}
+
+.key-indicators .source {
+  margin: .25rem 0 1rem;
+}
+
+.indicator-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.indicator-grid li {
   display: flex;
-  flex-wrap: wrap;
-  gap: .5rem 1.25rem;
+  flex-direction: column;
+  gap: .25rem;
+  padding: 0 1.25rem;
+  text-align: center;
+}
+
+.indicator-grid li + li {
+  border-left: 1px solid var(--line);
+}
+
+.indicator-grid a {
+  font-weight: 700;
+}
+
+.indicator-value {
+  color: var(--navy);
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.indicator-note {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+@media (max-width: 760px) {
+  .indicator-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 1.5rem;
+  }
+
+  .indicator-grid li:nth-child(odd) {
+    border-left: 0;
+  }
+}
+
+#explore nav ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+#explore nav li + li {
+  margin-top: .5rem;
 }
 
 .source, .visualization small {
