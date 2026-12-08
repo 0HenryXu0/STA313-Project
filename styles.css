@@ -399,8 +399,9 @@ svg text.interactive-mark:focus-visible {
 
 #explore nav {
   display: flex;
-  flex-wrap: wrap;
-  gap: .5rem 1.25rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .5rem;
 }
 
 .source, .visualization small {
