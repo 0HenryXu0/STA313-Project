@@ -532,7 +532,7 @@ svg text.interactive-mark:focus-visible {
   font-weight: 700;
 }
 
-.dock-rail .dock-controls select {
+.dock-controls select {
   width: 100%;
   min-width: 0;
   min-height: 2.25rem;
@@ -544,6 +544,28 @@ svg text.interactive-mark:focus-visible {
 
 .dock-rail .dock-change {
   display: none;
+}
+
+.indicator-dock .dock-change {
+  min-height: 2rem;
+  padding: .25rem .75rem;
+  font-size: .875rem;
+}
+
+.dock-change::after {
+  content: "";
+  display: inline-block;
+  width: .45em;
+  height: .45em;
+  margin-left: .5em;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-.15em) rotate(45deg);
+  transition: transform .2s ease;
+}
+
+.dock-change[aria-expanded="true"]::after {
+  transform: translateY(.1em) rotate(-135deg);
 }
 
 .dock-bar {
@@ -565,6 +587,20 @@ svg text.interactive-mark:focus-visible {
 
 .dock-bar .dock-title, .dock-bar .dock-controls {
   display: none;
+}
+
+.dock-bar.is-open .dock-controls {
+  position: absolute;
+  top: 100%;
+  right: clamp(1rem, 4vw, 3rem);
+  display: grid;
+  gap: .25rem;
+  width: min(18rem, calc(100vw - 2rem));
+  padding: .875rem 1rem .5rem;
+  border: 1px solid var(--line);
+  background: var(--background);
+  box-shadow: 0 .5rem 1rem rgb(0 0 0 / 15%);
+  font-weight: 700;
 }
 
 .dock-bar .dock-caption {
