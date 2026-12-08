@@ -120,9 +120,10 @@ export async function renderQ4(root, d3, explore) {
   explore.subscribe(["city"], highlight);
 }
 
-function banknotePattern(svg, id, width, height) {
+function banknotePattern(svg, id, width, height, originY) {
   const pattern = svg.append("defs").append("pattern").attr("id", id)
-    .attr("patternUnits", "userSpaceOnUse").attr("width", width).attr("height", height);
+    .attr("patternUnits", "userSpaceOnUse").attr("width", width).attr("height", height)
+    .attr("y", originY);
   const engraving = pattern.append("g").attr("fill", "none").attr("stroke", "white")
     .attr("stroke-opacity", 0.46);
   engraving.append("rect").attr("x", 1.5).attr("y", 1.5)
@@ -150,7 +151,8 @@ function waterfall(svg, d3, row, money, domain, tooltip) {
   const left = 84, right = 500;
   const x = d3.scaleBand(steps.map(step => step.name), [left, right]).padding(0.27);
   const y = d3.scaleLinear().domain(domain).nice().range([366, 18]);
-  const banknotes = banknotePattern(svg, "q4-budget-banknote", x.bandwidth(), 21);
+  const benefitNotes = banknotePattern(svg, "q4-benefit-banknote", x.bandwidth(), 21, y(0) - y(row.benefit));
+  const shortfallNotes = banknotePattern(svg, "q4-shortfall-banknote", x.bandwidth(), 21, 0);
 
   svg.append("g").attr("transform", `translate(${left},0)`)
     .call(d3.axisLeft(y).ticks(6).tickFormat(money));
@@ -171,7 +173,8 @@ function waterfall(svg, d3, row, money, domain, tooltip) {
   const bars = stacks.append("rect").attr("width", x.bandwidth())
     .attr("height", step => Math.abs(y(step.end) - y(step.start))).attr("fill", step => step.color);
   bars.filter(step => step.name === "Core benefit" || step.name === "Shortfall")
-    .clone().attr("fill", banknotes).attr("pointer-events", "none").attr("aria-hidden", "true");
+    .clone().attr("fill", step => step.name === "Core benefit" ? benefitNotes : shortfallNotes)
+    .attr("pointer-events", "none").attr("aria-hidden", "true");
   const amount = step => money(step.name === "Shortfall" ? row.shortfall : step.end - step.start);
   bars.attr("aria-label", step => `${step.name}: ${amount(step)}`);
   interactiveMark(bars, tooltip, step => [
