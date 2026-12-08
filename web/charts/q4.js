@@ -183,6 +183,7 @@ function ranking(svg, d3, rows, maxShortfall, money, displayShortfall, bind) {
   choices.filter(row => Number.isFinite(row.shortfall)).append("rect").attr("class", "shortfall-bar")
     .attr("x", x(0)).attr("height", y.bandwidth()).attr("width", row => x(row.shortfall) - x(0));
   choices.append("text").attr("class", "amount")
+    .classed("rank-amount", row => Number.isFinite(row.shortfall))
     .attr("x", row => Number.isFinite(row.shortfall) ? x(row.shortfall) + 5 : x(0) + 5)
     .attr("y", y.bandwidth() / 2).attr("dy", ".35em").attr("font-size", 11).text(displayShortfall);
   bind(choices);

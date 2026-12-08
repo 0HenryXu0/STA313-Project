@@ -380,6 +380,10 @@ svg text.interactive-mark:focus-visible {
   stroke: var(--comparison);
 }
 
+#q4-ranking .city-choice:not([aria-pressed="true"]) .rank-amount {
+  display: none;
+}
+
 .city-choice[aria-pressed="true"] .shortfall-bar {
   fill: var(--shortfall);
 }
