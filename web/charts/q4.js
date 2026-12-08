@@ -120,6 +120,24 @@ export async function renderQ4(root, d3, explore) {
   explore.subscribe(["city"], highlight);
 }
 
+function banknotePattern(svg, id, width, height) {
+  const pattern = svg.append("defs").append("pattern").attr("id", id)
+    .attr("patternUnits", "userSpaceOnUse").attr("width", width).attr("height", height);
+  const engraving = pattern.append("g").attr("fill", "none").attr("stroke", "white")
+    .attr("stroke-opacity", 0.46);
+  engraving.append("rect").attr("x", 1.5).attr("y", 1.5)
+    .attr("width", width - 3).attr("height", height - 3).attr("rx", 2);
+  engraving.append("ellipse").attr("cx", width / 2).attr("cy", height / 2)
+    .attr("rx", 8).attr("ry", (height - 6) / 2);
+  engraving.append("path")
+    .attr("d", `M6,${height / 2}h5 M${width - 11},${height / 2}h5`);
+  pattern.append("text").attr("x", width / 2).attr("y", height / 2)
+    .attr("dy", ".35em").attr("text-anchor", "middle")
+    .attr("font-size", 9).attr("font-weight", 700).attr("fill", "white").attr("opacity", 0.82)
+    .text("$");
+  return `url(#${id})`;
+}
+
 function waterfall(svg, d3, row, money, domain, tooltip) {
   const afterRent = row.benefit - row.rent;
   const balance = -row.shortfall;
@@ -132,6 +150,7 @@ function waterfall(svg, d3, row, money, domain, tooltip) {
   const left = 84, right = 500;
   const x = d3.scaleBand(steps.map(step => step.name), [left, right]).padding(0.27);
   const y = d3.scaleLinear().domain(domain).nice().range([366, 18]);
+  const banknotes = banknotePattern(svg, "q4-budget-banknote", x.bandwidth(), 21);
 
   svg.append("g").attr("transform", `translate(${left},0)`)
     .call(d3.axisLeft(y).ticks(6).tickFormat(money));
@@ -147,10 +166,12 @@ function waterfall(svg, d3, row, money, domain, tooltip) {
     .attr("x1", step => x(step.name) + x.bandwidth()).attr("x2", (_, i) => x(steps[i + 1].name))
     .attr("y1", step => y(step.end)).attr("y2", step => y(step.end)).attr("stroke", "var(--comparison)");
 
-  const bars = svg.selectAll("rect").data(steps).join("rect")
-    .attr("x", step => x(step.name)).attr("width", x.bandwidth())
-    .attr("y", step => y(Math.max(step.start, step.end)))
+  const stacks = svg.append("g").selectAll("g").data(steps).join("g")
+    .attr("transform", step => `translate(${x(step.name)},${y(Math.max(step.start, step.end))})`);
+  const bars = stacks.append("rect").attr("width", x.bandwidth())
     .attr("height", step => Math.abs(y(step.end) - y(step.start))).attr("fill", step => step.color);
+  bars.filter(step => step.name === "Core benefit" || step.name === "Shortfall")
+    .clone().attr("fill", banknotes).attr("pointer-events", "none").attr("aria-hidden", "true");
   const amount = step => money(step.name === "Shortfall" ? row.shortfall : step.end - step.start);
   bars.attr("aria-label", step => `${step.name}: ${amount(step)}`);
   interactiveMark(bars, tooltip, step => [
