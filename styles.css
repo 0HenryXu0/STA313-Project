@@ -593,8 +593,7 @@ svg text.interactive-mark:focus-visible {
 .dock-bar.is-open .dock-controls {
   position: absolute;
   top: 100%;
-  left: 50%;
-  transform: translateX(-50%);
+  right: var(--menu-right, 1rem);
   display: grid;
   gap: .25rem;
   width: min(18rem, calc(100vw - 2rem));
