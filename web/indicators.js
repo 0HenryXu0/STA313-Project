@@ -125,12 +125,30 @@ function dockOnScroll(tiles, dock) {
     const rail = margin >= railWidth + 24;
     dock.classList.toggle("dock-rail", rail);
     dock.classList.toggle("dock-bar", !rail);
+    if (rail) setOpen(false);
     dock.style.setProperty("--dock-width", `${Math.min(margin - 24, 260)}px`);
   }
+
+  const toggle = dock.querySelector(".dock-change");
+  function setOpen(open) {
+    dock.classList.toggle("is-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+  }
+  toggle.addEventListener("click", () => setOpen(!dock.classList.contains("is-open")));
+  document.addEventListener("click", event => {
+    if (!dock.contains(event.target)) setOpen(false);
+  });
+  dock.addEventListener("keydown", event => {
+    if (event.key === "Escape" && dock.classList.contains("is-open")) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
 
   function show(visible) {
     dock.classList.toggle("is-visible", visible);
     dock.inert = !visible;
+    if (!visible) setOpen(false);
   }
 
   let queued = false;
