@@ -79,6 +79,25 @@
         <p class="source">2025 figures. Cases: Ontario Data Catalogue (September 2025). Rent: CMHC October median rent. Benefits: July 2025 maximum core rates. Living costs: Market Basket Measure estimates.</p>
         <p class="indicators-error" role="status" hidden>The key indicators could not load.</p>
       </div>
+      <aside class="indicator-dock" id="indicator-dock" aria-labelledby="dock-title">
+        <h2 class="dock-title" id="dock-title">Key indicators</h2>
+        <p class="dock-caption"></p>
+        <dl class="dock-values">
+          <div data-dock="cases"><dt><a href="#q1">Cases</a></dt><dd></dd></div>
+          <div data-dock="benefit"><dt><a href="#q2">Benefit</a></dt><dd></dd></div>
+          <div data-dock="burden"><dt><a href="#q3">Rent burden</a></dt><dd></dd></div>
+          <div data-dock="shortfall"><dt><a href="#q4">Shortfall</a></dt><dd></dd></div>
+        </dl>
+        <button type="button" class="dock-change" aria-expanded="false" aria-controls="dock-controls">Change selection</button>
+        <div class="dock-controls" id="dock-controls">
+          <label for="dock-city">City</label>
+          <select id="dock-city" data-filter="city"></select>
+          <label for="dock-household">Household</label>
+          <select id="dock-household" data-filter="household" data-default="Single"></select>
+          <label for="dock-program">Program</label>
+          <select id="dock-program" data-filter="program"></select>
+        </div>
+      </aside>
       <nav aria-label="Explore figures">
         <ul>
           <li><a href="#q1">Single adults drove almost all the growth in Ontario's social assistance caseload</a></li>
