@@ -27,4 +27,5 @@ If you made any changes on any JS, HTML or CSS files, you may need to refresh th
 - Source codes are in `web/`, and each question has its own JavaScript file.
 - We are not using anything R related for the final product.
 - Styles are currently written in a single file in `styles.css`
+- The Ontario overview on Figures 3 and 4 uses [Natural Earth’s 1:50m provincial boundaries](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-1-states-provinces/). The dashed frame shows the approximate extent of the main map.
 
