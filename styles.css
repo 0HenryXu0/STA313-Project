@@ -292,6 +292,20 @@ svg text.interactive-mark:focus-visible {
   max-width: 62rem;
 }
 
+.q2-axis .domain,
+.q2-axis .tick line {
+  stroke: #b8b8b8;
+}
+
+.q2-grid .tick line {
+  stroke: #ededed;
+}
+
+.q2-benchmark,
+.q2 .year-guide {
+  opacity: .35;
+}
+
 .q2-legend {
   display: flex;
   flex-wrap: wrap;
@@ -315,12 +329,17 @@ svg text.interactive-mark:focus-visible {
   border-top: 3px dashed var(--couples);
 }
 
+.q2-context-series {
+  stroke-opacity: .42;
+}
+
 .q2-context-trace {
   cursor: pointer;
 }
 
 .q2-series:has(+ .q2-context-trace:hover) {
-  stroke: var(--comparison);
+  stroke: #929292;
+  stroke-opacity: 1;
   stroke-width: 2.5;
 }
 

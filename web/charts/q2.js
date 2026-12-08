@@ -92,10 +92,9 @@ export async function renderQ2(root, d3, explore) {
         .attr("font-size", 13).text("2006–2014 rates pending verification");
     }
 
-    svg.append("g").attr("transform", `translate(${left},0)`)
-      .call(d3.axisLeft(y).ticks(6).tickSize(left - right).tickFormat(value => `${value}%`))
-      .call(axis => axis.selectAll(".tick line").attr("stroke", "var(--line)"));
-    svg.append("g").attr("transform", `translate(0,${bottom})`)
+    svg.append("g").attr("class", "q2-axis q2-grid").attr("transform", `translate(${left},0)`)
+      .call(d3.axisLeft(y).ticks(6).tickSize(left - right).tickFormat(value => `${value}%`));
+    svg.append("g").attr("class", "q2-axis").attr("transform", `translate(0,${bottom})`)
       .call(d3.axisBottom(x).tickValues([2006, 2010, 2015, 2020, 2025]).tickFormat(d3.format("d")));
     svg.append("text").attr("class", "axis-title").attr("x", (left + right) / 2).attr("y", 349)
       .attr("text-anchor", "middle").text("Year");
@@ -144,8 +143,10 @@ export async function renderQ2(root, d3, explore) {
     for (const trend of [...context, ...selected]) {
       const path = line(trend.rows);
       svg.append("path").attr("class", "q2-series").attr("data-city", trend.city)
+        .classed("q2-context-series", !!trend.muted)
         .attr("d", path).attr("fill", "none").attr("pointer-events", "none").attr("stroke", trend.color)
-        .attr("stroke-width", trend.muted ? 1.25 : 2.75).attr("stroke-dasharray", trend.dash ?? null);
+        .attr("stroke-width", trend.muted ? 1.25 : 2.75)
+        .attr("stroke-dasharray", trend.dash ?? null);
       const trace = svg.append("path").attr("class", "q2-trace").classed("q2-context-trace", !!trend.muted)
         .attr("data-city", trend.city).attr("d", path).attr("fill", "none")
         .attr("stroke", "transparent").attr("stroke-width", trend.muted ? 8 : 10)
